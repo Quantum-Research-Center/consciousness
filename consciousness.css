@@ -90,7 +90,7 @@ label { display: block; margin-bottom: .4rem; color: var(--soft) }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px }
 .skip { position: fixed; top: -6rem; left: 1rem; padding: .75rem; background: var(--card); z-index: 12 }
 .skip:focus { top: .5rem }
-[hidden],html:not(.js) .interactive,html:not(.js) .toolbar button { display: none }
+[hidden],html:not(.js) .interactive,html:not(.reader-ready) .toolbar button { display: none }
 .kicker { color: var(--muted); font: .75rem/1.5 var(--sans); text-transform: uppercase; letter-spacing: .13em }
 
 /* Handbook navigation */
@@ -155,6 +155,9 @@ main { padding: 38px 28px 60px; max-width: 1760px; margin: auto }
 .detail p { font-size: 1.06em; color: var(--soft); margin-bottom: 1rem }
 .detail .crumb { font-size: .96em; color: var(--muted) }
 .detail .swatch { display: flex; gap: .6rem; align-items: center }
+.detail .read-page { color: var(--accent,var(--link)); font-weight: 600 }
+.read-page::after { content: " →" }
+#directory .read-page { display: inline-block; margin-right: 1.25rem; font-weight: 600 }
 .note { color: var(--muted); margin: 1rem 0 1.5rem }
 #directory { border-top: 1px solid var(--line); padding-top: 1.25rem }
 summary { font-weight: 600; font-size: 1rem }
@@ -171,6 +174,22 @@ summary { font-weight: 600; font-size: 1rem }
 #readings li { padding: .75rem 0; border-bottom: 1px solid var(--line) }
 #readings span { display: block; font: var(--ui)/1.6 var(--sans); color: var(--muted) }
 footer { border-top: 1px solid var(--line); color: var(--muted); padding: 1.5rem 28px; font: .875rem/1.6 var(--sans) }
+
+/* Standalone research pages */
+.guide .back { margin-right: auto }
+.guide main { max-width: 800px; overflow-wrap: anywhere }
+.guide .title-page nav { font: var(--ui)/1.8 var(--sans); color: var(--muted) }
+.guide .title-page nav span { margin: 0 .35rem }
+.guide h1 { color: var(--accent,var(--heading)) }
+.guide h2 { margin-bottom: .65rem; font-size: 1.55rem }
+.guide section + section,.guide main > nav { margin-top: 1.8rem }
+.guide p + p,.guide li + li { margin-top: .5rem }
+.guide #directions { border-block: 1px solid var(--line); padding: 1.45rem 0 }
+.guide #directions h2 { color: var(--accent,var(--heading)) }
+.guide ul { padding-left: 1.3em }
+.guide li::marker { color: var(--accent,var(--heading)) }
+.guide main > nav { padding-top: 1.5rem; border-top: 1px solid var(--line) }
+.guide main > nav ul { list-style: none; padding: 0; font: var(--ui)/1.6 var(--sans) }
 
 @media (max-width: 960px) {
   .workspace { grid-template-columns: 206px minmax(0,1fr) }
@@ -212,7 +231,11 @@ footer { border-top: 1px solid var(--line); color: var(--muted); padding: 1.5rem
   #contents { margin-right: auto }
 }
 @media print {
-  .toolbar,.workspace,.note,.show-on-map,.skip { display: none }
+  .toolbar,.workspace,.note,.show-on-map,#directory .read-page,.skip { display: none }
+  .guide h1,.guide #directions h2 { color: black }
+  .guide article { break-inside: auto }
+  .guide h2 { break-after: avoid }
+  .guide li { break-inside: avoid }
   main { padding: 0 }
   article { break-inside: avoid }
   :root[data-theme] { color-scheme: light; --ink: black; --paper: white; --heading: black; --muted: #444; --link: #124766 }

@@ -22,6 +22,7 @@
   // The HTML directory is the source for both the diagram and the reader.
   const root = {
     id: 'research', label: 'Consciousness and quantum mechanics', depth: 0, children: [],
+    pageLink: $('#directory > .read-page'),
     description: 'What makes an experience conscious? Explore how researchers measure awareness, model thought and test proposed quantum mechanisms in the brain.'
   };
   const index = new Map([[root.id, root]]);
@@ -30,6 +31,7 @@
       const node = {
         id: item.id, parent, children: [], depth: parent.depth + 1,
         label: item.firstElementChild.textContent,
+        pageLink: item.querySelector(':scope > .read-page'),
         description: item.querySelector('p').textContent,
         question: item.querySelector(':scope > .question')?.textContent,
         status: item.querySelector(':scope > .status')?.textContent,
@@ -45,7 +47,7 @@
       const link = topicLink(node);
       link.textContent = 'Show on map';
       link.className = 'show-on-map';
-      item.querySelector(':scope > p:last-of-type').after(link);
+      node.pageLink.after(link);
     }
   }
   addChildren(root, $('#directory'));
@@ -95,6 +97,7 @@
     add('div', ['Start exploring', 'Research field', 'Research area', 'Research topic'][node.depth], 'kicker');
     add('h3', node.label);
     add('p', node.description);
+    detail.append(node.pageLink.cloneNode(true));
     if (node.question) {
       add('h4', 'Research question');
       add('p', node.question);
@@ -422,12 +425,7 @@
   });
   canvas.addEventListener('pointerup', e => {
     pointers.delete(e.pointerId);
-    if (start?.node) {
-      select(start.node);
-      if (detail.getBoundingClientRect().top >= canvas.getBoundingClientRect().bottom) {
-        detail.scrollIntoView({block: 'nearest'});
-      }
-    }
+    if (start?.node) select(start.node);
     start = null;
   });
   canvas.addEventListener('pointercancel', e => { pointers.delete(e.pointerId); start = null; });
@@ -443,6 +441,7 @@
   $('#fit').onclick = fit;
   canvas.addEventListener('keydown', e => {
     switch (e.key) {
+      case 'Enter': detail.querySelector('.read-page').focus(); break;
       case '+': case '=': scaleBy(1.35); break;
       case '-': scaleBy(1 / 1.35); break;
       case 'Home': fit(); break;
@@ -490,31 +489,13 @@
   }
   window.addEventListener('hashchange', visitHash);
 
-  function theme(dark) {
-    page.dataset.theme = dark ? 'dark' : 'light';
-    $('#theme').textContent = dark ? 'Light mode' : 'Dark mode';
-    draw();
-  }
-  let saved;
-  try { saved = localStorage.getItem('qrc-theme'); } catch {}
-  theme(saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches);
-  $('#theme').onclick = () => {
-    theme(page.dataset.theme !== 'dark');
-    try { localStorage.setItem('qrc-theme', page.dataset.theme); } catch {}
-  };
-  $('#font').onclick = e => {
-    const large = document.body.classList.toggle('large');
-    e.currentTarget.setAttribute('aria-pressed', String(large));
-    e.currentTarget.setAttribute('aria-label', large ? 'Restore reading text size' : 'Increase reading text size');
-    draw();
-  };
+  document.addEventListener('readingchange', draw);
   let closed = [];
   window.addEventListener('beforeprint', () => {
     closed = [...document.querySelectorAll('#atlas details:not([open])')];
     closed.forEach(d => d.open = true);
   });
   window.addEventListener('afterprint', () => closed.forEach(d => d.open = false));
-  $('#print').onclick = () => window.print();
 
   function resize() {
     const rect = canvas.getBoundingClientRect();

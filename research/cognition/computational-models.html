@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Computational models · Research guide</title>
+  <meta name="description" content="Computational models turn assumptions about thought into numerical predictions that can be checked against behaviour.">
+  <link rel="stylesheet" href="../../consciousness.css">
+  <script defer src="../../reader.js"></script>
+</head>
+<body class="guide" data-color="5">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="toolbar">
+    <a class="back" href="../../index.html#computational-models">← Research map</a>
+    <button id="font" aria-label="Increase reading text size" aria-pressed="false">Aa</button>
+    <button id="theme">Dark mode</button>
+    <button id="print">Print / PDF</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="title-page">
+        <nav aria-label="Breadcrumb"><a href="../index.html">Overview</a> <span aria-hidden="true">/</span> <a href="index.html">Quantum cognition</a></nav>
+        <h1>Computational models</h1>
+        <p class="subtitle">Computational models turn assumptions about thought into numerical predictions that can be checked against behaviour.</p>
+      </header>
+      <section>
+        <h2>What is known</h2>
+        <p>A flexible model can reproduce the choices it was trained on by fitting accidental patterns. Predicting unseen choices asks a different question. Holding out a whole task or group of people is a stronger test of transfer than holding out a few trials from familiar participants.</p>
+      </section>
+      <section class="discussion">
+        <h2>Can a model handle new questions?</h2>
+        <p>Consider a model that assigns a separate parameter to every pair of questions. It may describe a small survey accurately, yet require extensive new data whenever a question is added. A model that represents questions by shared features can predict new combinations, at the risk of assuming similarities that people do not perceive.</p>
+        <p>A second issue is whether the observations identify the model. With only first responses, several update rules can have equal likelihood. Extra computation cannot recover a distinction that the experiment never probes.</p>
+      </section>
+      <section id="directions">
+        <h2>Research directions</h2>
+        <ul>
+          <li>Generate response sequences from two competing update rules and determine how many observations are needed to recognise the generating rule reliably.</li>
+          <li>Measure runtime, memory use and prediction error as the number of questions grows. Keep statements about computational cost separate from claims about what can be computed in principle.</li>
+          <li>Investigate whether the time needed to reach a judgement constrains models that predict the same choices. Use <a href="../methods/reports-and-behaviour.html">confidence and response time</a> as independent checks.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Questions to explore</h2>
+        <ul>
+          <li>How does each model perform on data that were withheld during fitting?</li>
+          <li>When the task changes, which parts of a model can stay fixed and which must be learned again?</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Further reading</h2>
+        <ul>
+          <li><a href="https://elifesciences.org/articles/49547">Ten simple rules for the computational modeling of behavioral data</a></li>
+          <li><a href="https://arxiv.org/abs/2505.14295">Benchmarking data encoding methods in quantum machine learning</a></li>
+        </ul>
+      </section>
+    </article>
+    <nav aria-labelledby="explore">
+      <h2 id="explore">Topics in this area</h2>
+      <ul>
+          <li><a href="model-comparison.html">Model comparison and prediction</a></li>
+          <li><a href="quantum-neural-networks.html">Quantum-inspired neural models</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>

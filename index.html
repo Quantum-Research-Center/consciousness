@@ -6,6 +6,7 @@
   <title>Consciousness and quantum mechanics · Quantum Research Center</title>
   <meta name="description" content="Explore the questions, evidence and methods connecting consciousness science, quantum mechanics, biology and philosophy.">
   <link rel="stylesheet" href="consciousness.css">
+  <script defer src="reader.js"></script>
   <script defer src="consciousness.js"></script>
 </head>
 <body>
@@ -38,7 +39,7 @@
         <div class="atlas-intro">
           <div>
             <h2 id="atlas-heading">Map of consciousness research</h2>
-            <p>Choose a field to explore its research areas, questions and methods.</p>
+            <p>Choose a field to narrow the map. Select a node to see its description and a link to the full page.</p>
           </div>
           <p id="map-count"></p>
         </div>
@@ -63,14 +64,14 @@
           </aside>
           <section class="plot" aria-label="Interactive research map">
             <p class="plot-heading">Consciousness · Fields, areas and topics</p>
-            <canvas id="graph" tabindex="0" aria-label="Research graph. Use arrow keys to pan, plus and minus to zoom, Home to fit. Use the topic directory or search to select a topic."></canvas>
+            <canvas id="graph" tabindex="0" aria-label="Research graph. Use arrow keys to pan, plus and minus to zoom, Home to fit. Use the directory or search to select a topic. Press Enter to focus the page link in the description."></canvas>
             <div class="controls">
               <button id="zoom-in" aria-label="Zoom in">+</button>
               <button id="zoom-out" aria-label="Zoom out">−</button>
               <button id="fit">Fit graph</button>
               <button id="reset">Reset</button>
             </div>
-            <p class="help">Drag to pan · Scroll or pinch to zoom · Select a topic</p>
+            <p class="help">Drag to pan · Scroll or pinch to zoom · Select a node for details</p>
           </section>
           <aside class="detail" id="detail" tabindex="-1" aria-label="Selected topic" aria-live="polite"></aside>
         </div>
@@ -78,461 +79,549 @@
         <noscript>Use the directory to read every research question and its evidence status.</noscript>
         <details id="directory">
           <summary>Browse the research topic directory</summary>
+          <a class="read-page" href="research/index.html" aria-label="Read overview · Consciousness and quantum mechanics">Read overview</a>
         <details id="consciousness" class="field" data-color="0">
           <summary>Conscious experience</summary>
           <p>What distinguishes the experience of seeing a colour from the ability to name it, remember it or act on it?</p>
+          <a class="read-page" href="research/consciousness/index.html" aria-label="Read field overview · Conscious experience">Read field overview</a>
           <details class="area" id="experience-and-access">
             <summary>Experience and access</summary>
             <p>What can we learn by separating how an experience feels from what a person can do with it?</p>
+            <a class="read-page" href="research/consciousness/experience-and-access.html" aria-label="Read area overview · Experience and access">Read area overview</a>
             <article id="phenomenal-consciousness">
               <h4>Phenomenal consciousness</h4>
               <p>The felt, subjective character of experience: what it is like to see red, feel pain, or hear a melody.</p>
               <p class="question">How should first-person experience be described and related to measurable processes?</p>
               <p class="status">Core concept</p>
+              <a class="read-page" href="research/consciousness/phenomenal-consciousness.html" aria-label="Read topic · Phenomenal consciousness">Read topic</a>
             </article>
             <article id="access-consciousness">
               <h4>Access consciousness</h4>
               <p>Information being available for reasoning, report, memory, and flexible control of action.</p>
               <p class="question">When does information become globally available to the systems that use it?</p>
               <p class="status">Core concept</p>
+              <a class="read-page" href="research/consciousness/access-consciousness.html" aria-label="Read topic · Access consciousness">Read topic</a>
             </article>
             <article id="hard-problem">
               <h4>Hard problem and explanatory gap</h4>
               <p>The philosophical question of why and how physical processes are accompanied by subjective experience.</p>
               <p class="question">Can a complete account of function and mechanism also explain subjective experience?</p>
               <p class="status">Open philosophical problem</p>
+              <a class="read-page" href="research/consciousness/hard-problem.html" aria-label="Read topic · Hard problem and explanatory gap">Read topic</a>
             </article>
           </details>
           <details class="area" id="self-and-time">
             <summary>Self and time</summary>
             <p>How does a changing stream of sensations give rise to a continuous sense of self?</p>
+            <a class="read-page" href="research/consciousness/self-and-time.html" aria-label="Read area overview · Self and time">Read area overview</a>
             <article id="self-and-agency">
               <h4>Selfhood, embodiment and agency</h4>
               <p>The experience of being a self, owning a body, acting intentionally, and persisting through time.</p>
               <p class="question">Which neural and cognitive processes support selfhood and agency?</p>
               <p class="status">Active research</p>
+              <a class="read-page" href="research/consciousness/self-and-agency.html" aria-label="Read topic · Selfhood, embodiment and agency">Read topic</a>
             </article>
             <article id="time-consciousness">
               <h4>Time and continuity</h4>
               <p>The experienced present, temporal order, duration, and continuity of conscious life.</p>
               <p class="question">How are temporal experiences constructed from changing neural activity?</p>
               <p class="status">Active research</p>
+              <a class="read-page" href="research/consciousness/time-consciousness.html" aria-label="Read topic · Time and continuity">Read topic</a>
             </article>
           </details>
           <details class="area" id="states-and-contents">
             <summary>States and contents</summary>
             <p>How can we tell what someone experiences when attention and responsiveness change?</p>
+            <a class="read-page" href="research/consciousness/states-and-contents.html" aria-label="Read area overview · States and contents">Read area overview</a>
             <article id="contents-and-levels">
               <h4>Contents and levels</h4>
               <p>The distinction between what a person is conscious of and the overall level or state of consciousness.</p>
               <p class="question">How do the contents and level of consciousness vary independently?</p>
               <p class="status">Core concept</p>
+              <a class="read-page" href="research/consciousness/contents-and-levels.html" aria-label="Read topic · Contents and levels">Read topic</a>
             </article>
             <article id="awareness-report">
               <h4>Awareness, attention and report</h4>
               <p>The relationship between awareness and the ability to describe an experience, which can come apart in experiments.</p>
               <p class="question">How can experiments distinguish awareness from attention, memory, and report?</p>
               <p class="status">Methods and concepts</p>
+              <a class="read-page" href="research/consciousness/awareness-report.html" aria-label="Read topic · Awareness, attention and report">Read topic</a>
             </article>
           </details>
         </details>
         <details id="neuroscience" class="field" data-color="1">
           <summary>Neuroscience</summary>
           <p>The brain processes, states, and theories studied in contemporary consciousness science.</p>
+          <a class="read-page" href="research/neuroscience/index.html" aria-label="Read field overview · Neuroscience">Read field overview</a>
           <details class="area" id="neural-activity">
             <summary>Neural activity</summary>
             <p>Which changes in brain activity track a particular percept, and which track wakefulness?</p>
+            <a class="read-page" href="research/neuroscience/neural-activity.html" aria-label="Read area overview · Neural activity">Read area overview</a>
             <article id="neural-correlates">
               <h4>Neural correlates of consciousness</h4>
               <p>Neural events or mechanisms that systematically accompany a conscious experience or state.</p>
               <p class="question">Which neural activity is necessary and sufficient for a particular experience?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/neuroscience/neural-correlates.html" aria-label="Read topic · Neural correlates of consciousness">Read topic</a>
             </article>
             <article id="arousal-state">
               <h4>Arousal and brain state</h4>
               <p>The role of brainstem, thalamic, and cortical systems in supporting wakefulness and levels of consciousness.</p>
               <p class="question">How do mechanisms of arousal interact with mechanisms of conscious contents?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/neuroscience/arousal-state.html" aria-label="Read topic · Arousal and brain state">Read topic</a>
             </article>
           </details>
           <details class="area" id="theories-of-consciousness">
             <summary>Theories of consciousness</summary>
             <p>Does consciousness require information to circulate locally, reach many brain systems, or be represented at a higher level?</p>
+            <a class="read-page" href="research/neuroscience/theories-of-consciousness.html" aria-label="Read area overview · Theories of consciousness">Read area overview</a>
             <article id="global-workspace">
               <h4>Global neuronal workspace</h4>
               <p>A family of theories in which conscious access involves broad availability of information across multiple brain systems.</p>
               <p class="question">Does conscious access depend on a broadcast or ignition process, and where does it occur?</p>
               <p class="status">Theory under empirical test</p>
+              <a class="read-page" href="research/neuroscience/global-workspace.html" aria-label="Read topic · Global neuronal workspace">Read topic</a>
             </article>
             <article id="recurrent-processing">
               <h4>Recurrent processing</h4>
               <p>Accounts that emphasize recurrent or feedback interactions in sensory pathways as important for conscious perception.</p>
               <p class="question">Which recurrent interactions distinguish conscious from unconscious perception?</p>
               <p class="status">Theory under empirical test</p>
+              <a class="read-page" href="research/neuroscience/recurrent-processing.html" aria-label="Read topic · Recurrent processing">Read topic</a>
             </article>
             <article id="higher-order-theories">
               <h4>Higher-order theories</h4>
               <p>Theories proposing that a mental state is conscious when represented by another, higher-order state.</p>
               <p class="question">Does awareness depend on a representation of one&#x27;s own mental state?</p>
               <p class="status">Theory under empirical test</p>
+              <a class="read-page" href="research/neuroscience/higher-order-theories.html" aria-label="Read topic · Higher-order theories">Read topic</a>
             </article>
           </details>
           <details class="area" id="integration-and-prediction">
             <summary>Integration and prediction</summary>
             <p>What different predictions do causal integration and predictive models make about the same perceptual task?</p>
+            <a class="read-page" href="research/neuroscience/integration-and-prediction.html" aria-label="Read area overview · Integration and prediction">Read area overview</a>
             <article id="integrated-information">
               <h4>Integrated information theory</h4>
               <p>A theoretical framework that associates consciousness with the intrinsic cause-and-effect structure of a system.</p>
               <p class="question">Do the theory&#x27;s formal measures predict conscious states in discriminating experiments?</p>
               <p class="status">Theory under empirical test</p>
+              <a class="read-page" href="research/neuroscience/integrated-information.html" aria-label="Read topic · Integrated information theory">Read topic</a>
             </article>
             <article id="predictive-processing">
               <h4>Predictive processing</h4>
               <p>Frameworks in which perception and cognition involve hierarchical prediction and error correction.</p>
               <p class="question">What specific predictions connect predictive processing to conscious experience?</p>
               <p class="status">Research framework</p>
+              <a class="read-page" href="research/neuroscience/predictive-processing.html" aria-label="Read topic · Predictive processing">Read topic</a>
             </article>
             <article id="theory-comparison">
               <h4>Comparing theories</h4>
               <p>Direct tests that compare competing theories using experiments designed to produce different predictions.</p>
               <p class="question">Can rival theories agree in advance on findings that would count against them?</p>
               <p class="status">Active methodological effort</p>
+              <a class="read-page" href="research/neuroscience/theory-comparison.html" aria-label="Read topic · Comparing theories">Read topic</a>
             </article>
           </details>
         </details>
         <details id="states" class="field" data-color="2">
           <summary>States and populations</summary>
           <p>Natural and clinical changes in consciousness help test what the brain needs to sustain it.</p>
+          <a class="read-page" href="research/states/index.html" aria-label="Read field overview · States and populations">Read field overview</a>
           <details class="area" id="sleep-and-clinical-states">
             <summary>Sleep and clinical states</summary>
             <p>What can we infer about experience when someone cannot respond?</p>
+            <a class="read-page" href="research/states/sleep-and-clinical-states.html" aria-label="Read area overview · Sleep and clinical states">Read area overview</a>
             <article id="sleep-dreaming">
               <h4>Sleep and dreaming</h4>
               <p>Studies of wakefulness, sleep stages, dreaming, and the changing presence of experience during sleep.</p>
               <p class="question">Which brain states support experience during sleep, including dreamless sleep?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/states/sleep-dreaming.html" aria-label="Read topic · Sleep and dreaming">Read topic</a>
             </article>
             <article id="anesthesia">
               <h4>Anesthesia</h4>
               <p>The study of how anesthetic drugs alter responsiveness, memory, and conscious experience.</p>
               <p class="question">How do anesthetics interrupt the mechanisms required for consciousness?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/states/anesthesia.html" aria-label="Read topic · Anesthesia">Read topic</a>
             </article>
             <article id="disorders-consciousness">
               <h4>Disorders of consciousness</h4>
               <p>Clinical research on coma, unresponsive wakefulness, minimally conscious states, and recovery.</p>
               <p class="question">How can brain measurements reveal covert awareness and improve diagnosis?</p>
               <p class="status">Clinical research</p>
+              <a class="read-page" href="research/states/disorders-consciousness.html" aria-label="Read topic · Disorders of consciousness">Read topic</a>
             </article>
           </details>
           <details class="area" id="altered-experience">
             <summary>Altered experience</summary>
             <p>How do changes in perception and selfhood relate to changes in neural activity?</p>
+            <a class="read-page" href="research/states/altered-experience.html" aria-label="Read area overview · Altered experience">Read area overview</a>
             <article id="psychedelics">
               <h4>Psychedelics and altered states</h4>
               <p>Research on changes in perception, self-experience, and brain dynamics during psychedelic states.</p>
               <p class="question">Which measured changes in brain dynamics correspond to reported changes in experience?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/states/psychedelics.html" aria-label="Read topic · Psychedelics and altered states">Read topic</a>
             </article>
             <article id="meditation">
               <h4>Meditation and contemplative practice</h4>
               <p>Studies of attention, awareness, self-experience, and trained contemplative practice.</p>
               <p class="question">How do training and first-person reports relate to measurable neural changes?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/states/meditation.html" aria-label="Read topic · Meditation and contemplative practice">Read topic</a>
             </article>
           </details>
           <details class="area" id="other-minds">
             <summary>Other minds</summary>
             <p>What signs of experience could we recognise in a system unlike our own?</p>
+            <a class="read-page" href="research/states/other-minds.html" aria-label="Read area overview · Other minds">Read area overview</a>
             <article id="animal-consciousness">
               <h4>Animal consciousness</h4>
               <p>Comparative research into the capacities and possible forms of experience in nonhuman animals.</p>
               <p class="question">Which behavioral and neural markers support inferences about animal experience?</p>
               <p class="status">Active interdisciplinary research</p>
+              <a class="read-page" href="research/states/animal-consciousness.html" aria-label="Read topic · Animal consciousness">Read topic</a>
             </article>
             <article id="ai-consciousness">
               <h4>Artificial consciousness</h4>
               <p>Debates and research frameworks for assessing whether artificial systems could have conscious experience.</p>
               <p class="question">What evidence could distinguish conscious experience from behavior that merely resembles it?</p>
               <p class="status">Emerging interdisciplinary research</p>
+              <a class="read-page" href="research/states/ai-consciousness.html" aria-label="Read topic · Artificial consciousness">Read topic</a>
             </article>
           </details>
         </details>
         <details id="methods" class="field" data-color="3">
           <summary>Research methods</summary>
           <p>Tools for connecting reports and behavior to activity in brains and bodies.</p>
+          <a class="read-page" href="research/methods/index.html" aria-label="Read field overview · Research methods">Read field overview</a>
           <details class="area" id="reports-and-behaviour">
             <summary>Reports and behaviour</summary>
             <p>How closely do descriptions of experience track performance on a perceptual task?</p>
+            <a class="read-page" href="research/methods/reports-and-behaviour.html" aria-label="Read area overview · Reports and behaviour">Read area overview</a>
             <article id="psychophysics">
               <h4>Psychophysics and behavioral tasks</h4>
               <p>Controlled experiments that measure how physical stimuli relate to perception and report.</p>
               <p class="question">How can perceptual thresholds and subjective reports be measured reliably?</p>
               <p class="status">Established methods</p>
+              <a class="read-page" href="research/methods/psychophysics.html" aria-label="Read topic · Psychophysics and behavioral tasks">Read topic</a>
             </article>
             <article id="first-person">
               <h4>First-person methods</h4>
               <p>Structured methods for collecting and analyzing descriptions of lived experience.</p>
               <p class="question">How can first-person data be made systematic and related to third-person measures?</p>
               <p class="status">Interdisciplinary methods</p>
+              <a class="read-page" href="research/methods/first-person.html" aria-label="Read topic · First-person methods">Read topic</a>
             </article>
           </details>
           <details class="area" id="recording-and-intervention">
             <summary>Recording and intervention</summary>
             <p>What can a targeted intervention tell us beyond the correlations in a recording?</p>
+            <a class="read-page" href="research/methods/recording-and-intervention.html" aria-label="Read area overview · Recording and intervention">Read area overview</a>
             <article id="neuroimaging">
               <h4>EEG, MEG, fMRI and neural recordings</h4>
               <p>EEG, MEG, fMRI, intracranial recording, and other methods for measuring brain activity.</p>
               <p class="question">What do these measurements reveal, and what are their spatial and temporal limits?</p>
               <p class="status">Established methods</p>
+              <a class="read-page" href="research/methods/neuroimaging.html" aria-label="Read topic · EEG, MEG, fMRI and neural recordings">Read topic</a>
             </article>
             <article id="perturbation">
               <h4>Stimulation and perturbation</h4>
               <p>Interventions such as brain stimulation that test whether a brain region or process contributes causally.</p>
               <p class="question">Which neural processes are causally required, rather than merely correlated, with experience?</p>
               <p class="status">Active methodological research</p>
+              <a class="read-page" href="research/methods/perturbation.html" aria-label="Read topic · Stimulation and perturbation">Read topic</a>
             </article>
           </details>
           <details class="area" id="inference-and-replication">
             <summary>Inference and replication</summary>
             <p>Which measures of awareness remain reliable when the task, population or laboratory changes?</p>
+            <a class="read-page" href="research/methods/inference-and-replication.html" aria-label="Read area overview · Inference and replication">Read area overview</a>
             <article id="no-report">
               <h4>No-report paradigms</h4>
               <p>Experimental designs that reduce reliance on immediate verbal reports, which can change the process being studied.</p>
               <p class="question">How can awareness be inferred when participants are not asked to report it?</p>
               <p class="status">Active methodological research</p>
+              <a class="read-page" href="research/methods/no-report.html" aria-label="Read topic · No-report paradigms">Read topic</a>
             </article>
             <article id="animal-measures">
               <h4>Measures beyond verbal report</h4>
               <p>Behavioral, physiological, and neural measures used to study consciousness where verbal report is unavailable.</p>
               <p class="question">How can methods avoid assuming that human-like report is required for experience?</p>
               <p class="status">Active methodological research</p>
+              <a class="read-page" href="research/methods/animal-measures.html" aria-label="Read topic · Measures beyond verbal report">Read topic</a>
             </article>
             <article id="reproducibility">
               <h4>Replication and research quality</h4>
               <p>The use of replication, transparent methods, and robust analysis to assess the reliability of findings.</p>
               <p class="question">Do results generalize across labs, tasks, populations, and measurement choices?</p>
               <p class="status">Research practice</p>
+              <a class="read-page" href="research/methods/reproducibility.html" aria-label="Read topic · Replication and research quality">Read topic</a>
             </article>
           </details>
         </details>
         <details id="quantum" class="field" data-color="4">
           <summary>Quantum foundations</summary>
           <p>Quantum concepts that proposals about mind and measurement draw on, with their meanings kept precise.</p>
+          <a class="read-page" href="research/quantum/index.html" aria-label="Read field overview · Quantum foundations">Read field overview</a>
           <details class="area" id="measurement-and-outcomes">
             <summary>Measurement and outcomes</summary>
             <p>How do competing accounts of measurement explain why a detector records a definite outcome?</p>
+            <a class="read-page" href="research/quantum/measurement-and-outcomes.html" aria-label="Read area overview · Measurement and outcomes">Read area overview</a>
             <article id="measurement-problem">
               <h4>Measurement problem</h4>
               <p>The challenge of relating quantum state evolution to the definite outcomes observed in measurement.</p>
               <p class="question">How should quantum theory account for definite measurement outcomes?</p>
               <p class="status">Foundational open question</p>
+              <a class="read-page" href="research/quantum/measurement-problem.html" aria-label="Read topic · Measurement problem">Read topic</a>
             </article>
             <article id="interpretations">
               <h4>Interpretations of quantum mechanics</h4>
               <p>Interpretations and formulations of quantum theory, including what they say about states, outcomes, and observers.</p>
               <p class="question">Which features are empirically testable, and which are interpretive?</p>
               <p class="status">Foundational debate</p>
+              <a class="read-page" href="research/quantum/interpretations.html" aria-label="Read topic · Interpretations of quantum mechanics">Read topic</a>
             </article>
             <article id="collapse-theories">
               <h4>Objective collapse models</h4>
               <p>Proposals that modify ordinary quantum evolution to produce objective state reduction.</p>
               <p class="question">Do collapse models make distinctive, experimentally testable predictions?</p>
               <p class="status">Active foundations research</p>
+              <a class="read-page" href="research/quantum/collapse-theories.html" aria-label="Read topic · Objective collapse models">Read topic</a>
             </article>
           </details>
           <details class="area" id="open-quantum-systems">
             <summary>Open quantum systems</summary>
             <p>How does interaction with the environment change the interference we can observe?</p>
+            <a class="read-page" href="research/quantum/open-quantum-systems.html" aria-label="Read area overview · Open quantum systems">Read area overview</a>
             <article id="decoherence">
               <h4>Decoherence and open systems</h4>
               <p>The loss of observable quantum interference through interaction with surrounding degrees of freedom.</p>
               <p class="question">Under what physical conditions can coherent quantum behavior persist?</p>
               <p class="status">Established framework; context-dependent application</p>
+              <a class="read-page" href="research/quantum/decoherence.html" aria-label="Read topic · Decoherence and open systems">Read topic</a>
             </article>
             <article id="classical-quantum-boundary">
               <h4>Quantum-to-classical transition</h4>
               <p>Research on the transition between quantum behavior and classical observations at larger scales.</p>
               <p class="question">How do scale, noise, and environmental coupling shape the quantum-to-classical transition?</p>
               <p class="status">Active foundational research</p>
+              <a class="read-page" href="research/quantum/classical-quantum-boundary.html" aria-label="Read topic · Quantum-to-classical transition">Read topic</a>
             </article>
           </details>
           <details class="area" id="information-and-correlations">
             <summary>Information and correlations</summary>
             <p>Which observations would distinguish quantum correlations from classical ones?</p>
+            <a class="read-page" href="research/quantum/information-and-correlations.html" aria-label="Read area overview · Information and correlations">Read area overview</a>
             <article id="entanglement-contextuality">
               <h4>Entanglement and contextuality</h4>
               <p>Nonclassical correlations and context dependence in quantum theory, which are often invoked in mind-matter discussions.</p>
               <p class="question">What operational evidence would establish these resources in a biological system?</p>
               <p class="status">Established quantum phenomena; brain relevance unestablished</p>
+              <a class="read-page" href="research/quantum/entanglement-contextuality.html" aria-label="Read topic · Entanglement and contextuality">Read topic</a>
             </article>
             <article id="quantum-information">
               <h4>Quantum information</h4>
               <p>Information-theoretic descriptions of states, transformations, measurements, and correlations.</p>
               <p class="question">Can information-theoretic tools clarify the physical claims made by consciousness theories?</p>
               <p class="status">Established research framework</p>
+              <a class="read-page" href="research/quantum/quantum-information.html" aria-label="Read topic · Quantum information">Read topic</a>
             </article>
           </details>
         </details>
         <details id="cognition" class="field" data-color="5">
           <summary>Quantum cognition</summary>
           <p>Uses quantum probability as a mathematical framework for cognitive data; this does not by itself propose quantum processes in the brain.</p>
+          <a class="read-page" href="research/cognition/index.html" aria-label="Read field overview · Quantum cognition">Read field overview</a>
           <details class="area" id="probability-and-context">
             <summary>Probability and context</summary>
             <p>Can a model predict how answering one question changes the answer to another?</p>
+            <a class="read-page" href="research/cognition/probability-and-context.html" aria-label="Read area overview · Probability and context">Read area overview</a>
             <article id="quantum-probability">
               <h4>Quantum probability models</h4>
               <p>A probability framework based on quantum states and measurements, used in some models of cognition.</p>
               <p class="question">When does this framework explain data better than classical probability models?</p>
               <p class="status">Active mathematical and empirical research</p>
+              <a class="read-page" href="research/cognition/quantum-probability.html" aria-label="Read topic · Quantum probability models">Read topic</a>
             </article>
             <article id="order-effects">
               <h4>Order and context effects</h4>
               <p>Changes in judgments that depend on the order in which questions or decisions are presented.</p>
               <p class="question">Can quantum probability predict order effects across new tasks and datasets?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/cognition/order-effects.html" aria-label="Read topic · Order and context effects">Read topic</a>
             </article>
           </details>
           <details class="area" id="choice-and-perception">
             <summary>Choice and perception</summary>
             <p>Which patterns of choice, recall or perception can a quantum probability model explain?</p>
+            <a class="read-page" href="research/cognition/choice-and-perception.html" aria-label="Read area overview · Choice and perception">Read area overview</a>
             <article id="decision-making">
               <h4>Decision-making and judgment</h4>
               <p>Models of choice and judgment, including situations where classical probability struggles to fit observed decisions.</p>
               <p class="question">Which model gives the strongest out-of-sample predictions for decision behavior?</p>
               <p class="status">Active empirical research</p>
+              <a class="read-page" href="research/cognition/decision-making.html" aria-label="Read topic · Decision-making and judgment">Read topic</a>
             </article>
             <article id="memory-perception">
               <h4>Memory, perception and concepts</h4>
               <p>Quantum-like approaches to memory, perception, categorization, and the effects of measurement or questioning.</p>
               <p class="question">Which cognitive tasks show repeatable gains from quantum-formal models?</p>
               <p class="status">Active model development</p>
+              <a class="read-page" href="research/cognition/memory-perception.html" aria-label="Read topic · Memory, perception and concepts">Read topic</a>
             </article>
           </details>
           <details class="area" id="computational-models">
             <summary>Computational models</summary>
             <p>How does each model perform on data that were withheld during fitting?</p>
+            <a class="read-page" href="research/cognition/computational-models.html" aria-label="Read area overview · Computational models">Read area overview</a>
             <article id="model-comparison">
               <h4>Model comparison and prediction</h4>
               <p>Comparisons between quantum-like cognitive models and classical probabilistic, Bayesian, or process models.</p>
               <p class="question">Are improvements due to quantum structure or to flexibility shared by many models?</p>
               <p class="status">Key methodological issue</p>
+              <a class="read-page" href="research/cognition/model-comparison.html" aria-label="Read topic · Model comparison and prediction">Read topic</a>
             </article>
             <article id="quantum-neural-networks">
               <h4>Quantum-inspired neural models</h4>
               <p>Quantum-inspired or quantum-computing approaches to neural-network models and cognitive computation.</p>
               <p class="question">What measurable advantage or explanatory benefit does the quantum formulation provide?</p>
               <p class="status">Emerging research area</p>
+              <a class="read-page" href="research/cognition/quantum-neural-networks.html" aria-label="Read topic · Quantum-inspired neural models">Read topic</a>
             </article>
           </details>
         </details>
         <details id="brain-quantum" class="field" data-color="6">
           <summary>Quantum processes in the brain</summary>
           <p>A distinct and unsettled question: whether physically quantum effects in neural tissue have a functional role relevant to consciousness.</p>
+          <a class="read-page" href="research/brain-quantum/index.html" aria-label="Read field overview · Quantum processes in the brain">Read field overview</a>
           <details class="area" id="biological-substrates">
             <summary>Biological substrates</summary>
             <p>Which biological structures could carry a proposed quantum state, and how could it affect a neuron?</p>
+            <a class="read-page" href="research/brain-quantum/biological-substrates.html" aria-label="Read area overview · Biological substrates">Read area overview</a>
             <article id="quantum-biology">
               <h4>Quantum biology: evidence and limits</h4>
               <p>Research on quantum effects in biological systems. Evidence in one biological process does not establish a quantum mechanism for consciousness.</p>
               <p class="question">Which quantum effects in living systems are experimentally established, and what explains their function?</p>
               <p class="status">Active field; applications vary in evidence</p>
+              <a class="read-page" href="research/brain-quantum/quantum-biology.html" aria-label="Read topic · Quantum biology: evidence and limits">Read topic</a>
             </article>
             <article id="microtubule-physics">
               <h4>Microtubule biophysics</h4>
               <p>Research into the physical properties of microtubules and whether any proposed quantum behavior is measurable in living neurons.</p>
               <p class="question">Are coherent or otherwise nonclassical states present under relevant physiological conditions?</p>
               <p class="status">Open empirical question</p>
+              <a class="read-page" href="research/brain-quantum/microtubule-physics.html" aria-label="Read topic · Microtubule biophysics">Read topic</a>
             </article>
             <article id="spin-mechanisms">
               <h4>Spin-based proposals</h4>
               <p>Proposals involving nuclear or electron spins, magnetic effects, and spin chemistry in neural tissue.</p>
               <p class="question">Can candidate spin effects be measured and linked causally to neural processing?</p>
               <p class="status">Speculative brain application</p>
+              <a class="read-page" href="research/brain-quantum/spin-mechanisms.html" aria-label="Read topic · Spin-based proposals">Read topic</a>
             </article>
           </details>
           <details class="area" id="coherence-and-timescales">
             <summary>Coherence and timescales</summary>
             <p>Could coherence survive long enough to influence the proposed neural process?</p>
+            <a class="read-page" href="research/brain-quantum/coherence-and-timescales.html" aria-label="Read area overview · Coherence and timescales">Read area overview</a>
             <article id="neural-coherence">
               <h4>Coherence in neural tissue</h4>
               <p>Claims that coherent quantum dynamics occur at neural or cellular scales and affect brain function.</p>
               <p class="question">What signals would demonstrate coherence in vivo and exclude classical explanations?</p>
               <p class="status">Open empirical question</p>
+              <a class="read-page" href="research/brain-quantum/neural-coherence.html" aria-label="Read topic · Coherence in neural tissue">Read topic</a>
             </article>
             <article id="decoherence-brain">
               <h4>Decoherence timescales</h4>
               <p>Estimates of how quickly candidate quantum states lose coherence in the warm, wet, interacting environment of the brain.</p>
               <p class="question">Do realistic decoherence times permit the proposed process to influence neural activity?</p>
               <p class="status">Essential quantitative constraint</p>
+              <a class="read-page" href="research/brain-quantum/decoherence-brain.html" aria-label="Read topic · Decoherence timescales">Read topic</a>
             </article>
           </details>
           <details class="area" id="mechanisms-and-tests">
             <summary>Mechanisms and tests</summary>
             <p>Which observations could distinguish Orch OR from competing accounts of neural activity?</p>
+            <a class="read-page" href="research/brain-quantum/mechanisms-and-tests.html" aria-label="Read area overview · Mechanisms and tests">Read area overview</a>
             <article id="orch-or">
               <h4>Orch OR and microtubules</h4>
               <p>Orchestrated objective reduction proposes that organized quantum processes in neuronal microtubules contribute to conscious moments.</p>
               <p class="question">Can the proposal produce distinctive predictions that survive biophysical and neuroscientific tests?</p>
               <p class="status">Controversial hypothesis; empirical status disputed</p>
+              <a class="read-page" href="research/brain-quantum/orch-or.html" aria-label="Read topic · Orch OR and microtubules">Read topic</a>
             </article>
             <article id="quantum-neuroscience-tests">
               <h4>Experiments and falsifiable predictions</h4>
               <p>Experimental strategies for testing quantum-mechanism claims in neural systems with measurable, discriminating predictions.</p>
               <p class="question">What experiment could separate a quantum mechanism from a classical biophysical account?</p>
               <p class="status">Research agenda</p>
+              <a class="read-page" href="research/brain-quantum/quantum-neuroscience-tests.html" aria-label="Read topic · Experiments and falsifiable predictions">Read topic</a>
             </article>
           </details>
         </details>
         <details id="philosophy" class="field" data-color="7">
           <summary>Philosophy of mind</summary>
           <p>Clarify what scientific findings could establish, and what remains a question about explanation or ontology.</p>
+          <a class="read-page" href="research/philosophy/index.html" aria-label="Read field overview · Philosophy of mind">Read field overview</a>
           <details class="area" id="mind-and-matter">
             <summary>Mind and matter</summary>
             <p>How do different views of mind and matter account for a unified experience?</p>
+            <a class="read-page" href="research/philosophy/mind-and-matter.html" aria-label="Read area overview · Mind and matter">Read area overview</a>
             <article id="mind-body">
               <h4>Mind–body theories</h4>
               <p>Philosophical accounts of the relation between mental properties, experience, and the physical world.</p>
               <p class="question">What commitments about mind and matter follow from each proposed account?</p>
               <p class="status">Ongoing philosophical debate</p>
+              <a class="read-page" href="research/philosophy/mind-body.html" aria-label="Read topic · Mind–body theories">Read topic</a>
             </article>
             <article id="physicalism">
               <h4>Physicalism and emergence</h4>
               <p>Views holding that consciousness is physical or wholly dependent on physical facts, with different accounts of what this entails.</p>
               <p class="question">Can physical explanations account for both function and felt experience?</p>
               <p class="status">Ongoing philosophical debate</p>
+              <a class="read-page" href="research/philosophy/physicalism.html" aria-label="Read topic · Physicalism and emergence">Read topic</a>
             </article>
             <article id="panpsychism">
               <h4>Panpsychism and neutral monism</h4>
               <p>Views that treat some form of experience or proto-experience as a basic and widespread feature of reality.</p>
               <p class="question">Can such views explain how unified complex consciousness arises?</p>
               <p class="status">Philosophical position</p>
+              <a class="read-page" href="research/philosophy/panpsychism.html" aria-label="Read topic · Panpsychism and neutral monism">Read topic</a>
             </article>
           </details>
           <details class="area" id="observers-and-explanation">
             <summary>Observers and explanation</summary>
             <p>How would a theory connect physical measurement to subjective experience?</p>
+            <a class="read-page" href="research/philosophy/observers-and-explanation.html" aria-label="Read area overview · Observers and explanation">Read area overview</a>
             <article id="observer-role">
               <h4>Observers and measurement</h4>
               <p>The role assigned to observers in quantum theory and the question of whether consciousness is physically necessary for measurement.</p>
               <p class="question">Does a proposed role for observers change predictions, or only the interpretation?</p>
               <p class="status">Foundational conceptual question</p>
+              <a class="read-page" href="research/philosophy/observer-role.html" aria-label="Read topic · Observers and measurement">Read topic</a>
             </article>
             <article id="explanation-levels">
               <h4>Levels of explanation</h4>
               <p>How explanations at physical, biological, neural, cognitive, and experiential levels relate to one another.</p>
               <p class="question">What explanatory bridge connects a proposed physical process to a conscious experience?</p>
               <p class="status">Interdisciplinary question</p>
+              <a class="read-page" href="research/philosophy/explanation-levels.html" aria-label="Read topic · Levels of explanation">Read topic</a>
             </article>
           </details>
           <details class="area" id="evaluating-claims">
             <summary>Evaluating claims</summary>
             <p>Which claims can experiments decide, and which depend on philosophical assumptions?</p>
+            <a class="read-page" href="research/philosophy/evaluating-claims.html" aria-label="Read area overview · Evaluating claims">Read area overview</a>
             <article id="science-claims">
               <h4>Evidence, uncertainty and scientific claims</h4>
               <p>Standards for evaluating claims: explicit mechanisms, quantitative constraints, independent tests, and clear alternatives.</p>
               <p class="question">Which parts of a proposal are established, plausible, disputed, or currently unsupported?</p>
               <p class="status">Evidence framework</p>
+              <a class="read-page" href="research/philosophy/science-claims.html" aria-label="Read topic · Evidence, uncertainty and scientific claims">Read topic</a>
             </article>
           </details>
         </details>
