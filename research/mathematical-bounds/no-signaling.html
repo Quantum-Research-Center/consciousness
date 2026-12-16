@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Relativistic no-signaling constraint · Research guide</title>
+  <meta name="description" content="Proof that local operations or state reduction on one subsystem leave the reduced density matrix of a spacelike-separated subsystem invariant.">
+  <link rel="stylesheet" href="../../consciousness.css">
+  <script defer src="../../reader.js"></script>
+</head>
+<body class="guide" data-color="2">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="toolbar">
+    <a class="back" href="../../index.html#no-signaling">← Research map</a>
+    <button id="font" aria-label="Increase reading text size" aria-pressed="false">Aa</button>
+    <button id="theme">Dark mode</button>
+    <button id="print">Print / PDF</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="title-page">
+        <nav aria-label="Breadcrumb"><a href="../index.html">Overview</a> <span aria-hidden="true">/</span> <a href="index.html">Mathematical postulates &amp; no-go theorems</a> <span aria-hidden="true">/</span> <a href="information-no-go.html">Information-theoretic no-go bounds</a></nav>
+        <h1>Relativistic no-signaling constraint</h1>
+        <p class="subtitle">Proof that local operations or state reduction on one subsystem leave the reduced density matrix of a spacelike-separated subsystem invariant.</p>
+      </header>
+      <section>
+        <h2>Core formulation</h2>
+        <p>For any bipartite state ρ_AB, performing any local POVM or unitary operation on subsystem A leaves the reduced density matrix ρ_B = Tr_A(ρ_AB) strictly invariant, ensuring ΔS(ρ_B) = 0.</p>
+      </section>
+      <section class="discussion">
+        <h2>Why observer-induced collapse cannot signal superluminally</h2>
+        <p>Even if an observer at A collapses an entangled pair into a definite eigenstate, the ensemble statistics accessible at B are obtained by averaging over A’s outcomes, which reproduces the exact pre-measurement reduced state ρ_B.</p>
+        <p>Gisin’s theorem further proves that any deterministic nonlinear modification to the Schrödinger equation (as in naive consciousness-induced collapse models) generically enables superluminal signaling unless carefully balanced by stochastic noise.</p>
+      </section>
+      <section id="directions">
+        <h2>Mathematical derivation roadmap</h2>
+        <ul>
+          <li>Prove Tr_A[(∑_k (M_k ⊗ I) ρ_AB (M_k† ⊗ I))] = Tr_A(ρ_AB) using cyclic invariance of the trace and ∑ M_k† M_k = I.</li>
+          <li>Show via Gisin’s construction how nonlinear state evolution violates no-signaling across entangled pairs.</li>
+          <li>Derive the constraint this places on observer-coupled Hamiltonians and collapse models.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Questions to explore</h2>
+        <ul>
+          <li>How does no-signaling restrict proposals for consciousness-induced collapse or nonlinear state updates?</li>
+          <li>Can any observer-dependent collapse rule modify quantum probabilities without violating relativistic causality?</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Further reading</h2>
+        <ul>
+          <li><a href="https://plato.stanford.edu/entries/bell-theorem/">Bell’s Theorem (SEP)</a></li>
+        </ul>
+      </section>
+    </article>
+    <nav aria-labelledby="explore">
+      <h2 id="explore">Related topics</h2>
+      <ul>
+          <li><a href="no-cloning-minds.html">No-cloning theorem &amp; quantum privacy of minds</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>

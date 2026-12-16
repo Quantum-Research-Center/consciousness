@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quantum probability &amp; non-commuting observables · Research guide</title>
+  <meta name="description" content="Replacing Kolmogorov Boolean event spaces with subspaces of a Hilbert space and the Born rule to model incompatible judgments.">
+  <link rel="stylesheet" href="../../consciousness.css">
+  <script defer src="../../reader.js"></script>
+</head>
+<body class="guide" data-color="6">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="toolbar">
+    <a class="back" href="../../index.html#quantum-probability">← Research map</a>
+    <button id="font" aria-label="Increase reading text size" aria-pressed="false">Aa</button>
+    <button id="theme">Dark mode</button>
+    <button id="print">Print / PDF</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="title-page">
+        <nav aria-label="Breadcrumb"><a href="../index.html">Overview</a> <span aria-hidden="true">/</span> <a href="index.html">Mathematical &amp; information-theoretic models</a> <span aria-hidden="true">/</span> <a href="quantum-cognition-formalism.html">Quantum probability &amp; Hilbert-space cognition</a></nav>
+        <h1>Quantum probability &amp; non-commuting observables</h1>
+        <p class="subtitle">Replacing Kolmogorov Boolean event spaces with subspaces of a Hilbert space and the Born rule to model incompatible judgments.</p>
+      </header>
+      <section>
+        <h2>Core formulation</h2>
+        <p>In Hilbert-space probability, events correspond to orthogonal projectors P_A, P_B, states to unit vectors |ψ⟩ or density operators ρ, and sequential probabilities to Tr(P_B P_A ρ P_A) via Lüders’ rule.</p>
+      </section>
+      <section class="discussion">
+        <h2>Non-commuting observables and the interference term</h2>
+        <p>When [P_A, P_B] ≠ 0, the quantum law of total probability acquires a cross-term 2 Re⟨ψ|P_A P_B (I−P_A)|ψ⟩ that violates classical additivity, offering a compact geometric account of conjunction and disjunction fallacies.</p>
+        <p>Because Hilbert-space models have continuous phase and rotation parameters, rigorous evaluation requires checking whether non-commutativity genuinely explains structure rather than merely adding free parameters.</p>
+      </section>
+      <section id="directions">
+        <h2>Mathematical derivation roadmap</h2>
+        <ul>
+          <li>Derive the quantum law of total probability P(B) = P(A)P(B|A) + P(Ā)P(B|Ā) + Int(A, B) from projective operators.</li>
+          <li>Prove Gleason’s theorem showing why the Born rule Tr(ρ P) is the unique probability measure on subspaces for dim(H) ≥ 3.</li>
+          <li>Formulate Lüders’ state-update rule and compare it with classical Bayesian conditioning.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Questions to explore</h2>
+        <ul>
+          <li>When does a non-commutative probability algebra outperform classical Bayesian models without overfitting?</li>
+          <li>Which structural axioms of human judgment uniquely select a complex Hilbert space over a classical or generalized probabilistic theory?</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Further reading</h2>
+        <ul>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/40608277/">An Overview of the Quantum Cognition Research Program</a></li>
+          <li><a href="https://plato.stanford.edu/entries/qt-quantlog/">Quantum Logic and Probability Theory (SEP)</a></li>
+        </ul>
+      </section>
+    </article>
+    <nav aria-labelledby="explore">
+      <h2 id="explore">Related topics</h2>
+      <ul>
+          <li><a href="order-effects.html">Order, context &amp; interference effects</a></li>
+          <li><a href="model-comparison.html">Formal comparison with classical &amp; Bayesian models</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>

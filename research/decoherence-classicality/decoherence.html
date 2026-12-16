@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environment-induced decoherence · Research guide</title>
+  <meta name="description" content="Tracing out environmental modes via Lindblad and Caldeira–Leggett master equations to derive off-diagonal suppression of the reduced density matrix.">
+  <link rel="stylesheet" href="../../consciousness.css">
+  <script defer src="../../reader.js"></script>
+</head>
+<body class="guide" data-color="3">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="toolbar">
+    <a class="back" href="../../index.html#decoherence">← Research map</a>
+    <button id="font" aria-label="Increase reading text size" aria-pressed="false">Aa</button>
+    <button id="theme">Dark mode</button>
+    <button id="print">Print / PDF</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <article>
+      <header class="title-page">
+        <nav aria-label="Breadcrumb"><a href="../index.html">Overview</a> <span aria-hidden="true">/</span> <a href="index.html">Decoherence &amp; the classical limit</a> <span aria-hidden="true">/</span> <a href="open-quantum-systems.html">Open quantum systems</a></nav>
+        <h1>Environment-induced decoherence</h1>
+        <p class="subtitle">Tracing out environmental modes via Lindblad and Caldeira–Leggett master equations to derive off-diagonal suppression of the reduced density matrix.</p>
+      </header>
+      <section>
+        <h2>Core formulation</h2>
+        <p>Tracing out an environment entangled with a system suppresses the off-diagonal coherence terms ρ_ij (i ≠ j) exponentially on the decoherence timescale τ_D, often many orders of magnitude faster than thermal relaxation.</p>
+      </section>
+      <section class="discussion">
+        <h2>Master equations and the limits of decoherence</h2>
+        <p>In a minimal spin-boson or collisional model, the off-diagonal element decays as ⟨E_i(t)|E_j(t)⟩ ~ exp(−t/τ_D). For a macroscopic dust grain in air or thermal radiation, τ_D is far shorter than any dynamical timescale.</p>
+        <p>Crucially, decoherence alone produces an improper mixture rather than a single definite outcome; it explains the disappearance of local interference without resolving why one specific outcome is experienced.</p>
+      </section>
+      <section id="directions">
+        <h2>Mathematical derivation roadmap</h2>
+        <ul>
+          <li>Derive the Lindblad master equation dρ/dt = −(i/ℏ)[H, ρ] + ∑_k γ_k (L_k ρ L_k† − ½{L_k† L_k, ρ}).</li>
+          <li>Solve the pure-dephasing spin-boson model and extract τ_D as a function of bath spectral density J(ω) and temperature T.</li>
+          <li>Distinguish mathematically between decoherence (basis diagonalization) and genuine wave-packet collapse.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Questions to explore</h2>
+        <ul>
+          <li>What does decoherence solve regarding apparent collapse, and what part of the measurement problem remains?</li>
+          <li>Why does diagonalization of the reduced density matrix not by itself explain the occurrence of a single definite event?</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Further reading</h2>
+        <ul>
+          <li><a href="https://plato.stanford.edu/entries/qm-decoherence/">The Role of Decoherence in Quantum Mechanics (SEP)</a></li>
+        </ul>
+      </section>
+    </article>
+    <nav aria-labelledby="explore">
+      <h2 id="explore">Related topics</h2>
+      <ul>
+          <li><a href="einselection-darwinism.html">Einselection &amp; Quantum Darwinism</a></li>
+          <li><a href="classical-quantum-boundary.html">Quantum-to-classical transition</a></li>
+      </ul>
+    </nav>
+  </main>
+</body>
+</html>

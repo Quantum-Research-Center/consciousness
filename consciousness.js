@@ -23,7 +23,7 @@
   const root = {
     id: 'research', label: 'Consciousness and quantum mechanics', depth: 0, children: [],
     pageLink: $('#directory > .read-page'),
-    description: 'What makes an experience conscious? Explore how researchers measure awareness, model thought and test proposed quantum mechanisms in the brain.'
+    description: 'Explore mathematical and quantum-mechanical formulations of consciousness: observer ontologies, no-go theorems, decoherence, objective collapse, physical substrates, and Hilbert-space models.'
   };
   const index = new Map([[root.id, root]]);
   function addChildren(parent, container) {
@@ -53,14 +53,19 @@
   addChildren(root, $('#directory'));
   const nodes = [...index.values()];
   const fields = root.children;
-  const shortNames = ['Experience', 'Neuroscience', 'States', 'Methods',
-    'Foundations', 'Cognition', 'Brain physics', 'Philosophy'];
+  const shortNames = ['Measurement', 'Physicists', 'Postulates', 'Decoherence',
+    'Collapse', 'Brain physics', 'Math models'];
   const count = level => nodes.filter(n => n.depth === level).length;
   $('#map-count').textContent = count(1) + ' fields · ' + count(2) + ' areas · ' + count(3) + ' topics';
   const readings = [...document.querySelectorAll('#readings a')];
   const relatedReading = {
-    consciousness: 1, neuroscience: 1, states: 1, methods: 1,
-    quantum: 0, cognition: 2, 'brain-quantum': 0, philosophy: 0
+    'measurement-observer': 0,
+    'physicists-positions': 0,
+    'mathematical-bounds': 0,
+    'decoherence-classicality': 1,
+    'collapse-and-gravity': 2,
+    'quantum-brain-physics': 0,
+    'mathematical-formulations': 3
   };
   const threads = [...document.querySelectorAll('#threads article')];
 
@@ -127,7 +132,7 @@
         add('div', '', 'links').append(...[...related].map(topicLink));
       }
       add('h4', 'Further reading');
-      const source = node.id === 'orch-or' ? 3 : relatedReading[node.field.id] ?? 0;
+      const source = node.id === 'orch-or' || node.id === 'diosi-penrose' ? 2 : relatedReading[node.field.id] ?? 0;
       detail.append(readings[source].cloneNode(true));
     }
     detail.scrollTop = 0;
@@ -201,7 +206,7 @@
     changeField();
   });
 
-  // A radial overview keeps the same eight sectors when changing detail.
+  // A radial overview keeps the same sectors when changing detail.
   // In a single field, spread the areas vertically so their topics have room.
   let width = 0, height = 0, zoom = 1, panX = 0, panY = 0;
   let hover = null, labels = [];
