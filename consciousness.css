@@ -190,6 +190,18 @@ footer { border-top: 1px solid var(--line); color: var(--muted); padding: 1.5rem
 .guide li::marker { color: var(--accent,var(--heading)) }
 .guide main > nav { padding-top: 1.5rem; border-top: 1px solid var(--line) }
 .guide main > nav ul { list-style: none; padding: 0; font: var(--ui)/1.6 var(--sans) }
+.diagram-figure {
+  margin: 1.4rem 0 1.8rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: 5px;
+  background: var(--card);
+}
+.diagram-figure svg { display: block; width: 100%; height: auto; font-family: var(--sans) }
+.diagram-figure figcaption {
+  margin-top: .85rem; padding-top: .75rem; border-top: 1px solid var(--line);
+  font: var(--ui)/1.55 var(--sans); color: var(--muted);
+}
+.diagram-node rect { transition: fill .15s ease, stroke-width .15s ease }
+.diagram-node:hover rect, .diagram-node:focus-visible rect { fill: var(--wash); stroke-width: 2.2 }
+.diagram-node:focus-visible { outline: none }
 
 @media (max-width: 960px) {
   .workspace { grid-template-columns: 206px minmax(0,1fr) }
