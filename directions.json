@@ -1,0 +1,1202 @@
+{
+ "measurement-problem": {
+  "directions": [
+   {
+    "title": "Derive the contradiction for a coupled apparatus",
+    "text": "Derive the pre-measurement unitary U|k⟩|A_0⟩ = |k⟩|A_k⟩ and show why linearity forbids a unitary map to a single outcome.",
+    "kind": "theory",
+    "builds_on": [
+     "vonneumann1932"
+    ]
+   },
+   {
+    "title": "Compare superpositions, improper mixtures and ensembles",
+    "text": "Compare the density matrix of a coherent superposition, an improper reduced mixture, and a proper classical ensemble.",
+    "kind": "theory",
+    "builds_on": [
+     "schlosshauer2005"
+    ]
+   },
+   {
+    "title": "Formalize Maudlin's trilemma",
+    "text": "Formalize Maudlin’s trilemma: completeness of |ψ⟩, strict linearity of evolution, and uniqueness of measurement outcomes.",
+    "kind": "theory",
+    "builds_on": [
+     "maudlin1995"
+    ]
+   }
+  ]
+ },
+ "von-neumann-chain": {
+  "directions": [
+   {
+    "title": "Prove that the cut can be moved",
+    "text": "Prove von Neumann’s cut-invariance for local observables acting on a three-part Hilbert space H_S ⊗ H_A ⊗ H_O.",
+    "kind": "theory",
+    "builds_on": [
+     "vonneumann1932"
+    ]
+   },
+   {
+    "title": "Find the observable that detects the cut",
+    "text": "Show how a global interference observable on H_S ⊗ H_A distinguishes a cut placed before versus after the apparatus.",
+    "kind": "theory",
+    "builds_on": [
+     "vonneumann1932",
+     "bong2020"
+    ]
+   },
+   {
+    "title": "Compare three ways to remove the cut",
+    "text": "Compare Bell’s local-beables requirement, Everett’s universal unitarity, and decoherence functionals.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bell1990",
+     "everett1957"
+    ]
+   }
+  ]
+ },
+ "wigner-friend": {
+  "directions": [
+   {
+    "title": "Calculate the visibility seen by Wigner",
+    "text": "Write the explicit entangled state of friend + lab from Wigner’s perspective and compute Wigner’s interference visibility.",
+    "kind": "computation",
+    "builds_on": [
+     "wigner1961"
+    ]
+   },
+   {
+    "title": "Derive the two no-go theorems",
+    "text": "Derive the Frauchiger–Renner contradiction and the Local Friendliness polytope inequalities.",
+    "kind": "theory",
+    "builds_on": [
+     "frauchiger2018",
+     "bong2020"
+    ]
+   },
+   {
+    "title": "Sort interpretations by the assumption they drop",
+    "text": "Identify which assumption each major interpretation (Copenhagen, Everett, Bohm, QBism, objective collapse) gives up.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bong2020"
+    ]
+   }
+  ]
+ },
+ "interpretations": {
+  "directions": [
+   {
+    "title": "Derive the Born rule in Everett's theory",
+    "text": "Derive the Everettian relative-state decomposition and the Deutsch–Wallace / envariance arguments for the Born rule.",
+    "kind": "theory",
+    "builds_on": [
+     "everett1957",
+     "deutsch1999",
+     "zurek2005"
+    ]
+   },
+   {
+    "title": "Write the Bohmian guidance and continuity equations",
+    "text": "Write the Bohmian guidance equation and continuity equation for probability density |ψ|².",
+    "kind": "theory",
+    "builds_on": [
+     "bohm1952"
+    ]
+   },
+   {
+    "title": "Compare facts in relational quantum mechanics and QBism",
+    "text": "Compare the relational fact structure of Rovelli’s RQM with the Dutch-book Born-rule constraints of QBism.",
+    "kind": "synthesis",
+    "builds_on": [
+     "rovelli1996",
+     "fuchs2014"
+    ]
+   }
+  ]
+ },
+ "von-neumann-wigner": {
+  "directions": [
+   {
+    "title": "Locate where linearity breaks in the chain",
+    "text": "Write the von Neumann chain across system, apparatus, brain, and ‘abstract ego’ and locate where linearity is broken.",
+    "kind": "theory",
+    "builds_on": [
+     "vonneumann1932",
+     "wigner1961"
+    ]
+   },
+   {
+    "title": "Analyze collapse driven by integrated information",
+    "text": "Analyze Chalmers–McQueen’s attempt to formalize consciousness-collapse via CSL coupled to integrated information Φ.",
+    "kind": "theory",
+    "builds_on": [
+     "chalmers2021"
+    ]
+   },
+   {
+    "title": "Trace Wigner's retreat to decoherence",
+    "text": "Check how Wigner’s later retreat connects to Zeh’s environmental decoherence.",
+    "kind": "synthesis",
+    "builds_on": [
+     "zeh1970"
+    ]
+   }
+  ]
+ },
+ "wheeler-participatory": {
+  "directions": [
+   {
+    "title": "Calculate delayed-choice amplitudes",
+    "text": "Calculate the Mach–Zehnder and quantum-eraser delayed-choice amplitudes step by step.",
+    "kind": "computation",
+    "builds_on": [
+     "wheeler1978",
+     "jacques2007"
+    ]
+   },
+   {
+    "title": "Show that delayed choice sends no signal",
+    "text": "Demonstrate why delayed-choice statistics strictly obey no-signaling and do not imply retrocausal communication.",
+    "kind": "theory",
+    "builds_on": [
+     "ghirardi1980"
+    ]
+   },
+   {
+    "title": "Contrast participation with branching and histories",
+    "text": "Contrast Wheeler’s participatory ‘It from Bit’ with Everettian branching and decoherent histories.",
+    "kind": "synthesis",
+    "builds_on": [
+     "everett1957",
+     "griffiths1984"
+    ]
+   }
+  ]
+ },
+ "schrodinger-singular-mind": {
+  "directions": [
+   {
+    "title": "Separate a passive witness from a coupled field",
+    "text": "Formulate the causal regress paradox separating a passive kinematic witness from a dynamically coupled field.",
+    "kind": "theory",
+    "builds_on": [
+     "schrodinger1958"
+    ]
+   },
+   {
+    "title": "Model individual experience as a partial trace",
+    "text": "Model how a global pure state could yield localized, individuated experiences via partial trace or filter operators.",
+    "kind": "theory",
+    "builds_on": [
+     "schrodinger1958",
+     "kraus1971"
+    ]
+   },
+   {
+    "title": "Contrast one mind with many localized minds",
+    "text": "Contrast the singular-field ontology against pluralist localized-mind hypotheses.",
+    "kind": "synthesis",
+    "builds_on": [
+     "schrodinger1958",
+     "wootters1982"
+    ]
+   }
+  ]
+ },
+ "stapp-quantum-zeno": {
+  "directions": [
+   {
+    "title": "Derive the Zeno survival probability",
+    "text": "Derive the quantum Zeno survival probability P_N(T) = [1 − (ΔE · T / (N ℏ))²]^N → 1 as N → ∞.",
+    "kind": "theory",
+    "builds_on": [
+     "misra1977"
+    ]
+   },
+   {
+    "title": "Compute the anti-Zeno regime",
+    "text": "Compute the anti-Zeno regime where environmental coupling accelerates rather than suppresses decay.",
+    "kind": "computation",
+    "builds_on": [
+     "misra1977"
+    ]
+   },
+   {
+    "title": "Compare Zeno rates with neural decoherence",
+    "text": "Compare the required Zeno interrogation rate 1/Δt against physiological neural decoherence rates.",
+    "kind": "computation",
+    "builds_on": [
+     "schwartz2005",
+     "tegmark2000"
+    ]
+   }
+  ]
+ },
+ "bell-shifty-split": {
+  "directions": [
+   {
+    "title": "Separate practical decoherence from exact beables",
+    "text": "Formalize Bell’s distinction between FAPP (for all practical purposes) decoherence and an exact beable ontology.",
+    "kind": "theory",
+    "builds_on": [
+     "bell1990"
+    ]
+   },
+   {
+    "title": "Contrast Bell's two exits with branching",
+    "text": "Contrast Bell’s two preferred exits from the shifty split—Bohmian trajectories and GRW spontaneous localization—against Everettian branching.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bohm1952",
+     "ghirardi1986",
+     "everett1957"
+    ]
+   },
+   {
+    "title": "Connect local causality to nonlocal beables",
+    "text": "Connect Bell’s theorem on local causality to the nonlocality required of any local-beable completion.",
+    "kind": "theory",
+    "builds_on": [
+     "bell1964",
+     "bell1976"
+    ]
+   }
+  ]
+ },
+ "everett-universal-wavefunction": {
+  "directions": [
+   {
+    "title": "Verify that observer records are consistent",
+    "text": "Derive Everett’s relative-state decomposition and verify that internal observer records are consistent across repeated measurements.",
+    "kind": "theory",
+    "builds_on": [
+     "everett1957"
+    ]
+   },
+   {
+    "title": "Work through two derivations of the Born rule",
+    "text": "Work through the Deutsch–Wallace decision-theoretic proof and Zurek’s envariance derivation of the Born rule.",
+    "kind": "theory",
+    "builds_on": [
+     "deutsch1999",
+     "zurek2005"
+    ]
+   },
+   {
+    "title": "Analyze identity and uncertainty under branching",
+    "text": "Analyze what Everettian branching implies for personal identity and subjective uncertainty.",
+    "kind": "synthesis",
+    "builds_on": [
+     "everett1957"
+    ]
+   }
+  ]
+ },
+ "feynman-operational-gravity": {
+  "directions": [
+   {
+    "title": "Compute the effect of a which-way record",
+    "text": "Compute the path-integral interference phase when a detector records which-way information in a double-slit setup.",
+    "kind": "computation",
+    "builds_on": [
+     "feynman1957"
+    ]
+   },
+   {
+    "title": "Derive the gravitational phase of two masses",
+    "text": "Derive the gravitational phase shift Δφ = (G m_1 m_2 / ℏ d) Δt in Feynman’s Chapel Hill / BMV two-mass superposition protocol.",
+    "kind": "computation",
+    "builds_on": [
+     "bose2017",
+     "marletto2017"
+    ]
+   },
+   {
+    "title": "Contrast entanglement with state reduction",
+    "text": "Contrast the two outcomes of Feynman’s 1957 dichotomy: gravity-mediated entanglement versus gravitational state reduction.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bose2017",
+     "penrose1996"
+    ]
+   }
+  ]
+ },
+ "witten-emergence": {
+  "directions": [
+   {
+    "title": "State the case for causal closure in the brain",
+    "text": "Formulate the effective-field-theory argument for causal closure at neural energy and length scales.",
+    "kind": "theory",
+    "builds_on": [
+     "chalmers1995"
+    ]
+   },
+   {
+    "title": "Compare weak and strong emergence",
+    "text": "Compare weak emergence (computational/dynamical) with strong emergence and fundamental-field proposals.",
+    "kind": "synthesis",
+    "builds_on": [
+     "chalmers1995"
+    ]
+   },
+   {
+    "title": "Say what would overturn the null hypothesis",
+    "text": "Identify what empirical anomaly would be required to overturn an emergent physicalist null hypothesis.",
+    "kind": "synthesis",
+    "builds_on": [
+     "witten2016"
+    ]
+   }
+  ]
+ },
+ "penrose-godel-gravity": {
+  "directions": [
+   {
+    "title": "Audit the step from logic to physics",
+    "text": "Audit the logical bridge from Gödel’s incompleteness theorem to the demand for non-computable physical law.",
+    "kind": "theory",
+    "builds_on": [
+     "penrose1994",
+     "feferman1995"
+    ]
+   },
+   {
+    "title": "Derive the collapse time from space-time geometry",
+    "text": "Derive the Diósi–Penrose collapse time τ_OR ≈ ℏ / E_G from spacetime Killing-vector mismatch.",
+    "kind": "theory",
+    "builds_on": [
+     "penrose1996"
+    ]
+   },
+   {
+    "title": "Check the synthesis against experiment",
+    "text": "Cross-check Penrose’s synthesis against underground X-ray bounds and microtubule decoherence timescales.",
+    "kind": "synthesis",
+    "builds_on": [
+     "donadi2021",
+     "tegmark2000"
+    ]
+   }
+  ]
+ },
+ "bohm-implicate-order": {
+  "directions": [
+   {
+    "title": "Derive the quantum potential",
+    "text": "Derive the quantum Hamilton–Jacobi equation and quantum potential Q = −(ℏ² / 2m)(∇²R / R) from the polar decomposition of ψ.",
+    "kind": "theory",
+    "builds_on": [
+     "bohm1952"
+    ]
+   },
+   {
+    "title": "Verify that the Born distribution is preserved",
+    "text": "Verify equivariance of the Born probability density ρ = |ψ|² under the guidance velocity v = ∇S / m.",
+    "kind": "theory",
+    "builds_on": [
+     "bohm1952",
+     "valentini2005"
+    ]
+   },
+   {
+    "title": "Decide whether active information adds dynamics",
+    "text": "Evaluate whether Bohm–Hiley ‘active information’ introduces new mathematical dynamics or remains an ontological reinterpretation.",
+    "kind": "synthesis",
+    "builds_on": [
+     "bohm1990"
+    ]
+   }
+  ]
+ },
+ "pbr-ontic-epistemic": {
+  "directions": [
+   {
+    "title": "Derive the entangled measurement basis",
+    "text": "Derive the four-state entangled PBR measurement basis {|ξ_1⟩, |ξ_2⟩, |ξ_3⟩, |ξ_4⟩} for |0⟩ and |+⟩ explicitly.",
+    "kind": "theory",
+    "builds_on": [
+     "pbr2012"
+    ]
+   },
+   {
+    "title": "Verify the exclusion of each preparation",
+    "text": "Verify that each outcome excludes one preparation with probability zero, forcing disjoint ontic supports.",
+    "kind": "theory",
+    "builds_on": [
+     "pbr2012"
+    ]
+   },
+   {
+    "title": "Analyze the loopholes",
+    "text": "Analyze the loopholes: relaxing preparation independence, retrocausality, or rejecting an ontic state space.",
+    "kind": "synthesis",
+    "builds_on": [
+     "lewis2012",
+     "harrigan2010"
+    ]
+   }
+  ]
+ },
+ "entanglement-contextuality": {
+  "directions": [
+   {
+    "title": "Derive the CHSH and Tsirelson bounds",
+    "text": "Derive the CHSH inequality |S| ≤ 2 and Tsirelson’s quantum bound 2√2 for the singlet state.",
+    "kind": "theory",
+    "builds_on": [
+     "chsh1969"
+    ]
+   },
+   {
+    "title": "Construct a magic-square proof",
+    "text": "Construct a minimal Kochen–Specker / Peres–Mermin magic-square proof of state-independent contextuality.",
+    "kind": "theory",
+    "builds_on": [
+     "kochen1967"
+    ]
+   },
+   {
+    "title": "Formulate witnesses for mixed states",
+    "text": "Formulate entanglement witnesses and PPT criteria for mixed states ρ.",
+    "kind": "theory",
+    "builds_on": [
+     "chsh1969"
+    ]
+   }
+  ]
+ },
+ "povms-histories": {
+  "directions": [
+   {
+    "title": "Prove Naimark's dilation theorem",
+    "text": "Prove Naimark’s dilation theorem connecting POVMs to projective measurements on an ancilla.",
+    "kind": "theory",
+    "builds_on": [
+     "kraus1971"
+    ]
+   },
+   {
+    "title": "Derive the consistency condition",
+    "text": "Derive the consistency condition Re D(α, α′) = 0 (α ≠ α′) for classical additivity of history probabilities.",
+    "kind": "theory",
+    "builds_on": [
+     "griffiths1984"
+    ]
+   },
+   {
+    "title": "Analyze the choice among consistent sets",
+    "text": "Analyze the set-selection problem: why conscious observers experience one quasi-classical framework among many consistent ones.",
+    "kind": "theory",
+    "builds_on": [
+     "dowker1996",
+     "gellmann1993"
+    ]
+   }
+  ]
+ },
+ "no-signaling": {
+  "directions": [
+   {
+    "title": "Prove no-signalling for local operations",
+    "text": "Prove Tr_A[(∑_k (M_k ⊗ I) ρ_AB (M_k† ⊗ I))] = Tr_A(ρ_AB) using cyclic invariance of the trace and ∑ M_k† M_k = I.",
+    "kind": "theory",
+    "builds_on": [
+     "ghirardi1980"
+    ]
+   },
+   {
+    "title": "Show how nonlinearity allows signals",
+    "text": "Show via Gisin’s construction how nonlinear state evolution violates no-signaling across entangled pairs.",
+    "kind": "theory",
+    "builds_on": [
+     "gisin1990"
+    ]
+   },
+   {
+    "title": "Constrain observer-coupled dynamics",
+    "text": "Derive the constraint this places on observer-coupled Hamiltonians and collapse models.",
+    "kind": "theory",
+    "builds_on": [
+     "gisin1990",
+     "chalmers2021"
+    ]
+   }
+  ]
+ },
+ "no-cloning-minds": {
+  "directions": [
+   {
+    "title": "Prove the no-cloning theorem",
+    "text": "Prove the Wootters–Zurek no-cloning theorem from inner-product preservation ⟨ψ|φ⟩ = ⟨ψ|φ⟩².",
+    "kind": "theory",
+    "builds_on": [
+     "wootters1982"
+    ]
+   },
+   {
+    "title": "Extend the proof to mixed states",
+    "text": "Extend the proof to mixed states via the no-broadcasting theorem.",
+    "kind": "theory",
+    "builds_on": [
+     "barnum1996"
+    ]
+   },
+   {
+    "title": "Follow a state through teleportation",
+    "text": "Work through the quantum teleportation protocol and verify why the original state is irreversibly erased.",
+    "kind": "theory",
+    "builds_on": [
+     "bennett1993"
+    ]
+   }
+  ]
+ },
+ "decoherence": {
+  "directions": [
+   {
+    "title": "Derive the Lindblad master equation",
+    "text": "Derive the Lindblad master equation dρ/dt = −(i/ℏ)[H, ρ] + ∑_k γ_k (L_k ρ L_k† − ½{L_k† L_k, ρ}).",
+    "kind": "theory",
+    "builds_on": [
+     "lindblad1976"
+    ]
+   },
+   {
+    "title": "Solve the pure-dephasing model",
+    "text": "Solve the pure-dephasing spin-boson model and extract τ_D as a function of bath spectral density J(ω) and temperature T.",
+    "kind": "computation",
+    "builds_on": [
+     "caldeira1983"
+    ]
+   },
+   {
+    "title": "Distinguish decoherence from collapse",
+    "text": "Distinguish mathematically between decoherence (basis diagonalization) and genuine wave-packet collapse.",
+    "kind": "theory",
+    "builds_on": [
+     "schlosshauer2005"
+    ]
+   }
+  ]
+ },
+ "einselection-darwinism": {
+  "directions": [
+   {
+    "title": "Derive the criterion for pointer states",
+    "text": "Derive the commutation criterion [H_int, P_k] = 0 for exact pointer states.",
+    "kind": "theory",
+    "builds_on": [
+     "zurek1981"
+    ]
+   },
+   {
+    "title": "Calculate the redundancy of records",
+    "text": "Calculate the redundancy R_δ from the classical plateau of the partial-information plot I(S : F_f) versus fragment fraction f.",
+    "kind": "computation",
+    "builds_on": [
+     "ollivier2004",
+     "zurek2009"
+    ]
+   },
+   {
+    "title": "Show that discord vanishes for pointer observables",
+    "text": "Show how quantum discord vanishes for redundantly encoded pointer observables.",
+    "kind": "theory",
+    "builds_on": [
+     "ollivier2004"
+    ]
+   }
+  ]
+ },
+ "classical-quantum-boundary": {
+  "directions": [
+   {
+    "title": "Compute visibility against mass and pressure",
+    "text": "Compute fringe visibility V = exp(−Γ t) as a function of particle mass, blackbody emission, and background gas pressure.",
+    "kind": "computation",
+    "builds_on": [
+     "joos1985"
+    ]
+   },
+   {
+    "title": "Compare decoherence with collapse predictions",
+    "text": "Compare standard decoherence visibility curves against GRW/CSL and Diósi–Penrose predictions.",
+    "kind": "computation",
+    "builds_on": [
+     "ghirardi1990",
+     "nimmrichter2013"
+    ]
+   },
+   {
+    "title": "Rank experiments by macroscopicity",
+    "text": "Evaluate macroscopicity measures (Nimmrichter–Hornberger μ) across current and planned experiments.",
+    "kind": "synthesis",
+    "builds_on": [
+     "nimmrichter2013",
+     "pedalino2025"
+    ]
+   }
+  ]
+ },
+ "decoherence-brain": {
+  "directions": [
+   {
+    "title": "Derive Tegmark's scattering formula",
+    "text": "Derive Tegmark’s scattering formula τ_D ≈ (D² √(m k_B T)) / (N g² q² e⁴) and verify each biophysical parameter.",
+    "kind": "computation",
+    "builds_on": [
+     "tegmark2000"
+    ]
+   },
+   {
+    "title": "Compare the two sets of parameters",
+    "text": "Compare Tegmark’s parameters against Hagan–Hameroff–Tuszyński’s dielectric and separation revisions.",
+    "kind": "computation",
+    "builds_on": [
+     "tegmark2000",
+     "hagan2002"
+    ]
+   },
+   {
+    "title": "Contrast charges with nuclear spins",
+    "text": "Contrast charge-superposition τ_D against nuclear-spin relaxation times T_1 and T_2 in solution.",
+    "kind": "computation",
+    "builds_on": [
+     "fisher2015",
+     "player2018"
+    ]
+   }
+  ]
+ },
+ "decoherence-free-subspaces": {
+  "directions": [
+   {
+    "title": "Derive the condition for protection",
+    "text": "Derive the algebraic condition L_k |ψ⟩ = c_k |ψ⟩ for a subspace to be decoherence-free under Lindblad evolution.",
+    "kind": "theory",
+    "builds_on": [
+     "lidar1998"
+    ]
+   },
+   {
+    "title": "Compute the relaxation of spin-1/2 nuclei",
+    "text": "Show why spin-1/2 nuclei (I = 1/2, Q = 0) avoid quadrupolar relaxation and compute their residual dipolar T_2 rate.",
+    "kind": "computation",
+    "builds_on": [
+     "player2018"
+    ]
+   },
+   {
+    "title": "Test protection against broken symmetry",
+    "text": "Analyze the stability of a DFS against small symmetry-breaking perturbations.",
+    "kind": "computation",
+    "builds_on": [
+     "lidar1998",
+     "agarwal2023"
+    ]
+   }
+  ]
+ },
+ "collapse-theories": {
+  "directions": [
+   {
+    "title": "Verify that the average state evolves linearly",
+    "text": "Write the Itô stochastic Schrödinger equation for CSL and verify that E[|ψ⟩⟨ψ|] obeys a linear Lindblad equation.",
+    "kind": "theory",
+    "builds_on": [
+     "ghirardi1990",
+     "lindblad1976"
+    ]
+   },
+   {
+    "title": "Derive the heating rate of a free particle",
+    "text": "Derive the energy-increase rate d⟨H⟩/dt ∝ λ ℏ² / (m r_C²) for a free particle under CSL.",
+    "kind": "computation",
+    "builds_on": [
+     "ghirardi1990"
+    ]
+   },
+   {
+    "title": "Map the excluded parameters",
+    "text": "Map current experimental exclusion bounds in the (λ, r_C) parameter plane.",
+    "kind": "synthesis",
+    "builds_on": [
+     "carlesso2022",
+     "arnquist2022"
+    ]
+   }
+  ]
+ },
+ "spin-csl-fields": {
+  "directions": [
+   {
+    "title": "Quantize the field and its coupling to spin",
+    "text": "Perform canonical quantization of a free scalar field Φ_C and write a gauge-consistent axial-spin interaction Lagrangian.",
+    "kind": "theory",
+    "builds_on": [
+     "moody1984",
+     "dobrescu2006"
+    ]
+   },
+   {
+    "title": "Derive the force and apply the limits",
+    "text": "Derive the induced spin-dependent potential V(r) and apply Eöt-Wash and stellar-cooling upper bounds on g_C.",
+    "kind": "computation",
+    "builds_on": [
+     "dobrescu2006",
+     "heckel2008"
+    ]
+   },
+   {
+    "title": "Compute the largest allowed phase shift",
+    "text": "Compute the maximum accumulated spin phase shift Δφ = ΔE · τ / ℏ within a Posner-molecule coherence window.",
+    "kind": "computation",
+    "builds_on": [
+     "terrano2015",
+     "fisher2015"
+    ]
+   }
+  ]
+ },
+ "diosi-penrose": {
+  "directions": [
+   {
+    "title": "Evaluate the self-energy of a displaced sphere",
+    "text": "Evaluate E_G explicitly for a homogeneous sphere of mass M and radius R displaced by distance d.",
+    "kind": "computation",
+    "builds_on": [
+     "penrose1996",
+     "diosi1987"
+    ]
+   },
+   {
+    "title": "Show why a cutoff is needed",
+    "text": "Show why a UV cutoff R_0 is mathematically required and derive the resulting spontaneous X-ray radiation rate.",
+    "kind": "theory",
+    "builds_on": [
+     "diosi1987",
+     "donadi2021"
+    ]
+   },
+   {
+    "title": "Compare the cutoff with biological timescales",
+    "text": "Compare the Gran Sasso exclusion bound R_0 against the cutoff scales needed for biological OR timescales.",
+    "kind": "computation",
+    "builds_on": [
+     "donadi2021",
+     "derakhshani2022"
+    ]
+   }
+  ]
+ },
+ "godel-noncomputability": {
+  "directions": [
+   {
+    "title": "Write out the incompleteness proofs",
+    "text": "Write the formal proof of Gödel’s first and second incompleteness theorems and the diagonal lemma.",
+    "kind": "theory",
+    "builds_on": [
+     "godel1931"
+    ]
+   },
+   {
+    "title": "Show where the critique applies",
+    "text": "Formalize Penrose’s ‘knowably sound’ assumption and show precisely where Feferman and Putnam’s critique intervenes.",
+    "kind": "theory",
+    "builds_on": [
+     "penrose1994",
+     "feferman1995"
+    ]
+   },
+   {
+    "title": "Distinguish non-computable from random",
+    "text": "Distinguish non-computability (uncomputable functions) from quantum randomness (stochastic collapse).",
+    "kind": "theory",
+    "builds_on": [
+     "penrose1994"
+    ]
+   }
+  ]
+ },
+ "orch-or": {
+  "directions": [
+   {
+    "title": "Calculate how many dimers must be displaced",
+    "text": "Calculate the number of displaced tubulin dimers or nuclei required to achieve τ_OR = ℏ / E_G ≈ 25 ms.",
+    "kind": "computation",
+    "builds_on": [
+     "hameroff2014",
+     "derakhshani2022"
+    ]
+   },
+   {
+    "title": "Compare the required and estimated coherence",
+    "text": "Compare the required coherence window against thermal decoherence estimates in microtubules.",
+    "kind": "computation",
+    "builds_on": [
+     "tegmark2000",
+     "hagan2002"
+    ]
+   },
+   {
+    "title": "Ask what anaesthetic experiments test",
+    "text": "Evaluate how anesthetic-binding experiments on tubulin optical states test—or fail to test—the gravitational collapse component.",
+    "kind": "synthesis",
+    "builds_on": [
+     "kalra2023",
+     "khan2024"
+    ]
+   }
+  ]
+ },
+ "quantum-biology": {
+  "directions": [
+   {
+    "title": "Derive the radical-pair Hamiltonian",
+    "text": "Derive the singlet–triplet spin Hamiltonian H = g μ_B B · (S_1 + S_2) + ∑ A_i I_i · S_i for a cryptochrome radical pair.",
+    "kind": "theory",
+    "builds_on": [
+     "ritz2000"
+    ]
+   },
+   {
+    "title": "Compute the yield against field direction",
+    "text": "Compute the singlet yield Φ_S as a function of magnetic field inclination θ using the Haberkorn master equation.",
+    "kind": "computation",
+    "builds_on": [
+     "ritz2000",
+     "xu2021"
+    ]
+   },
+   {
+    "title": "Compare spectral densities with neural candidates",
+    "text": "Compare photosynthetic exciton-phonon spectral densities with proposed neural substrates.",
+    "kind": "computation",
+    "builds_on": [
+     "cao2020"
+    ]
+   }
+  ]
+ },
+ "microtubule-physics": {
+  "directions": [
+   {
+    "title": "Construct the exciton Hamiltonian",
+    "text": "Construct the Frenkel exciton Hamiltonian H = ∑ ε_n |n⟩⟨n| + ∑ J_nm |n⟩⟨m| for a tubulin tryptophan network.",
+    "kind": "computation",
+    "builds_on": [
+     "babcock2024"
+    ]
+   },
+   {
+    "title": "Derive superradiant decay under disorder",
+    "text": "Derive the Dicke superradiant decay enhancement Γ_SR = N Γ_0 and its robustness to static disorder and thermal dephasing.",
+    "kind": "computation",
+    "builds_on": [
+     "babcock2024"
+    ]
+   },
+   {
+    "title": "Evaluate the threshold for Fröhlich condensation",
+    "text": "Evaluate the energy-pumping threshold and damping rates in Fröhlich’s rate equations.",
+    "kind": "computation",
+    "builds_on": [
+     "frohlich1968",
+     "reimers2009"
+    ]
+   }
+  ]
+ },
+ "spin-mechanisms": {
+  "directions": [
+   {
+    "title": "Calculate the relaxation of tumbling clusters",
+    "text": "Derive the nuclear magnetic dipole–dipole Hamiltonian and Redfield relaxation rate 1/T_2 for ³¹P spins in tumbling Posner clusters.",
+    "kind": "computation",
+    "builds_on": [
+     "player2018"
+    ]
+   },
+   {
+    "title": "Analyze how spin states select binding",
+    "text": "Analyze the symmetry-selection rules connecting ³¹P nuclear singlet states to Posner-pair binding rates.",
+    "kind": "theory",
+    "builds_on": [
+     "fisher2015"
+    ]
+   },
+   {
+    "title": "Model the effect of lithium isotopes",
+    "text": "Model lithium-isotope (⁶Li vs. ⁷Li) nuclear-spin perturbation of Posner cluster coherence.",
+    "kind": "computation",
+    "builds_on": [
+     "fisher2015",
+     "ettenberg2020"
+    ]
+   }
+  ]
+ },
+ "quantum-brain-dynamics": {
+  "directions": [
+   {
+    "title": "Derive the symmetry breaking of a dipole field",
+    "text": "Derive the SU(2) / SO(3) spontaneous symmetry breaking of a molecular dipole field and its Goldstone dispersion relation.",
+    "kind": "theory",
+    "builds_on": [
+     "ricciardi1967"
+    ]
+   },
+   {
+    "title": "Write the doubled thermal vacuum",
+    "text": "Write Vitiello’s doubled-Hilbert-space thermal vacuum |0(β)⟩ via Bogoliubov transformations.",
+    "kind": "theory",
+    "builds_on": [
+     "vitiello1995"
+    ]
+   },
+   {
+    "title": "Test dipole waves against body temperature",
+    "text": "Test the thermal stability of dipole-wave quanta against k_B T at 310 K.",
+    "kind": "computation",
+    "builds_on": [
+     "vitiello1995"
+    ]
+   }
+  ]
+ },
+ "neural-coherence": {
+  "directions": [
+   {
+    "title": "Define the witnesses and inequalities",
+    "text": "Define entanglement witnesses W, negativity N(ρ), and Leggett–Garg inequalities K_3 ≤ 1.",
+    "kind": "theory",
+    "builds_on": [
+     "leggett1985"
+    ]
+   },
+   {
+    "title": "Evaluate noise and loopholes",
+    "text": "Evaluate the signal-to-noise and loophole requirements for nonclassicality witnesses in noisy biological NMR/optical signals.",
+    "kind": "computation",
+    "builds_on": [
+     "kerskens2022"
+    ]
+   },
+   {
+    "title": "Contrast quantum coherence with phase locking",
+    "text": "Contrast quantum coherence measures (l_1-norm, relative entropy of coherence) with classical phase-locking value.",
+    "kind": "synthesis",
+    "builds_on": [
+     "kerskens2022"
+    ]
+   }
+  ]
+ },
+ "quantum-neuroscience-tests": {
+  "directions": [
+   {
+    "title": "Separate mass effects from spin effects",
+    "text": "Calculate the kinetic isotope mass-shift versus nuclear-spin hyperfine/quadrupolar differences for ¹²⁹Xe/¹³¹Xe and ⁶Li/⁷Li.",
+    "kind": "computation",
+    "builds_on": [
+     "li2018",
+     "ettenberg2020"
+    ]
+   },
+   {
+    "title": "Design a blinded replication",
+    "text": "Design blinded replication protocols separating nuclear-spin effects from mass-dependent diffusion or binding kinetics.",
+    "kind": "experiment",
+    "builds_on": [
+     "li2018",
+     "ettenberg2020"
+    ]
+   },
+   {
+    "title": "Combine the bounds in one exclusion plot",
+    "text": "Combine astrophysical, fifth-force, and underground X-ray bounds into a unified exclusion plot for quantum-consciousness models.",
+    "kind": "synthesis",
+    "builds_on": [
+     "donadi2021",
+     "heckel2008"
+    ]
+   }
+  ]
+ },
+ "quantum-iit": {
+  "directions": [
+   {
+    "title": "Define quantum cause and effect repertoires",
+    "text": "Define quantum cause–effect repertoires using CPTP channels and the Petz recovery map.",
+    "kind": "theory",
+    "builds_on": [
+     "zanardi2018",
+     "kleiner2020"
+    ]
+   },
+   {
+    "title": "Compute integrated information of small networks",
+    "text": "Compute Φ_Q = min_MIP D(ρ ‖ ρ_A ⊗ ρ_B) for maximally entangled, separable, and partially decohered qubit networks.",
+    "kind": "computation",
+    "builds_on": [
+     "zanardi2018",
+     "albantakis2023"
+    ]
+   },
+   {
+    "title": "Follow integrated information under decoherence",
+    "text": "Analyze how Φ_Q scales under environmental decoherence and compare it with quantum discord D(A|B).",
+    "kind": "computation",
+    "builds_on": [
+     "albantakis2023"
+    ]
+   }
+  ]
+ },
+ "entanglement-binding": {
+  "directions": [
+   {
+    "title": "Prove that parts of an entangled state are mixed",
+    "text": "Prove via Schmidt decomposition why an entangled pure state has mixed reduced states ρ_A = Tr_B(|Ψ⟩⟨Ψ|) with S(ρ_A) > 0.",
+    "kind": "theory",
+    "builds_on": [
+     "schrodinger1935"
+    ]
+   },
+   {
+    "title": "Compare measures of entanglement as models of unity",
+    "text": "Compare entanglement entropy and multipartite entanglement measures (tangle, genuine multipartite entanglement) as models of unity.",
+    "kind": "synthesis",
+    "builds_on": [
+     "coffman2000"
+    ]
+   },
+   {
+    "title": "Weigh monogamy against binding many features",
+    "text": "Evaluate the trade-off between entanglement monogamy and high-dimensional feature binding.",
+    "kind": "theory",
+    "builds_on": [
+     "coffman2000"
+    ]
+   }
+  ]
+ },
+ "quantum-information": {
+  "directions": [
+   {
+    "title": "Derive the operator-sum form",
+    "text": "Derive the Kraus operator-sum representation from Stinespring dilation E(ρ) = Tr_E[U(ρ ⊗ |0⟩⟨0|)U†].",
+    "kind": "theory",
+    "builds_on": [
+     "kraus1971"
+    ]
+   },
+   {
+    "title": "Prove the limits on observer channels",
+    "text": "Prove the monotonicity of relative entropy (data-processing inequality) and Holevo’s bound χ(ρ) for observer channels.",
+    "kind": "theory",
+    "builds_on": [
+     "lindblad1975"
+    ]
+   },
+   {
+    "title": "Model conscious access as a family of filters",
+    "text": "Model coarse-grained conscious access as a parameterized family of CPTP filter maps.",
+    "kind": "theory",
+    "builds_on": [
+     "kraus1971"
+    ]
+   }
+  ]
+ },
+ "quantum-probability": {
+  "directions": [
+   {
+    "title": "Derive the interference term",
+    "text": "Derive the quantum law of total probability P(B) = P(A)P(B|A) + P(Ā)P(B|Ā) + Int(A, B) from projective operators.",
+    "kind": "theory",
+    "builds_on": [
+     "busemeyer2011"
+    ]
+   },
+   {
+    "title": "Prove Gleason's theorem",
+    "text": "Prove Gleason’s theorem showing why the Born rule Tr(ρ P) is the unique probability measure on subspaces for dim(H) ≥ 3.",
+    "kind": "theory",
+    "builds_on": [
+     "gleason1957"
+    ]
+   },
+   {
+    "title": "Compare Lüders' rule with Bayesian updating",
+    "text": "Formulate Lüders’ state-update rule and compare it with classical Bayesian conditioning.",
+    "kind": "theory",
+    "builds_on": [
+     "luders1951"
+    ]
+   }
+  ]
+ },
+ "order-effects": {
+  "directions": [
+   {
+    "title": "Prove the question order equality",
+    "text": "Prove the QQ equality q = 0 algebraically using cyclic invariance of the trace and P² = P.",
+    "kind": "theory",
+    "builds_on": [
+     "wang2013"
+    ]
+   },
+   {
+    "title": "Generalize to unsharp measurements",
+    "text": "Show how generalizing from projective measurements to POVMs breaks the exact QQ equality and quantifies response replicability.",
+    "kind": "theory",
+    "builds_on": [
+     "khrennikov2014"
+    ]
+   },
+   {
+    "title": "Connect order effects to contextuality",
+    "text": "Connect cognitive order effects to Dzhafarov’s Contextuality-by-Default (CbD) inequality.",
+    "kind": "theory",
+    "builds_on": [
+     "dzhafarov2016"
+    ]
+   }
+  ]
+ },
+ "model-comparison": {
+  "directions": [
+   {
+    "title": "Count parameters and compare geometry",
+    "text": "Derive the parameter count and Fisher information geometry of low-dimensional Hilbert-space vs. classical Markov models.",
+    "kind": "computation",
+    "builds_on": [
+     "busemeyer2015"
+    ]
+   },
+   {
+    "title": "Compare predictions on held-out data",
+    "text": "Compare out-of-sample log-likelihood and Bayes factors on sequential-judgment benchmarks.",
+    "kind": "computation",
+    "builds_on": [
+     "busemeyer2015",
+     "huang2025"
+    ]
+   },
+   {
+    "title": "Find what a classical model cannot imitate",
+    "text": "Formulate exact conditions under which a quantum-formal model cannot be reproduced by a classical latent-variable model of equal complexity.",
+    "kind": "theory",
+    "builds_on": [
+     "dzhafarov2016",
+     "cervantes2018"
+    ]
+   }
+  ]
+ }
+}

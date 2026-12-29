@@ -1,0 +1,1416 @@
+{
+ "measurement-problem": {
+  "overview": "The Dirac–von Neumann postulates specify two incompatible dynamics: continuous unitary evolution (iℏ ∂t|ψ⟩ = H|ψ⟩) for isolated systems, and discontinuous projective reduction (|ψ⟩ → P_k|ψ⟩ / ‖P_k|ψ⟩‖) with Born probabilities p_k = ⟨ψ|P_k|ψ⟩ upon measurement.",
+  "steps": [
+   {
+    "year": 1932,
+    "paper": "vonneumann1932",
+    "ref": null,
+    "stage": "origin",
+    "text": "Von Neumann wrote down the two rules of change side by side: unitary evolution for an isolated system and a discontinuous change at measurement.",
+    "status": "open"
+   },
+   {
+    "year": 1995,
+    "paper": "maudlin1995",
+    "ref": null,
+    "stage": "development",
+    "text": "Maudlin showed that completeness of the wave function, linear evolution and single outcomes cannot all hold, so every interpretation gives up at least one.",
+    "status": "open"
+   },
+   {
+    "year": 2004,
+    "paper": "schlosshauer2005",
+    "ref": null,
+    "stage": "current",
+    "text": "A review of decoherence describes how far it reduces the problem under each interpretation. It does not by itself select one outcome.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A derivation of single outcomes from linear dynamics, or an observed deviation from linear dynamics, would move this node."
+ },
+ "von-neumann-chain": {
+  "overview": "Von Neumann’s chain models measurement as a cascade of unitary couplings from microscopic system to detector, sensory apparatus, and brain state. The Heisenberg cut marks the formal partition where quantum amplitudes are replaced by classical probabilities.",
+  "steps": [
+   {
+    "year": 1932,
+    "paper": "vonneumann1932",
+    "ref": null,
+    "stage": "origin",
+    "text": "Von Neumann followed the chain from system to instrument to observer and showed that the boundary can be placed at any link.",
+    "status": "established"
+   },
+   {
+    "year": 1957,
+    "paper": "everett1957",
+    "ref": null,
+    "stage": "development",
+    "text": "Everett removed the boundary by applying unitary evolution to the observer too.",
+    "status": "established"
+   },
+   {
+    "year": 1990,
+    "paper": "bell1990",
+    "ref": null,
+    "stage": "setback",
+    "text": "Bell objected that a fundamental theory should not depend on a boundary that nobody can locate, and called it a shifty split.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The mathematics is settled. Whether nature has a cut at all depends on interference experiments with ever larger systems."
+ },
+ "wigner-friend": {
+  "overview": "Eugene Wigner asked how an external observer (Wigner) describes an isolated laboratory in which a friend measures a qubit. Treating the friend unitarily leaves the lab in a macroscopic superposition, whereas the friend experiences a definite outcome.",
+  "steps": [
+   {
+    "year": 1961,
+    "paper": "wigner1961",
+    "ref": null,
+    "stage": "origin",
+    "text": "Wigner described a friend who measures inside a closed laboratory, and asked which state an observer outside should assign.",
+    "status": "open"
+   },
+   {
+    "year": 2018,
+    "paper": "brukner2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Brukner joined two such laboratories to a Bell test and turned the puzzle into a no-go theorem.",
+    "status": "established"
+   },
+   {
+    "year": 2018,
+    "paper": "frauchiger2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Frauchiger and Renner showed that agents who apply quantum theory to one another can reach contradictory conclusions.",
+    "status": "established"
+   },
+   {
+    "year": 2019,
+    "paper": "proietti2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A six-photon experiment violated the associated inequality. Photons stood in for the observers, so no real observer was in superposition.",
+    "status": "established"
+   },
+   {
+    "year": 2020,
+    "paper": "bong2020",
+    "ref": null,
+    "stage": "current",
+    "text": "The Local Friendliness theorem rests on weaker assumptions than Bell's theorem and so constrains more theories.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The theorem is proved. An experiment with a friend more like an observer, such as an agent on a quantum computer, would give it physical weight."
+ },
+ "interpretations": {
+  "overview": "Everett’s relative-state formulation retains pure unitary evolution without collapse; de Broglie–Bohm theory adds deterministic particle trajectories guided by the wavefunction; relational QM and QBism treat quantum states as relative to an interacting system or an agent’s beliefs.",
+  "steps": [
+   {
+    "year": 1952,
+    "paper": "bohm1952",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bohm gave a deterministic theory with definite particle positions that reproduces quantum predictions.",
+    "status": "partial"
+   },
+   {
+    "year": 1957,
+    "paper": "everett1957",
+    "ref": null,
+    "stage": "development",
+    "text": "Everett kept only the unitary evolution and let each outcome occur relative to a state of the observer.",
+    "status": "partial"
+   },
+   {
+    "year": 1996,
+    "paper": "rovelli1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Rovelli proposed that states and facts are relative to the interacting systems.",
+    "status": "partial"
+   },
+   {
+    "year": 2014,
+    "paper": "fuchs2014",
+    "ref": null,
+    "stage": "current",
+    "text": "QBism reads quantum states as an agent's beliefs. The interpretations agree on the statistics, so their differences remain conceptual.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A derivation of the Born rule that all sides accept as free of circularity would settle one of the main open points."
+ },
+ "von-neumann-wigner": {
+  "overview": "John von Neumann (1932) observed that the measurement cut could be pushed all the way to the observer’s ‘abstract ego’, and Eugene Wigner (1961) explicitly proposed that conscious awareness alters linear Schrödinger evolution to produce definite outcomes.",
+  "steps": [
+   {
+    "year": 1932,
+    "paper": "vonneumann1932",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Von Neumann showed that the cut can be pushed as far as the observer, without claiming that awareness causes the collapse.",
+    "status": null
+   },
+   {
+    "year": 1961,
+    "paper": "wigner1961",
+    "ref": null,
+    "stage": "origin",
+    "text": "Wigner proposed that the equations of motion change when a conscious being takes part.",
+    "status": "claimed"
+   },
+   {
+    "year": 1970,
+    "paper": "zeh1970",
+    "ref": null,
+    "stage": "setback",
+    "text": "Zeh showed that macroscopic systems are never isolated. Wigner later gave up his proposal, in part because of this work.",
+    "status": "claimed"
+   },
+   {
+    "year": 2021,
+    "paper": "chalmers2021",
+    "ref": null,
+    "stage": "current",
+    "text": "Chalmers and McQueen combined integrated information theory with a collapse model. Simple versions fail, and others can in principle be tested.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "An experiment with quantum computers that rules the remaining versions in or out would decide the claim."
+ },
+ "wheeler-participatory": {
+  "overview": "John Archibald Wheeler proposed that elementary quantum phenomena are not ‘phenomena’ until they are registered by an irreversible act of observer-participancy, summarized in his slogan ‘It from Bit’.",
+  "steps": [
+   {
+    "year": 1978,
+    "paper": "wheeler1978",
+    "ref": null,
+    "stage": "origin",
+    "text": "Wheeler proposed interferometers in which the measurement is chosen after the photon has entered.",
+    "status": "claimed"
+   },
+   {
+    "year": 2007,
+    "paper": "jacques2007",
+    "ref": null,
+    "stage": "evidence",
+    "text": "The experiment was carried out with single photons and agreed with quantum mechanics. It confirms the statistics, not the participatory reading.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The proposal needs a statement of what counts as registration, and a prediction that differs from standard quantum mechanics."
+ },
+ "schrodinger-singular-mind": {
+  "overview": "In What Is Life? and Mind and Matter, Erwin Schrödinger argued that the apparent multiplicity of conscious minds is an illusion—the ‘arithmetical paradox’—and proposed that consciousness is fundamentally singular.",
+  "steps": [
+   {
+    "year": 1944,
+    "paper": "schrodinger1944",
+    "ref": null,
+    "stage": "origin",
+    "text": "In the epilogue of What is Life? Schrödinger argued that consciousness is known only in the singular.",
+    "status": "claimed"
+   },
+   {
+    "year": 1958,
+    "paper": "schrodinger1958",
+    "ref": null,
+    "stage": "development",
+    "text": "Mind and Matter stated the arithmetical paradox: many minds appear to share one world.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The claim is philosophical as it stands. It enters physics only if a formal version makes a prediction, for example through a field that couples to matter."
+ },
+ "stapp-quantum-zeno": {
+  "overview": "Physicist Henry Stapp developed an orthodox von Neumann formulation of mind–brain interaction in which conscious intention selects a projection operator P (von Neumann’s Process 1), and rapid repeated projections hold a neural ‘template for action’ in place via the quantum Zeno effect.",
+  "steps": [
+   {
+    "year": 1977,
+    "paper": "misra1977",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Misra and Sudarshan showed that a system observed often enough does not leave its initial state.",
+    "status": null
+   },
+   {
+    "year": 1999,
+    "paper": "stapp1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "Stapp identified mental effort with the choice of the question put to the brain in von Neumann's formulation.",
+    "status": "claimed"
+   },
+   {
+    "year": 2000,
+    "paper": "tegmark2000",
+    "ref": null,
+    "stage": "setback",
+    "text": "Tegmark's estimate of decoherence in the brain leaves far less time than the mechanism appears to need.",
+    "status": "claimed"
+   },
+   {
+    "year": 2005,
+    "paper": "schwartz2005",
+    "ref": null,
+    "stage": "current",
+    "text": "Schwartz, Stapp and Beauregard applied the model to neuroscience and psychology.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A calculation that shows a Zeno effect surviving realistic decoherence at a synapse would support the claim. Its failure would remove the mechanism."
+ },
+ "bell-shifty-split": {
+  "overview": "In ‘Against ‘Measurement’’ (1990), John S. Bell argued that words like ‘measurement’, ‘observer’, and ‘apparatus’ have no place in the fundamental formulation of a physical theory, mocking the ill-defined Heisenberg cut as a ‘shifty split’.",
+  "steps": [
+   {
+    "year": 1952,
+    "paper": "bohm1952",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Bohm's theory showed that quantum mechanics can be stated with definite particle positions.",
+    "status": null
+   },
+   {
+    "year": 1976,
+    "paper": "bell1976",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bell introduced local beables, the elements of a theory that exist at a place and time.",
+    "status": "partial"
+   },
+   {
+    "year": 1986,
+    "paper": "ghirardi1986",
+    "ref": null,
+    "stage": "development",
+    "text": "The GRW model gave a second route, in which localization is part of the dynamics.",
+    "status": "partial"
+   },
+   {
+    "year": 1990,
+    "paper": "bell1990",
+    "ref": null,
+    "stage": "development",
+    "text": "Bell set out his case against the word measurement and named these two routes as precise alternatives.",
+    "status": "partial"
+   },
+   {
+    "year": 2006,
+    "paper": "tumulka2006",
+    "ref": null,
+    "stage": "current",
+    "text": "Tumulka constructed a relativistic GRW model for particles without interaction. An interacting relativistic theory of this kind is still wanted.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A relativistic theory of local beables that covers interacting fields would complete the program."
+ },
+ "everett-universal-wavefunction": {
+  "overview": "In his 1957 dissertation, Hugh Everett III eliminated both wave-packet collapse and the Heisenberg cut by proposing that the entire universe—including measuring devices and conscious observers—evolves strictly according to the linear Schrödinger equation.",
+  "steps": [
+   {
+    "year": 1957,
+    "paper": "everett1957",
+    "ref": null,
+    "stage": "origin",
+    "text": "Everett dropped the collapse postulate and described observers inside the wave function.",
+    "status": "partial"
+   },
+   {
+    "year": 1970,
+    "paper": "zeh1970",
+    "ref": null,
+    "stage": "development",
+    "text": "Zeh's account of the environment later explained why the branches stop interfering.",
+    "status": "partial"
+   },
+   {
+    "year": 1999,
+    "paper": "deutsch1999",
+    "ref": null,
+    "stage": "development",
+    "text": "Deutsch argued that rational agents in a branching world must follow the Born rule.",
+    "status": "partial"
+   },
+   {
+    "year": 2005,
+    "paper": "zurek2005",
+    "ref": null,
+    "stage": "current",
+    "text": "Zurek derived the same rule from a symmetry of entangled states. Whether either derivation avoids circularity is disputed.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Agreement on the status of probability would settle the main objection. Loss of interference that no environment explains would refute the theory."
+ },
+ "feynman-operational-gravity": {
+  "overview": "Richard Feynman rejected consciousness-driven collapse in favor of an operational view of measurement as physical recording, and at the 1957 Chapel Hill conference proposed a landmark thought experiment coupling a macroscopic quantum superposition to gravity.",
+  "steps": [
+   {
+    "year": 1957,
+    "paper": "feynman1957",
+    "ref": null,
+    "stage": "origin",
+    "text": "At the Chapel Hill conference Feynman asked what gravitational field belongs to a mass in a superposition of two places.",
+    "status": "open"
+   },
+   {
+    "year": 1996,
+    "paper": "penrose1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Penrose answered with the second option and estimated how long such a superposition could last.",
+    "status": "open"
+   },
+   {
+    "year": 2017,
+    "paper": "bose2017",
+    "ref": null,
+    "stage": "development",
+    "text": "Bose and coauthors proposed a laboratory test in which two masses become entangled through gravity.",
+    "status": "open"
+   },
+   {
+    "year": 2017,
+    "paper": "marletto2017",
+    "ref": null,
+    "stage": "current",
+    "text": "Marletto and Vedral argued that entanglement created this way would show that gravity has quantum features. The experiment has not been done.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Observed entanglement through gravity would favour the first option. Its absence under controlled conditions would point to the second."
+ },
+ "witten-emergence": {
+  "overview": "Theoretical physicist Edward Witten has expressed the view that consciousness is an emergent phenomenon arising from the same underlying physical laws as the rest of nature, yet may remain permanently mysterious to human scientific explanation.",
+  "steps": [
+   {
+    "year": 1995,
+    "paper": "chalmers1995",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Chalmers separated the explanation of what the brain does from the question why experience comes with it.",
+    "status": null
+   },
+   {
+    "year": 2016,
+    "paper": "witten2016",
+    "ref": null,
+    "stage": "origin",
+    "text": "In an interview quoted by Horgan, Witten expected biologists and physicists to explain the workings of the brain, and consciousness to remain mysterious.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A physical effect in the brain that the known laws cannot describe would challenge the first half of the claim. An accepted explanation of experience would refute the second."
+ },
+ "penrose-godel-gravity": {
+  "overview": "Roger Penrose combines mathematical logic (Gödel’s incompleteness theorem), general relativity (gravitational self-energy of superposed spacetimes), and biology (Orch OR) into a single research program arguing that consciousness involves non-computable quantum-gravity state reduction.",
+  "steps": [
+   {
+    "year": 1989,
+    "paper": "penrose1989",
+    "ref": null,
+    "stage": "origin",
+    "text": "The Emperor's New Mind argued that understanding is not computation and looked to quantum gravity for its basis.",
+    "status": "claimed"
+   },
+   {
+    "year": 1994,
+    "paper": "penrose1994",
+    "ref": null,
+    "stage": "development",
+    "text": "Shadows of the Mind restated the logical argument and connected it to microtubules.",
+    "status": "claimed"
+   },
+   {
+    "year": 1995,
+    "paper": "feferman1995",
+    "ref": null,
+    "stage": "setback",
+    "text": "Feferman examined the logical argument and found it flawed.",
+    "status": "claimed"
+   },
+   {
+    "year": 1996,
+    "paper": "penrose1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Penrose set out the case for gravitational state reduction as pure physics, separate from any claim about minds.",
+    "status": "claimed"
+   },
+   {
+    "year": 2021,
+    "paper": "donadi2021",
+    "ref": null,
+    "stage": "current",
+    "text": "An underground search ruled out the simplest version of gravity-related collapse.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The three parts can fail separately. The gravitational part is the one that experiments can decide first."
+ },
+ "bohm-implicate-order": {
+  "overview": "David Bohm (1952) formulated a deterministic, nonlocal pilot-wave theory in which particles follow trajectories guided by the wavefunction via a ‘quantum potential’ Q = −(ℏ² / 2m)(∇²R / R), and later developed the ‘implicate order’ as a unified ontological ground for matter and consciousness.",
+  "steps": [
+   {
+    "year": 1952,
+    "paper": "bohm1952",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bohm's theory guided particles by a wave through the quantum potential, with no role for the observer.",
+    "status": "claimed"
+   },
+   {
+    "year": 1990,
+    "paper": "bohm1990",
+    "ref": null,
+    "stage": "development",
+    "text": "Bohm proposed that the potential acts through its form rather than its strength, and took this as a model for mind acting on matter.",
+    "status": "claimed"
+   },
+   {
+    "year": 2005,
+    "paper": "valentini2005",
+    "ref": null,
+    "stage": "current",
+    "text": "Simulations showed that other initial distributions relax towards the Born rule, which opens a way for the theory to differ from quantum mechanics.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "Evidence for matter outside quantum equilibrium would make the underlying theory testable. The link to mind would still need a prediction of its own."
+ },
+ "pbr-ontic-epistemic": {
+  "overview": "The Pusey–Barrett–Rudolph (PBR) theorem proves that if independently prepared quantum systems have independent underlying physical (ontic) states, then distinct pure quantum states |ψ_0⟩ and |ψ_1⟩ cannot correspond to overlapping probability distributions over those ontic states.",
+  "steps": [
+   {
+    "year": 2010,
+    "paper": "harrigan2010",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Harrigan and Spekkens defined precisely when a quantum state counts as real and when it counts as knowledge.",
+    "status": null
+   },
+   {
+    "year": 2012,
+    "paper": "pbr2012",
+    "ref": null,
+    "stage": "origin",
+    "text": "Pusey, Barrett and Rudolph proved the theorem for systems that are prepared independently.",
+    "status": "established"
+   },
+   {
+    "year": 2012,
+    "paper": "lewis2012",
+    "ref": null,
+    "stage": "current",
+    "text": "Lewis and coauthors built models that evade the theorem once independence is dropped, so the assumption is needed.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The theorem is settled. The open point is whether preparation independence should be accepted, and views such as QBism reject its framework altogether."
+ },
+ "entanglement-contextuality": {
+  "overview": "Entangled states cannot be factored into product states of subsystems; Bell’s theorem proves their correlations violate local realism, and the Kochen–Specker theorem proves observables cannot possess pre-existing context-independent values.",
+  "steps": [
+   {
+    "year": 1935,
+    "paper": "epr1935",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Einstein, Podolsky and Rosen argued that the correlations of separated systems show quantum mechanics to be incomplete.",
+    "status": null
+   },
+   {
+    "year": 1964,
+    "paper": "bell1964",
+    "ref": null,
+    "stage": "origin",
+    "text": "Bell proved that local hidden variables cannot reproduce those correlations.",
+    "status": "established"
+   },
+   {
+    "year": 1967,
+    "paper": "kochen1967",
+    "ref": null,
+    "stage": "development",
+    "text": "Kochen and Specker proved that observables cannot have values independent of the context of measurement.",
+    "status": "established"
+   },
+   {
+    "year": 1969,
+    "paper": "chsh1969",
+    "ref": null,
+    "stage": "development",
+    "text": "Clauser, Horne, Shimony and Holt gave an inequality fit for experiment.",
+    "status": "established"
+   },
+   {
+    "year": 2015,
+    "paper": "hensen2015",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A Bell inequality was violated with the detection and locality loopholes closed together.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Settled for physical systems. The open question is what these tests mean for behavioural or neural data, where measurements can disturb one another."
+ },
+ "povms-histories": {
+  "overview": "Positive Operator-Valued Measures (POVMs) generalize ideal projective measurements to realistic noisy detectors, while the decoherent (consistent) histories formalism of Griffiths, Omnès, and Gell-Mann–Hartle assigns probabilities to sequences of events in a closed quantum universe.",
+  "steps": [
+   {
+    "year": 1984,
+    "paper": "griffiths1984",
+    "ref": null,
+    "stage": "origin",
+    "text": "Griffiths assigned probabilities to sequences of events that satisfy a consistency condition.",
+    "status": "claimed"
+   },
+   {
+    "year": 1993,
+    "paper": "gellmann1993",
+    "ref": null,
+    "stage": "development",
+    "text": "Gell-Mann and Hartle studied how decoherent histories come to follow classical equations.",
+    "status": "partial"
+   },
+   {
+    "year": 1996,
+    "paper": "dowker1996",
+    "ref": null,
+    "stage": "current",
+    "text": "Dowker and Kent found that many incompatible sets of histories are consistent, and that a selection principle is missing.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A principle that selects one set of histories without appeal to an observer would complete the approach."
+ },
+ "no-signaling": {
+  "overview": "For any bipartite state ρ_AB, performing any local POVM or unitary operation on subsystem A leaves the reduced density matrix ρ_B = Tr_A(ρ_AB) strictly invariant, ensuring ΔS(ρ_B) = 0.",
+  "steps": [
+   {
+    "year": 1980,
+    "paper": "ghirardi1980",
+    "ref": null,
+    "stage": "origin",
+    "text": "Ghirardi, Rimini and Weber gave a general proof that measurement cannot transmit signals.",
+    "status": "established"
+   },
+   {
+    "year": 1990,
+    "paper": "gisin1990",
+    "ref": null,
+    "stage": "development",
+    "text": "Gisin showed that a deterministic nonlinear theory would break this rule, which constrains any collapse caused by an observer.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Settled within quantum mechanics. It serves as a test that every proposal for collapse by observers has to pass."
+ },
+ "no-cloning-minds": {
+  "overview": "The Wootters–Zurek theorem proves that no unitary operator U can map |ψ⟩|0⟩ → |ψ⟩|ψ⟩ for arbitrary unknown states |ψ⟩; linearity restricts cloning exclusively to mutually orthogonal basis states.",
+  "steps": [
+   {
+    "year": 1982,
+    "paper": "wootters1982",
+    "ref": null,
+    "stage": "origin",
+    "text": "Wootters and Zurek proved that no device copies an arbitrary quantum state.",
+    "status": "established"
+   },
+   {
+    "year": 1993,
+    "paper": "bennett1993",
+    "ref": null,
+    "stage": "development",
+    "text": "Teleportation showed that a state can be transferred, at the cost of the original.",
+    "status": "established"
+   },
+   {
+    "year": 1996,
+    "paper": "barnum1996",
+    "ref": null,
+    "stage": "current",
+    "text": "The theorem was extended to mixed states. Its use for minds rests on an assumption that nobody has established: that a conscious state is an unknown quantum state.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "The theorem is settled. The application would need evidence that something essential to a mind is stored in quantum states."
+ },
+ "decoherence": {
+  "overview": "Tracing out an environment entangled with a system suppresses the off-diagonal coherence terms ρ_ij (i ≠ j) exponentially on the decoherence timescale τ_D, often many orders of magnitude faster than thermal relaxation.",
+  "steps": [
+   {
+    "year": 1970,
+    "paper": "zeh1970",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zeh pointed out that macroscopic systems are never isolated and drew the consequences for measurement.",
+    "status": "claimed"
+   },
+   {
+    "year": 1976,
+    "paper": "lindblad1976",
+    "ref": null,
+    "stage": "development",
+    "text": "Lindblad found the general form of the master equation for a Markovian open system.",
+    "status": "established"
+   },
+   {
+    "year": 1985,
+    "paper": "joos1985",
+    "ref": null,
+    "stage": "development",
+    "text": "Joos and Zeh calculated how quickly scattering localizes objects of different sizes.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "schlosshauer2005",
+    "ref": null,
+    "stage": "current",
+    "text": "Decoherence is established. Reviews stress that it explains the loss of interference and leaves the occurrence of one outcome open.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Settled as physics. What it contributes to the measurement problem depends on the interpretation."
+ },
+ "einselection-darwinism": {
+  "overview": "Environment-induced superselection (einselection) identifies pointer states that commute with the system–environment interaction Hamiltonian, while Quantum Darwinism shows how those states are redundantly encoded across many environmental fragments.",
+  "steps": [
+   {
+    "year": 1981,
+    "paper": "zurek1981",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zurek showed that the interaction with the environment singles out the basis of a measuring apparatus.",
+    "status": "claimed"
+   },
+   {
+    "year": 2003,
+    "paper": "zurek2003",
+    "ref": null,
+    "stage": "development",
+    "text": "A review collected the results on environment-induced selection.",
+    "status": "established"
+   },
+   {
+    "year": 2004,
+    "paper": "ollivier2004",
+    "ref": null,
+    "stage": "development",
+    "text": "Ollivier, Poulin and Zurek treated the environment as a witness that stores copies of selected states.",
+    "status": "partial"
+   },
+   {
+    "year": 2009,
+    "paper": "zurek2009",
+    "ref": null,
+    "stage": "current",
+    "text": "Quantum Darwinism brought these results together. The division into system and environment is still an input.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A derivation of the division into system and environment, or tests of redundancy in realistic environments, would strengthen the account."
+ },
+ "classical-quantum-boundary": {
+  "overview": "Macroscopic matter-wave interferometry probes the quantum-to-classical transition directly by testing whether heavy molecules and nanoparticles retain interference fringes as mass, internal temperature, and separation increase.",
+  "steps": [
+   {
+    "year": 1999,
+    "paper": "arndt1999",
+    "ref": null,
+    "stage": "origin",
+    "text": "C60 molecules showed interference, which brought matter-wave experiments to large molecules.",
+    "status": "open"
+   },
+   {
+    "year": 2013,
+    "paper": "nimmrichter2013",
+    "ref": null,
+    "stage": "development",
+    "text": "Nimmrichter and Hornberger defined a scale on which different superposition experiments can be compared.",
+    "status": "open"
+   },
+   {
+    "year": 2019,
+    "paper": "fein2019",
+    "ref": null,
+    "stage": "evidence",
+    "text": "Molecules heavier than 25,000 daltons showed interference.",
+    "status": "open"
+   },
+   {
+    "year": 2025,
+    "paper": "pedalino2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Sodium nanoparticles heavier than 170,000 daltons showed interference with a macroscopicity of 15.5. No departure from quantum mechanics has been seen.",
+    "status": "open"
+   }
+  ],
+  "outlook": "Interference at still larger masses would exclude more collapse models. An unexplained loss of visibility would be a discovery."
+ },
+ "decoherence-brain": {
+  "overview": "Max Tegmark’s 2000 calculation estimated decoherence times of 10⁻¹³–10⁻²⁰ s for neuronal firing superpositions and microtubule charge states in water at 310 K, far shorter than millisecond neural dynamics.",
+  "steps": [
+   {
+    "year": 2000,
+    "paper": "tegmark2000",
+    "ref": null,
+    "stage": "origin",
+    "text": "Tegmark estimated decoherence times many orders of magnitude shorter than any neural process.",
+    "status": "partial"
+   },
+   {
+    "year": 2002,
+    "paper": "hagan2002",
+    "ref": null,
+    "stage": "development",
+    "text": "Hagan, Hameroff and Tuszyński changed the assumptions for microtubules and obtained 10⁻⁵ to 10⁻⁴ seconds, still shorter than the 25 ms that Orch OR needs.",
+    "status": "partial"
+   },
+   {
+    "year": 2015,
+    "paper": "fisher2015",
+    "ref": null,
+    "stage": "current",
+    "text": "Fisher turned to nuclear spins, which couple weakly to the surroundings, so that Tegmark's estimate does not apply to them.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A direct measurement of coherence times in microtubules under physiological conditions would replace the competing estimates."
+ },
+ "decoherence-free-subspaces": {
+  "overview": "A decoherence-free subspace (DFS) is a subspace of Hilbert space invariant under all system–environment interaction operators L_k, allowing coherent superpositions to evolve unitarily despite strong environmental coupling.",
+  "steps": [
+   {
+    "year": 1997,
+    "paper": "zanardi1997",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zanardi and Rasetti showed that symmetric coupling to an environment leaves some states without noise.",
+    "status": "claimed"
+   },
+   {
+    "year": 1998,
+    "paper": "lidar1998",
+    "ref": null,
+    "stage": "development",
+    "text": "Lidar, Chuang and Whaley gave a general condition and showed that the subspaces are stable against perturbations.",
+    "status": "claimed"
+   },
+   {
+    "year": 2000,
+    "paper": "kwiat2000",
+    "ref": null,
+    "stage": "evidence",
+    "text": "An experiment with entangled photons confirmed the effect.",
+    "status": "established"
+   }
+  ],
+  "outlook": "Settled in physics. Whether molecules in living tissue have the required symmetry is open."
+ },
+ "collapse-theories": {
+  "overview": "The Ghirardi–Rimini–Weber (GRW) model applies spontaneous Gaussian localizations at rate λ ≈ 10⁻¹⁶ s⁻¹ with width r_C ≈ 10⁻⁷ m; Continuous Spontaneous Localization (CSL) formulates this as a continuous Itô stochastic Schrödinger equation coupled to mass density.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "ghirardi1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "Ghirardi, Rimini and Weber added rare random localizations to the Schrödinger equation.",
+    "status": "claimed"
+   },
+   {
+    "year": 1990,
+    "paper": "ghirardi1990",
+    "ref": null,
+    "stage": "development",
+    "text": "The continuous version covered identical particles and became the standard form for tests.",
+    "status": "claimed"
+   },
+   {
+    "year": 2017,
+    "paper": "vinante2017",
+    "ref": null,
+    "stage": "evidence",
+    "text": "An ultracold cantilever tightened the limits on the model.",
+    "status": "claimed"
+   },
+   {
+    "year": 2022,
+    "paper": "arnquist2022",
+    "ref": null,
+    "stage": "setback",
+    "text": "The Majorana Demonstrator found none of the predicted radiation and lowered the allowed collapse rate.",
+    "status": "claimed"
+   },
+   {
+    "year": 2022,
+    "paper": "carlesso2022",
+    "ref": null,
+    "stage": "current",
+    "text": "A review collects the limits from mechanical, thermal and radiation experiments. Part of the parameter range is still open.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A confirmed signal would change physics. Without one, experiments keep closing the remaining range of parameters."
+ },
+ "spin-csl-fields": {
+  "overview": "Field-theoretic proposals for consciousness or collapse introduce a quantized scalar or pseudoscalar field Φ_C coupled to fermionic axial-spin currents, subject to gauge consistency, Lorentz invariance, and precision torsion-balance bounds.",
+  "steps": [
+   {
+    "year": 1984,
+    "paper": "moody1984",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Moody and Wilczek worked out the forces that a light boson would cause between spins and masses.",
+    "status": null
+   },
+   {
+    "year": 2006,
+    "paper": "dobrescu2006",
+    "ref": null,
+    "stage": "development",
+    "text": "Dobrescu and Mocioiu classified the possible spin-dependent forces from the exchange of a new particle.",
+    "status": "open"
+   },
+   {
+    "year": 2008,
+    "paper": "heckel2008",
+    "ref": null,
+    "stage": "evidence",
+    "text": "A torsion pendulum with polarized electrons limited such interactions.",
+    "status": "open"
+   },
+   {
+    "year": 2015,
+    "paper": "terrano2015",
+    "ref": null,
+    "stage": "current",
+    "text": "A second pendulum experiment limited forces of short range. These papers search for new particles and make no claim about consciousness.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A calculation of the largest phase shift that the limits allow would show whether such a field could matter to a neuron at all."
+ },
+ "diosi-penrose": {
+  "overview": "Lajos Diósi and Roger Penrose independently proposed that a superposition of two mass distributions ρ_1(r) and ρ_2(r) has an inherent gravitational energy uncertainty E_G = (G/2) ∬ [ρ_1(r)−ρ_2(r)][ρ_1(r′)−ρ_2(r′)] / |r−r′| d³r d³r′, inducing objective collapse on timescale τ ≈ ℏ / E_G.",
+  "steps": [
+   {
+    "year": 1987,
+    "paper": "diosi1987",
+    "ref": null,
+    "stage": "origin",
+    "text": "Diósi proposed a master equation in which gravity destroys superpositions of different mass distributions.",
+    "status": "claimed"
+   },
+   {
+    "year": 1996,
+    "paper": "penrose1996",
+    "ref": null,
+    "stage": "development",
+    "text": "Penrose reached a similar lifetime from the clash between superposition and general relativity.",
+    "status": "claimed"
+   },
+   {
+    "year": 2021,
+    "paper": "donadi2021",
+    "ref": null,
+    "stage": "setback",
+    "text": "A search at Gran Sasso found no sign of the predicted radiation and ruled out the version without a free parameter.",
+    "status": "claimed"
+   },
+   {
+    "year": 2022,
+    "paper": "arnquist2022",
+    "ref": null,
+    "stage": "current",
+    "text": "The Majorana Demonstrator set further limits that also apply to this model.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A version that predicts no radiation, or an interference experiment with masses heavy enough to test the lifetime directly, would decide what survives."
+ },
+ "godel-noncomputability": {
+  "overview": "Drawing on Gödel’s first incompleteness theorem, Lucas and Penrose argued that for any consistent formal system F capable of arithmetic, a human mathematician can recognize the truth of F’s Gödel sentence G(F), proving human reasoning is not equivalent to any Turing machine.",
+  "steps": [
+   {
+    "year": 1931,
+    "paper": "godel1931",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Gödel proved that a consistent formal system containing arithmetic leaves some statements undecided.",
+    "status": null
+   },
+   {
+    "year": 1961,
+    "paper": "lucas1961",
+    "ref": null,
+    "stage": "origin",
+    "text": "Lucas argued that a mind can see the truth of such a statement and so is not a machine.",
+    "status": "claimed"
+   },
+   {
+    "year": 1994,
+    "paper": "penrose1994",
+    "ref": null,
+    "stage": "development",
+    "text": "Penrose restated the argument for systems whose soundness we can know.",
+    "status": "claimed"
+   },
+   {
+    "year": 1995,
+    "paper": "feferman1995",
+    "ref": null,
+    "stage": "current",
+    "text": "Feferman, who also doubted that the mind is a computer, found that the argument does not prove it. What remains is a conditional statement.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "The conditional form stands. The unconditional claim would need a proof that human reasoning is sound and that we could know this."
+ },
+ "orch-or": {
+  "overview": "Orchestrated Objective Reduction (Orch OR), proposed by Stuart Hameroff and Roger Penrose, hypothesizes that coherent quantum superpositions in neuronal microtubules undergo Diósi–Penrose gravitational reduction at ~25–40 ms intervals, each collapse corresponding to a discrete conscious moment.",
+  "steps": [
+   {
+    "year": 1996,
+    "paper": "hameroff1996",
+    "ref": null,
+    "stage": "origin",
+    "text": "Hameroff and Penrose joined gravitational state reduction to quantum states in microtubules.",
+    "status": "claimed"
+   },
+   {
+    "year": 2000,
+    "paper": "tegmark2000",
+    "ref": null,
+    "stage": "setback",
+    "text": "Tegmark estimated that such states decohere far too fast.",
+    "status": "claimed"
+   },
+   {
+    "year": 2014,
+    "paper": "hameroff2014",
+    "ref": null,
+    "stage": "development",
+    "text": "The authors reviewed the theory and answered their critics.",
+    "status": "claimed"
+   },
+   {
+    "year": 2022,
+    "paper": "derakhshani2022",
+    "ref": null,
+    "stage": "setback",
+    "text": "Limits on spontaneous radiation made the theory highly implausible when it rests on the simplest form of gravity-related collapse.",
+    "status": "claimed"
+   },
+   {
+    "year": 2024,
+    "paper": "khan2024",
+    "ref": null,
+    "stage": "current",
+    "text": "A drug that stabilises microtubules delayed anaesthesia in rats. This bears on microtubules as a target of anaesthetics, not on gravitational collapse.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The theory needs a collapse model that survives the radiation limits, and a measurement of coherence in microtubules."
+ },
+ "quantum-biology": {
+  "overview": "Nontrivial quantum effects are actively studied in photosynthetic light-harvesting complexes (excitonic energy transfer), avian magnetoreception (cryptochrome radical-pair spin chemistry), and enzyme catalysis (proton and electron tunneling).",
+  "steps": [
+   {
+    "year": 2000,
+    "paper": "ritz2000",
+    "ref": null,
+    "stage": "origin",
+    "text": "Ritz, Adem and Schulten proposed that birds sense the magnetic field with radical pairs in the eye.",
+    "status": "claimed"
+   },
+   {
+    "year": 2007,
+    "paper": "engel2007",
+    "ref": null,
+    "stage": "development",
+    "text": "Oscillating signals in a photosynthetic complex were read as long-lived electronic coherence.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "cao2020",
+    "ref": null,
+    "stage": "setback",
+    "text": "A review by many of the groups involved revised that reading.",
+    "status": "partial"
+   },
+   {
+    "year": 2021,
+    "paper": "xu2021",
+    "ref": null,
+    "stage": "current",
+    "text": "Cryptochrome 4 from the European robin proved magnetically sensitive in the laboratory. Its role in the living bird is still to be shown.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A demonstration that the radical-pair mechanism works as a compass in a living bird would settle the best candidate."
+ },
+ "microtubule-physics": {
+  "overview": "Microtubules are cylindrical polymers of α/β-tubulin dimers containing networks of aromatic amino acids (tryptophan, tyrosine, phenylalanine) capable of dipole–dipole excitonic coupling and collective optical emission.",
+  "steps": [
+   {
+    "year": 1968,
+    "paper": "frohlich1968",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Fröhlich predicted that driven vibrations in biological systems could condense into one mode.",
+    "status": null
+   },
+   {
+    "year": 2009,
+    "paper": "reimers2009",
+    "ref": null,
+    "stage": "setback",
+    "text": "Reimers and coauthors found that the coherent form of this condensate cannot be reached in a biological environment.",
+    "status": "claimed"
+   },
+   {
+    "year": 2023,
+    "paper": "kalra2023",
+    "ref": null,
+    "stage": "development",
+    "text": "Electronic energy was found to diffuse over 6.6 nm in microtubules, and anaesthetics reduced the distance.",
+    "status": "claimed"
+   },
+   {
+    "year": 2024,
+    "paper": "babcock2024",
+    "ref": null,
+    "stage": "current",
+    "text": "Networks of tryptophan showed an enhanced fluorescence yield, in line with predicted superradiance under ultraviolet light. No effect on a neuron has been shown.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The optical effects need to be found without ultraviolet excitation, and a path from them to an ion channel or synapse has to be calculated."
+ },
+ "spin-mechanisms": {
+  "overview": "Matthew Fisher proposed that ³¹P nuclear spins (I = 1/2, electric quadrupole moment Q = 0) in Ca₉(PO₄)₆ Posner molecules could maintain quantum coherence for seconds or longer, with spin-singlet entanglement modulating chemical binding and neurotransmitter release.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "fisher2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "Fisher proposed that phosphorus spins in Posner molecules act as qubits and influence the release of neurotransmitters.",
+    "status": "claimed"
+   },
+   {
+    "year": 2018,
+    "paper": "player2018",
+    "ref": null,
+    "stage": "setback",
+    "text": "Player and Hore derived an upper bound of 37 minutes for the entanglement and argued that the true value is much shorter.",
+    "status": "claimed"
+   },
+   {
+    "year": 2023,
+    "paper": "agarwal2023",
+    "ref": null,
+    "stage": "current",
+    "text": "Simulations found that entanglement between Posner molecules decays within a second, while calcium phosphate dimers keep it for hundreds of seconds.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "An experiment that detects entangled phosphorus spins in calcium phosphate clusters in solution would be the first direct support."
+ },
+ "quantum-brain-dynamics": {
+  "overview": "Quantum Brain Dynamics (QBD), originated by Ricciardi and Umezawa and extended by Jibu, Yasue, and Vitiello, models cortical water molecules as an electric-dipole quantum field exhibiting spontaneous rotational symmetry breaking and long-range Nambu–Goldstone (dipole wave) modes.",
+  "steps": [
+   {
+    "year": 1967,
+    "paper": "ricciardi1967",
+    "ref": null,
+    "stage": "origin",
+    "text": "Ricciardi and Umezawa proposed to describe memory with the physics of many-body systems.",
+    "status": "claimed"
+   },
+   {
+    "year": 1995,
+    "paper": "vitiello1995",
+    "ref": null,
+    "stage": "current",
+    "text": "Vitiello added dissipation, which gives a direction of time and a very large memory capacity.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The model needs a prediction that classical electrodynamics of polar water does not make."
+ },
+ "neural-coherence": {
+  "overview": "Classical phase coherence (e.g., 40 Hz gamma synchrony) is fundamentally distinct from quantum coherence (off-diagonal density-matrix elements) and quantum entanglement (non-separability across subsystems).",
+  "steps": [
+   {
+    "year": 1985,
+    "paper": "leggett1985",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Leggett and Garg derived an inequality in time that separates quantum behaviour from macroscopic realism.",
+    "status": null
+   },
+   {
+    "year": 2017,
+    "paper": "bose2017",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Proposals to test gravity introduced the idea of a witness for an unknown mediator of entanglement.",
+    "status": null
+   },
+   {
+    "year": 2022,
+    "paper": "kerskens2022",
+    "ref": null,
+    "stage": "current",
+    "text": "Kerskens and López Pérez applied this idea to proton spins in the brain and read their signals as non-classical. The result has not been independently confirmed.",
+    "status": "open"
+   }
+  ],
+  "outlook": "An independent replication that excludes classical sources of the signal would be the first step."
+ },
+ "quantum-neuroscience-tests": {
+  "overview": "Precision tests of quantum brain hypotheses include xenon nuclear-spin anesthesia experiments (¹²⁹Xe, ¹³¹Xe vs. spin-0 isotopes), lithium isotope behavioral tests (⁶Li vs. ⁷Li), optical spectroscopy of anesthetized microtubules, and underground collapse-radiation detectors.",
+  "steps": [
+   {
+    "year": 1986,
+    "paper": "sechzer1986",
+    "ref": null,
+    "stage": "origin",
+    "text": "Lithium-6 and lithium-7 had opposite effects on how rat mothers cared for their pups.",
+    "status": "claimed"
+   },
+   {
+    "year": 2018,
+    "paper": "li2018",
+    "ref": null,
+    "stage": "development",
+    "text": "Xenon isotopes with nuclear spin were less potent anaesthetics in mice than isotopes without it.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "ettenberg2020",
+    "ref": null,
+    "stage": "development",
+    "text": "Lithium-6 reduced hyperactivity in rats more than lithium-7 after repeated trials.",
+    "status": "claimed"
+   },
+   {
+    "year": 2024,
+    "paper": "khan2024",
+    "ref": null,
+    "stage": "current",
+    "text": "A parallel line tests microtubules as targets of anaesthetics. The isotope results still await independent replication with controls for mass.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "A blinded replication of the xenon or lithium result in another laboratory would move this node more than any new theory."
+ },
+ "quantum-iit": {
+  "overview": "Quantum Integrated Information Theory (Zanardi, Tomka & Venuti; Kleiner & Tull; Albantakis et al.) generalizes IIT from classical Markov chains to quantum systems described by density operators ρ and CPTP dynamical maps E.",
+  "steps": [
+   {
+    "year": 2004,
+    "paper": "tononi2004",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Tononi proposed that consciousness is the capacity to integrate information.",
+    "status": null
+   },
+   {
+    "year": 2018,
+    "paper": "zanardi2018",
+    "ref": null,
+    "stage": "origin",
+    "text": "Zanardi, Tomka and Campos Venuti took the first steps towards a version for interacting quantum systems.",
+    "status": "claimed"
+   },
+   {
+    "year": 2020,
+    "paper": "kleiner2020",
+    "ref": null,
+    "stage": "development",
+    "text": "Kleiner and Tull defined a general theory that contains the classical and quantum versions.",
+    "status": "claimed"
+   },
+   {
+    "year": 2023,
+    "paper": "albantakis2023",
+    "ref": null,
+    "stage": "current",
+    "text": "Albantakis, Prentner and Durham extended the latest measure to finite-dimensional quantum systems.",
+    "status": "claimed"
+   }
+  ],
+  "outlook": "The definitions differ from one another. Agreement on one of them, and a case where it predicts something the classical theory does not, would advance the node."
+ },
+ "entanglement-binding": {
+  "overview": "In classical physics, the microstate of a composite system is completely determined by the states of its individual components (x_1, …, x_N). In quantum mechanics, an entangled state |Ψ⟩ ≠ |ψ_1⟩ ⊗ |ψ_2⟩ possesses holistic properties that do not supervene on subsystem density matrices.",
+  "steps": [
+   {
+    "year": 1935,
+    "paper": "schrodinger1935",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Schrödinger named entanglement and noted that the best knowledge of a whole need not include the best knowledge of its parts.",
+    "status": null
+   },
+   {
+    "year": 2000,
+    "paper": "coffman2000",
+    "ref": null,
+    "stage": "development",
+    "text": "Coffman, Kundu and Wootters showed that entanglement cannot be shared freely, which limits any use of it to bind many features.",
+    "status": "open"
+   }
+  ],
+  "outlook": "The idea needs entanglement in the brain, for which there is no accepted evidence, and an account of how it carries structure as well as unity."
+ },
+ "quantum-information": {
+  "overview": "General physical transformations of open quantum systems are described by Completely Positive Trace-Preserving (CPTP) maps E(ρ) = ∑_k K_k ρ K_k† (with ∑ K_k† K_k = I), providing a rigorous language for coarse-graining, filtering, and observer-system channels.",
+  "steps": [
+   {
+    "year": 1971,
+    "paper": "kraus1971",
+    "ref": null,
+    "stage": "origin",
+    "text": "Kraus described the general change of a quantum state as a sum over operators.",
+    "status": "established"
+   },
+   {
+    "year": 1975,
+    "paper": "lindblad1975",
+    "ref": null,
+    "stage": "development",
+    "text": "Lindblad proved that such a map cannot increase relative entropy, so processing cannot make states easier to tell apart.",
+    "status": "established"
+   }
+  ],
+  "outlook": "The mathematics is settled. Its use as a model of perception still needs a rule that says which channel belongs to an observer."
+ },
+ "quantum-probability": {
+  "overview": "In Hilbert-space probability, events correspond to orthogonal projectors P_A, P_B, states to unit vectors |ψ⟩ or density operators ρ, and sequential probabilities to Tr(P_B P_A ρ P_A) via Lüders’ rule.",
+  "steps": [
+   {
+    "year": 1951,
+    "paper": "luders1951",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Lüders gave the rule for updating a quantum state after a measurement.",
+    "status": null
+   },
+   {
+    "year": 1957,
+    "paper": "gleason1957",
+    "ref": null,
+    "stage": "precursor",
+    "text": "Gleason proved that the Born rule is the only probability measure on subspaces of dimension three or more.",
+    "status": null
+   },
+   {
+    "year": 2009,
+    "paper": "pothos2009",
+    "ref": null,
+    "stage": "origin",
+    "text": "Pothos and Busemeyer used quantum probability to explain violations of rational decision theory.",
+    "status": "claimed"
+   },
+   {
+    "year": 2011,
+    "paper": "busemeyer2011",
+    "ref": null,
+    "stage": "development",
+    "text": "The approach was extended to conjunction and disjunction errors.",
+    "status": "partial"
+   },
+   {
+    "year": 2025,
+    "paper": "huang2025",
+    "ref": null,
+    "stage": "current",
+    "text": "Recent reviews collect the models and their shortcomings. The program makes no claim about quantum physics in the brain.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "Tests of predictions made in advance, against classical models of equal complexity, would show how much the quantum structure explains."
+ },
+ "order-effects": {
+  "overview": "If two questions are represented by non-commuting projectors P_A and P_B, the joint probabilities depend on presentation order: P(A_yes, B_yes) ≠ P(B_yes, A_yes), while satisfying the parameter-free Quantum Question (QQ) equality.",
+  "steps": [
+   {
+    "year": 2013,
+    "paper": "wang2013",
+    "ref": null,
+    "stage": "origin",
+    "text": "Wang and Busemeyer derived the equality from two projections and tested it.",
+    "status": "claimed"
+   },
+   {
+    "year": 2014,
+    "paper": "wang2014",
+    "ref": null,
+    "stage": "evidence",
+    "text": "It held in 70 national surveys and two laboratory experiments.",
+    "status": "partial"
+   },
+   {
+    "year": 2014,
+    "paper": "khrennikov2014",
+    "ref": null,
+    "stage": "current",
+    "text": "Khrennikov and coauthors asked whether one quantum model can give both order effects and repeatable answers, and called this an unsolved problem.",
+    "status": "partial"
+   }
+  ],
+  "outlook": "A model that covers order effects and repeated answers together would resolve the main objection."
+ },
+ "model-comparison": {
+  "overview": "Evaluating quantum probability models against classical Bayesian, Markov, and drift-diffusion models requires complexity-penalized criteria (AIC, BIC, Bayes factors) and out-of-sample cross-validation on withheld tasks.",
+  "steps": [
+   {
+    "year": 2015,
+    "paper": "busemeyer2015",
+    "ref": null,
+    "stage": "origin",
+    "text": "A Bayesian comparison that penalises complexity favoured a quantum model in one decision task.",
+    "status": "claimed"
+   },
+   {
+    "year": 2016,
+    "paper": "dzhafarov2016",
+    "ref": null,
+    "stage": "setback",
+    "text": "An analysis of behavioural data found no contextuality once direct influences were taken into account.",
+    "status": "open"
+   },
+   {
+    "year": 2018,
+    "paper": "cervantes2018",
+    "ref": null,
+    "stage": "development",
+    "text": "The Snow Queen experiment reported contextuality beyond direct influences.",
+    "status": "open"
+   },
+   {
+    "year": 2025,
+    "paper": "huang2025",
+    "ref": null,
+    "stage": "current",
+    "text": "An overview of the whole program sets out the evidence so far.",
+    "status": "open"
+   }
+  ],
+  "outlook": "A shared benchmark with predictions fixed in advance would allow a fair comparison."
+ }
+}

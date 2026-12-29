@@ -1,0 +1,2452 @@
+{
+ "papers": [
+  {
+   "key": "godel1931",
+   "title": "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I",
+   "authors": "K. Gödel",
+   "year": 1931,
+   "venue": "Monatsh. Math. Phys. 38, 173 (1931)",
+   "url": "https://doi.org/10.1007/BF01700692",
+   "summary": "Proves that a consistent formal system containing arithmetic leaves some statements undecided.",
+   "short": "Incompleteness theorems"
+  },
+  {
+   "key": "vonneumann1932",
+   "title": "Mathematische Grundlagen der Quantenmechanik",
+   "authors": "J. von Neumann",
+   "year": 1932,
+   "venue": "Springer, Berlin (1932) · English translation, Princeton University Press",
+   "url": "https://doi.org/10.23943/princeton/9780691178561.001.0001",
+   "summary": "Puts quantum mechanics on Hilbert space, separates measurement from unitary evolution, and shows that the boundary between observer and observed can be moved.",
+   "short": "Mathematical foundations"
+  },
+  {
+   "key": "epr1935",
+   "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
+   "authors": "A. Einstein, B. Podolsky, N. Rosen",
+   "year": 1935,
+   "venue": "Phys. Rev. 47, 777 (1935)",
+   "url": "https://doi.org/10.1103/PhysRev.47.777",
+   "summary": "Argues from the correlations of separated systems that the quantum description of reality is incomplete.",
+   "short": "EPR argument"
+  },
+  {
+   "key": "schrodinger1935",
+   "title": "Discussion of Probability Relations between Separated Systems",
+   "authors": "E. Schrödinger",
+   "year": 1935,
+   "venue": "Proc. Camb. Phil. Soc. 31, 555 (1935)",
+   "url": "https://doi.org/10.1017/S0305004100013554",
+   "summary": "Introduces the term entanglement and calls it the characteristic trait of quantum mechanics.",
+   "short": "Entanglement named"
+  },
+  {
+   "key": "schrodinger1944",
+   "title": "What is Life?",
+   "authors": "E. Schrödinger",
+   "year": 1944,
+   "venue": "Cambridge University Press (1944)",
+   "url": "https://doi.org/10.1017/CBO9781139644129",
+   "summary": "Discusses the physics of the living cell and closes with an epilogue on determinism and the self.",
+   "short": "What is life?"
+  },
+  {
+   "key": "luders1951",
+   "title": "Über die Zustandsänderung durch den Meßprozeß",
+   "authors": "G. Lüders",
+   "year": 1951,
+   "venue": "Ann. Phys. (Leipzig) 8, 322 (1951) · English translation arXiv:quant-ph/0403007",
+   "url": "https://arxiv.org/abs/quant-ph/0403007",
+   "summary": "Gives the rule for updating a state after a measurement with degenerate outcomes.",
+   "short": "Lüders' rule"
+  },
+  {
+   "key": "bohm1952",
+   "title": "A Suggested Interpretation of the Quantum Theory in Terms of \"Hidden\" Variables. I",
+   "authors": "D. Bohm",
+   "year": 1952,
+   "venue": "Phys. Rev. 85, 166 (1952)",
+   "url": "https://doi.org/10.1103/PhysRev.85.166",
+   "summary": "Gives a deterministic theory of particles guided by the wave function that reproduces the predictions of quantum mechanics.",
+   "short": "Hidden variables I"
+  },
+  {
+   "key": "everett1957",
+   "title": "\"Relative State\" Formulation of Quantum Mechanics",
+   "authors": "H. Everett",
+   "year": 1957,
+   "venue": "Rev. Mod. Phys. 29, 454 (1957)",
+   "url": "https://doi.org/10.1103/RevModPhys.29.454",
+   "summary": "Drops the collapse postulate and treats observers as systems inside a wave function that always evolves linearly.",
+   "short": "Relative state formulation"
+  },
+  {
+   "key": "feynman1957",
+   "title": "The Role of Gravitation in Physics: Report from the 1957 Chapel Hill Conference",
+   "authors": "C. M. DeWitt, D. Rickles (eds.)",
+   "year": 1957,
+   "venue": "Edition Open Sources 5",
+   "url": "https://edition-open-sources.org/sources/5/",
+   "summary": "Records the discussion in which Feynman asks what happens to the gravitational field of a mass in superposition.",
+   "short": "Chapel Hill report"
+  },
+  {
+   "key": "gleason1957",
+   "title": "Measures on the Closed Subspaces of a Hilbert Space",
+   "authors": "A. M. Gleason",
+   "year": 1957,
+   "venue": "J. Math. Mech. 6, 885 (1957)",
+   "url": "https://doi.org/10.1512/iumj.1957.6.56050",
+   "summary": "Proves that every probability measure on the subspaces of a Hilbert space of dimension three or more comes from a density operator.",
+   "short": "Gleason's theorem"
+  },
+  {
+   "key": "schrodinger1958",
+   "title": "Mind and Matter",
+   "authors": "E. Schrödinger",
+   "year": 1958,
+   "venue": "Cambridge University Press (1958), reprinted with What is Life?",
+   "url": "https://doi.org/10.1017/CBO9781139644129",
+   "summary": "Argues that consciousness is never experienced in the plural and that the multiplicity of minds is only apparent.",
+   "short": "Mind and matter"
+  },
+  {
+   "key": "lucas1961",
+   "title": "Minds, Machines and Gödel",
+   "authors": "J. R. Lucas",
+   "year": 1961,
+   "venue": "Philosophy 36, 112 (1961)",
+   "url": "https://doi.org/10.1017/S0031819100057983",
+   "summary": "Argues from Gödel's theorem that minds cannot be explained as machines.",
+   "short": "Minds, machines and Gödel"
+  },
+  {
+   "key": "wigner1961",
+   "title": "Remarks on the Mind-Body Question",
+   "authors": "E. P. Wigner",
+   "year": 1961,
+   "venue": "in I. J. Good (ed.), The Scientist Speculates, Heinemann (1961)",
+   "url": "https://doi.org/10.1007/978-3-642-78374-6_20",
+   "summary": "Introduces the friend who measures inside a closed laboratory and suggests that consciousness enters the dynamics.",
+   "short": "Remarks on the mind-body question"
+  },
+  {
+   "key": "bell1964",
+   "title": "On the Einstein Podolsky Rosen paradox",
+   "authors": "J. S. Bell",
+   "year": 1964,
+   "venue": "Physics 1, 195 (1964)",
+   "url": "https://doi.org/10.1103/PhysicsPhysiqueFizika.1.195",
+   "summary": "Proves that no local hidden-variable theory can reproduce all predictions of quantum mechanics.",
+   "short": "Bell's theorem"
+  },
+  {
+   "key": "kochen1967",
+   "title": "The Problem of Hidden Variables in Quantum Mechanics",
+   "authors": "S. Kochen, E. P. Specker",
+   "year": 1967,
+   "venue": "J. Math. Mech. 17, 59 (1967)",
+   "url": "https://doi.org/10.1512/iumj.1968.17.17004",
+   "summary": "Proves that quantum observables cannot all have values that are independent of the measurement context.",
+   "short": "Kochen–Specker theorem"
+  },
+  {
+   "key": "ricciardi1967",
+   "title": "Brain and physics of many-body problems",
+   "authors": "L. M. Ricciardi, H. Umezawa",
+   "year": 1967,
+   "venue": "Kybernetik 4, 44 (1967)",
+   "url": "https://doi.org/10.1007/BF00292170",
+   "summary": "Proposes to describe memory with the many-body physics of ordered states.",
+   "short": "Brain and many-body physics"
+  },
+  {
+   "key": "frohlich1968",
+   "title": "Long‐range coherence and energy storage in biological systems",
+   "authors": "H. Fröhlich",
+   "year": 1968,
+   "venue": "Int. J. Quantum Chem. 2, 641 (1968)",
+   "url": "https://doi.org/10.1002/qua.560020505",
+   "summary": "Predicts that vibrations supplied with energy can condense into the mode of lowest frequency.",
+   "short": "Fröhlich condensation"
+  },
+  {
+   "key": "chsh1969",
+   "title": "Proposed Experiment to Test Local Hidden-Variable Theories",
+   "authors": "J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt",
+   "year": 1969,
+   "venue": "Phys. Rev. Lett. 23, 880 (1969)",
+   "url": "https://doi.org/10.1103/PhysRevLett.23.880",
+   "summary": "Turns Bell's theorem into an inequality that can be tested in a laboratory.",
+   "short": "CHSH inequality"
+  },
+  {
+   "key": "zeh1970",
+   "title": "On the interpretation of measurement in quantum theory",
+   "authors": "H. D. Zeh",
+   "year": 1970,
+   "venue": "Found. Phys. 1, 69 (1970)",
+   "url": "https://doi.org/10.1007/BF00708656",
+   "summary": "Points out that macroscopic systems are never isolated and draws the consequences for measurement, the starting point of decoherence theory.",
+   "short": "Interpretation of measurement"
+  },
+  {
+   "key": "kraus1971",
+   "title": "General state changes in quantum theory",
+   "authors": "K. Kraus",
+   "year": 1971,
+   "venue": "Ann. Phys. 64, 311 (1971)",
+   "url": "https://doi.org/10.1016/0003-4916(71)90108-4",
+   "summary": "Describes the general change of a quantum state as a sum over operators.",
+   "short": "General state changes"
+  },
+  {
+   "key": "lindblad1975",
+   "title": "Completely positive maps and entropy inequalities",
+   "authors": "G. Lindblad",
+   "year": 1975,
+   "venue": "Commun. Math. Phys. 40, 147 (1975)",
+   "url": "https://doi.org/10.1007/BF01609396",
+   "summary": "Proves that completely positive maps cannot increase relative entropy.",
+   "short": "Entropy inequalities"
+  },
+  {
+   "key": "bell1976",
+   "title": "The theory of local beables",
+   "authors": "J. S. Bell",
+   "year": 1976,
+   "venue": "Epistemological Letters 9, 11 (1976), reprinted in Speakable and Unspeakable in Quantum Mechanics",
+   "url": "https://doi.org/10.1017/CBO9780511815676.009",
+   "summary": "Introduces local beables, the elements of a theory that correspond to things existing at a place and time, and uses them to state local causality.",
+   "short": "Local beables"
+  },
+  {
+   "key": "lindblad1976",
+   "title": "On the generators of quantum dynamical semigroups",
+   "authors": "G. Lindblad",
+   "year": 1976,
+   "venue": "Commun. Math. Phys. 48, 119 (1976)",
+   "url": "https://doi.org/10.1007/BF01608499",
+   "summary": "Finds the general form of a Markovian master equation for an open quantum system.",
+   "short": "Generators of quantum semigroups"
+  },
+  {
+   "key": "misra1977",
+   "title": "The Zeno’s paradox in quantum theory",
+   "authors": "B. Misra, E. C. G. Sudarshan",
+   "year": 1977,
+   "venue": "J. Math. Phys. 18, 756 (1977)",
+   "url": "https://doi.org/10.1063/1.523304",
+   "summary": "Shows that a quantum system observed often enough does not leave its initial state.",
+   "short": "Quantum Zeno effect"
+  },
+  {
+   "key": "wheeler1978",
+   "title": "The “Past” and the “Delayed-Choice” Double-Slit Experiment",
+   "authors": "J. A. Wheeler",
+   "year": 1978,
+   "venue": "in Mathematical Foundations of Quantum Theory, Academic Press, 9 (1978)",
+   "url": "https://doi.org/10.1016/B978-0-12-473250-6.50006-6",
+   "summary": "Proposes interferometer experiments in which the measurement is chosen after the photon has entered the apparatus.",
+   "short": "Delayed-choice experiment"
+  },
+  {
+   "key": "ghirardi1980",
+   "title": "A general argument against superluminal transmission through the quantum mechanical measurement process",
+   "authors": "G. C. Ghirardi, A. Rimini, T. Weber",
+   "year": 1980,
+   "venue": "Lett. Nuovo Cimento 27, 293 (1980)",
+   "url": "https://doi.org/10.1007/BF02817189",
+   "summary": "Gives a general argument that quantum measurement cannot transmit signals faster than light.",
+   "short": "No signalling through measurement"
+  },
+  {
+   "key": "zurek1981",
+   "title": "Pointer basis of quantum apparatus: Into what mixture does the wave packet collapse?",
+   "authors": "W. H. Zurek",
+   "year": 1981,
+   "venue": "Phys. Rev. D 24, 1516 (1981)",
+   "url": "https://doi.org/10.1103/PhysRevD.24.1516",
+   "summary": "Shows that the interaction with the environment selects the basis in which an apparatus records a result.",
+   "short": "Pointer basis"
+  },
+  {
+   "key": "wootters1982",
+   "title": "A single quantum cannot be cloned",
+   "authors": "W. K. Wootters, W. H. Zurek",
+   "year": 1982,
+   "venue": "Nature 299, 802 (1982)",
+   "url": "https://doi.org/10.1038/299802a0",
+   "summary": "Proves that no device can copy an arbitrary unknown quantum state.",
+   "short": "No-cloning theorem"
+  },
+  {
+   "key": "caldeira1983",
+   "title": "Path integral approach to quantum Brownian motion",
+   "authors": "A. O. Caldeira, A. J. Leggett",
+   "year": 1983,
+   "venue": "Physica A 121, 587 (1983)",
+   "url": "https://doi.org/10.1016/0378-4371(83)90013-4",
+   "summary": "Derives the dynamics of a quantum particle coupled to a bath of oscillators.",
+   "short": "Quantum Brownian motion"
+  },
+  {
+   "key": "griffiths1984",
+   "title": "Consistent histories and the interpretation of quantum mechanics",
+   "authors": "R. B. Griffiths",
+   "year": 1984,
+   "venue": "J. Stat. Phys. 36, 219 (1984)",
+   "url": "https://doi.org/10.1007/BF01015734",
+   "summary": "Assigns probabilities to sequences of events in a closed quantum system without reference to measurement.",
+   "short": "Consistent histories"
+  },
+  {
+   "key": "moody1984",
+   "title": "New macroscopic forces?",
+   "authors": "J. Moody, F. Wilczek",
+   "year": 1984,
+   "venue": "Phys. Rev. D 30, 130 (1984)",
+   "url": "https://doi.org/10.1103/PhysRevD.30.130",
+   "summary": "Works out the forces between spins and masses that a light boson would mediate.",
+   "short": "New macroscopic forces"
+  },
+  {
+   "key": "joos1985",
+   "title": "The emergence of classical properties through interaction with the environment",
+   "authors": "E. Joos, H. D. Zeh",
+   "year": 1985,
+   "venue": "Z. Phys. B 59, 223 (1985)",
+   "url": "https://doi.org/10.1007/BF01725541",
+   "summary": "Calculates how scattering from the environment destroys interference between separated positions of an object.",
+   "short": "Emergence of classical properties"
+  },
+  {
+   "key": "leggett1985",
+   "title": "Quantum mechanics versus macroscopic realism: Is the flux there when nobody looks?",
+   "authors": "A. J. Leggett, A. Garg",
+   "year": 1985,
+   "venue": "Phys. Rev. Lett. 54, 857 (1985)",
+   "url": "https://doi.org/10.1103/PhysRevLett.54.857",
+   "summary": "Derives an inequality in time that any macroscopic realist theory obeys and quantum mechanics can violate.",
+   "short": "Leggett–Garg inequality"
+  },
+  {
+   "key": "ghirardi1986",
+   "title": "Unified dynamics for microscopic and macroscopic systems",
+   "authors": "G. C. Ghirardi, A. Rimini, T. Weber",
+   "year": 1986,
+   "venue": "Phys. Rev. D 34, 470 (1986)",
+   "url": "https://doi.org/10.1103/PhysRevD.34.470",
+   "summary": "Adds rare random localizations to the Schrödinger equation, which leave particles almost unaffected and localize large bodies at once.",
+   "short": "GRW model"
+  },
+  {
+   "key": "sechzer1986",
+   "title": "Aberrant parenting and delayed offspring development in rats exposed to lithium",
+   "authors": "J. A. Sechzer, K. W. Lieberman, G. J. Alexander, D. Weidman, P. E. Stokes",
+   "year": 1986,
+   "venue": "Biol. Psychiatry 21, 1258 (1986)",
+   "url": "https://doi.org/10.1016/0006-3223(86)90308-2",
+   "summary": "Finds that rat mothers treated with lithium-7 neglected their pups while those treated with lithium-6 nursed them more often than normal.",
+   "short": "Lithium isotopes in rats"
+  },
+  {
+   "key": "diosi1987",
+   "title": "A universal master equation for the gravitational violation of quantum mechanics",
+   "authors": "L. Diósi",
+   "year": 1987,
+   "venue": "Phys. Lett. A 120, 377 (1987)",
+   "url": "https://doi.org/10.1016/0375-9601(87)90681-5",
+   "summary": "Proposes a master equation in which gravity destroys superpositions of different mass distributions.",
+   "short": "Gravitational master equation"
+  },
+  {
+   "key": "penrose1989",
+   "title": "The Emperor's New Mind",
+   "authors": "R. Penrose",
+   "year": 1989,
+   "venue": "Oxford University Press (1989)",
+   "url": "",
+   "summary": "Argues that human understanding is not computational and looks for its physical basis in quantum gravity.",
+   "short": "The emperor's new mind"
+  },
+  {
+   "key": "bell1990",
+   "title": "Against ‘measurement’",
+   "authors": "J. Bell",
+   "year": 1990,
+   "venue": "Physics World 3 (8), 33 (1990)",
+   "url": "https://doi.org/10.1088/2058-7058/3/8/26",
+   "summary": "Argues that words such as measurement, observer and apparatus have no place in the formulation of a fundamental theory, and calls the movable cut a shifty split.",
+   "short": "Against 'measurement'"
+  },
+  {
+   "key": "bohm1990",
+   "title": "A new theory of the relationship of mind and matter",
+   "authors": "D. Bohm",
+   "year": 1990,
+   "venue": "Philosophical Psychology 3, 271 (1990)",
+   "url": "https://doi.org/10.1080/09515089008573004",
+   "summary": "Relates mind and matter through the idea that the quantum potential acts as active information.",
+   "short": "Mind and matter"
+  },
+  {
+   "key": "ghirardi1990",
+   "title": "Markov processes in Hilbert space and continuous spontaneous localization of systems of identical particles",
+   "authors": "G. C. Ghirardi, P. Pearle, A. Rimini",
+   "year": 1990,
+   "venue": "Phys. Rev. A 42, 78 (1990)",
+   "url": "https://doi.org/10.1103/PhysRevA.42.78",
+   "summary": "Formulates spontaneous localization as a continuous process that also applies to identical particles.",
+   "short": "CSL model"
+  },
+  {
+   "key": "gisin1990",
+   "title": "Weinberg's non-linear quantum mechanics and supraluminal communications",
+   "authors": "N. Gisin",
+   "year": 1990,
+   "venue": "Phys. Lett. A 143, 1 (1990)",
+   "url": "https://doi.org/10.1016/0375-9601(90)90786-N",
+   "summary": "Shows that Weinberg's nonlinear quantum mechanics would allow communication faster than light.",
+   "short": "Nonlinearity and signalling"
+  },
+  {
+   "key": "bennett1993",
+   "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+   "authors": "C. H. Bennett, G. Brassard, C. Crépeau et al.",
+   "year": 1993,
+   "venue": "Phys. Rev. Lett. 70, 1895 (1993)",
+   "url": "https://doi.org/10.1103/PhysRevLett.70.1895",
+   "summary": "Transfers an unknown quantum state by means of shared entanglement and a classical message, destroying the original.",
+   "short": "Quantum teleportation"
+  },
+  {
+   "key": "gellmann1993",
+   "title": "Classical Equations for Quantum Systems",
+   "authors": "M. Gell-Mann, J. B. Hartle",
+   "year": 1993,
+   "venue": "Phys. Rev. D 47, 3345 (1993) · arXiv:gr-qc/9210010",
+   "url": "https://arxiv.org/abs/gr-qc/9210010",
+   "summary": "Studies how sets of decoherent histories come to follow classical equations of motion.",
+   "short": "Classical equations"
+  },
+  {
+   "key": "penrose1994",
+   "title": "Shadows of the Mind",
+   "authors": "R. Penrose",
+   "year": 1994,
+   "venue": "Oxford University Press (1994)",
+   "url": "",
+   "summary": "Develops the argument from Gödel's theorem to non-computable physics in the brain.",
+   "short": "Shadows of the mind"
+  },
+  {
+   "key": "chalmers1995",
+   "title": "Facing Up to the Problem of Consciousness",
+   "authors": "D. J. Chalmers",
+   "year": 1995,
+   "venue": "J. Conscious. Stud. 2, 200 (1995)",
+   "url": "https://consc.net/papers/facing.html",
+   "summary": "Separates the explanation of cognitive functions from the question why they are accompanied by experience.",
+   "short": "The hard problem"
+  },
+  {
+   "key": "feferman1995",
+   "title": "Penrose's Gödelian argument",
+   "authors": "S. Feferman",
+   "year": 1995,
+   "venue": "Psyche 2 (1995)",
+   "url": "https://math.stanford.edu/~feferman/papers/penrose.pdf",
+   "summary": "Examines the logic of Penrose's argument in Shadows of the Mind and finds it flawed.",
+   "short": "Critique of Penrose"
+  },
+  {
+   "key": "maudlin1995",
+   "title": "Three measurement problems",
+   "authors": "T. Maudlin",
+   "year": 1995,
+   "venue": "Topoi 14, 7 (1995)",
+   "url": "https://doi.org/10.1007/BF00763473",
+   "summary": "Separates the measurement problem into distinct problems and shows that three assumptions cannot all hold: the wave function is complete, it always evolves linearly, and measurements have single outcomes.",
+   "short": "Three measurement problems"
+  },
+  {
+   "key": "vitiello1995",
+   "title": "Dissipation and memory capacity in the quantum brain model",
+   "authors": "G. Vitiello",
+   "year": 1995,
+   "venue": "Int. J. Mod. Phys. B 9, 973 (1995) · arXiv:quant-ph/9502006",
+   "url": "https://arxiv.org/abs/quant-ph/9502006",
+   "summary": "Extends the model of Ricciardi and Umezawa to dissipative dynamics, which gives a very large memory capacity.",
+   "short": "Dissipative quantum brain"
+  },
+  {
+   "key": "barnum1996",
+   "title": "Noncommuting mixed states cannot be broadcast",
+   "authors": "H. Barnum, C. M. Caves, C. A. Fuchs, R. Jozsa, B. Schumacher",
+   "year": 1996,
+   "venue": "Phys. Rev. Lett. 76, 2818 (1996) · arXiv:quant-ph/9511010",
+   "url": "https://arxiv.org/abs/quant-ph/9511010",
+   "summary": "Extends the no-cloning theorem to mixed states.",
+   "short": "No-broadcasting theorem"
+  },
+  {
+   "key": "dowker1996",
+   "title": "On the Consistent Histories Approach to Quantum Mechanics",
+   "authors": "F. Dowker, A. Kent",
+   "year": 1996,
+   "venue": "J. Stat. Phys. 82, 1575 (1996) · arXiv:gr-qc/9412067",
+   "url": "https://arxiv.org/abs/gr-qc/9412067",
+   "summary": "Reviews the consistent histories approach and concludes that it needs a selection principle in order to make unconditional predictions.",
+   "short": "Critique of consistent histories"
+  },
+  {
+   "key": "hameroff1996",
+   "title": "Orchestrated reduction of quantum coherence in brain microtubules: A model for consciousness",
+   "authors": "S. Hameroff, R. Penrose",
+   "year": 1996,
+   "venue": "Math. Comput. Simul. 40, 453 (1996)",
+   "url": "https://doi.org/10.1016/0378-4754(96)80476-9",
+   "summary": "Proposes that conscious moments are gravitational reductions of coherent states in microtubules.",
+   "short": "Orch OR model"
+  },
+  {
+   "key": "penrose1996",
+   "title": "On Gravity's role in Quantum State Reduction",
+   "authors": "R. Penrose",
+   "year": 1996,
+   "venue": "Gen. Relativ. Gravit. 28, 581 (1996)",
+   "url": "https://doi.org/10.1007/BF02105068",
+   "summary": "Argues that superposed space-time geometries have no common notion of time translation, and estimates the lifetime of a superposition from its gravitational self-energy.",
+   "short": "Gravity in state reduction"
+  },
+  {
+   "key": "rovelli1996",
+   "title": "Relational Quantum Mechanics",
+   "authors": "C. Rovelli",
+   "year": 1996,
+   "venue": "Int. J. Theor. Phys. 35, 1637 (1996) · arXiv:quant-ph/9609002",
+   "url": "https://arxiv.org/abs/quant-ph/9609002",
+   "summary": "Proposes that the state of a system is always relative to another system, so that different observers may give different accounts of the same events.",
+   "short": "Relational quantum mechanics"
+  },
+  {
+   "key": "zanardi1997",
+   "title": "Noiseless Quantum Codes",
+   "authors": "P. Zanardi, M. Rasetti",
+   "year": 1997,
+   "venue": "Phys. Rev. Lett. 79, 3306 (1997) · arXiv:quant-ph/9705044",
+   "url": "https://arxiv.org/abs/quant-ph/9705044",
+   "summary": "Shows that symmetry in the coupling to the environment leaves some states free of noise.",
+   "short": "Noiseless quantum codes"
+  },
+  {
+   "key": "lidar1998",
+   "title": "Decoherence Free Subspaces for Quantum Computation",
+   "authors": "D. A. Lidar, I. L. Chuang, K. B. Whaley",
+   "year": 1998,
+   "venue": "Phys. Rev. Lett. 81, 2594 (1998) · arXiv:quant-ph/9807004",
+   "url": "https://arxiv.org/abs/quant-ph/9807004",
+   "summary": "Gives a general condition for decoherence-free subspaces and shows that they are stable against perturbations.",
+   "short": "Decoherence-free subspaces"
+  },
+  {
+   "key": "arndt1999",
+   "title": "Wave–particle duality of C60 molecules",
+   "authors": "M. Arndt, O. Nairz, J. Vos-Andreae et al.",
+   "year": 1999,
+   "venue": "Nature 401, 680 (1999)",
+   "url": "https://doi.org/10.1038/44348",
+   "summary": "Observes the wave nature of C60 molecules by diffraction.",
+   "short": "Interference of C60"
+  },
+  {
+   "key": "deutsch1999",
+   "title": "Quantum Theory of Probability and Decisions",
+   "authors": "D. Deutsch",
+   "year": 1999,
+   "venue": "Proc. R. Soc. A 455, 3129 (1999) · arXiv:quant-ph/9906015",
+   "url": "https://arxiv.org/abs/quant-ph/9906015",
+   "summary": "Argues that the probabilistic predictions of quantum theory follow from its other axioms together with decision theory.",
+   "short": "Probability from decisions"
+  },
+  {
+   "key": "stapp1999",
+   "title": "Attention, Intention, and Will in Quantum Physics",
+   "authors": "H. P. Stapp",
+   "year": 1999,
+   "venue": "arXiv:quant-ph/9905054",
+   "url": "https://arxiv.org/abs/quant-ph/9905054",
+   "summary": "Describes mental effort as the choice of the question put to the brain in von Neumann's formulation of quantum theory.",
+   "short": "Attention, intention and will"
+  },
+  {
+   "key": "coffman2000",
+   "title": "Distributed Entanglement",
+   "authors": "V. Coffman, J. Kundu, W. K. Wootters",
+   "year": 2000,
+   "venue": "Phys. Rev. A 61, 052306 (2000) · arXiv:quant-ph/9907047",
+   "url": "https://arxiv.org/abs/quant-ph/9907047",
+   "summary": "Shows that the entanglement of one qubit with a second limits its entanglement with a third.",
+   "short": "Distributed entanglement"
+  },
+  {
+   "key": "kwiat2000",
+   "title": "Experimental Verification of Decoherence-Free Subspaces",
+   "authors": "P. G. Kwiat, A. J. Berglund, J. B. Altepeter, A. G. White",
+   "year": 2000,
+   "venue": "Science 290, 498 (2000)",
+   "url": "https://doi.org/10.1126/science.290.5491.498",
+   "summary": "Verifies with entangled photons that one state is immune to collective decoherence.",
+   "short": "Test of decoherence-free subspaces"
+  },
+  {
+   "key": "ritz2000",
+   "title": "A Model for Photoreceptor-Based Magnetoreception in Birds",
+   "authors": "T. Ritz, S. Adem, K. Schulten",
+   "year": 2000,
+   "venue": "Biophys. J. 78, 707 (2000)",
+   "url": "https://doi.org/10.1016/S0006-3495(00)76629-X",
+   "summary": "Proposes that birds sense the Earth's magnetic field through radical pairs in photoreceptors.",
+   "short": "Radical-pair compass"
+  },
+  {
+   "key": "tegmark2000",
+   "title": "The importance of quantum decoherence in brain processes",
+   "authors": "M. Tegmark",
+   "year": 2000,
+   "venue": "Phys. Rev. E 61, 4194 (2000) · arXiv:quant-ph/9907009",
+   "url": "https://arxiv.org/abs/quant-ph/9907009",
+   "summary": "Estimates decoherence times between 10^-13 and 10^-20 seconds for firing neurons and for excitations of microtubules.",
+   "short": "Decoherence in the brain"
+  },
+  {
+   "key": "hagan2002",
+   "title": "Quantum Computation in Brain Microtubules? Decoherence and Biological Feasibility",
+   "authors": "S. Hagan, S. R. Hameroff, J. A. Tuszyński",
+   "year": 2002,
+   "venue": "Phys. Rev. E 65, 061901 (2002) · arXiv:quant-ph/0005025",
+   "url": "https://arxiv.org/abs/quant-ph/0005025",
+   "summary": "Recalculates Tegmark's estimate for the Orch OR model and obtains 10^-5 to 10^-4 seconds.",
+   "short": "Reply on microtubules"
+  },
+  {
+   "key": "zurek2003",
+   "title": "Decoherence, einselection, and the quantum origins of the classical",
+   "authors": "W. H. Zurek",
+   "year": 2003,
+   "venue": "Rev. Mod. Phys. 75, 715 (2003) · arXiv:quant-ph/0105127",
+   "url": "https://arxiv.org/abs/quant-ph/0105127",
+   "summary": "Reviews how the environment selects stable states and how classical behaviour follows.",
+   "short": "Decoherence and einselection"
+  },
+  {
+   "key": "ollivier2004",
+   "title": "Objective properties from subjective quantum states: Environment as a witness",
+   "authors": "H. Ollivier, D. Poulin, W. H. Zurek",
+   "year": 2004,
+   "venue": "Phys. Rev. Lett. 93, 220401 (2004) · arXiv:quant-ph/0307229",
+   "url": "https://arxiv.org/abs/quant-ph/0307229",
+   "summary": "Shows that only pointer states leave a redundant imprint on the environment, so independent observers agree about them.",
+   "short": "Environment as a witness"
+  },
+  {
+   "key": "schlosshauer2005",
+   "title": "Decoherence, the measurement problem, and interpretations of quantum mechanics",
+   "authors": "M. Schlosshauer",
+   "year": 2004,
+   "venue": "Rev. Mod. Phys. 76, 1267 (2004) · arXiv:quant-ph/0312059",
+   "url": "https://arxiv.org/abs/quant-ph/0312059",
+   "summary": "Reviews what decoherence contributes to the measurement problem under each of the main interpretations.",
+   "short": "Decoherence and interpretations"
+  },
+  {
+   "key": "tononi2004",
+   "title": "An information integration theory of consciousness",
+   "authors": "G. Tononi",
+   "year": 2004,
+   "venue": "BMC Neuroscience 5, 42 (2004)",
+   "url": "https://doi.org/10.1186/1471-2202-5-42",
+   "summary": "Proposes that consciousness corresponds to the capacity of a system to integrate information.",
+   "short": "Integrated information theory"
+  },
+  {
+   "key": "schwartz2005",
+   "title": "Quantum physics in neuroscience and psychology: a neurophysical model of mind–brain interaction",
+   "authors": "J. M. Schwartz, H. P. Stapp, M. Beauregard",
+   "year": 2005,
+   "venue": "Phil. Trans. R. Soc. B 360, 1309 (2005)",
+   "url": "https://doi.org/10.1098/rstb.2004.1598",
+   "summary": "Applies Stapp's use of von Neumann's formulation to neuroscience and psychology.",
+   "short": "Neurophysical model of mind and brain"
+  },
+  {
+   "key": "valentini2005",
+   "title": "Dynamical Origin of Quantum Probabilities",
+   "authors": "A. Valentini, H. Westman",
+   "year": 2005,
+   "venue": "Proc. R. Soc. A 461, 253 (2005) · arXiv:quant-ph/0403034",
+   "url": "https://arxiv.org/abs/quant-ph/0403034",
+   "summary": "Shows in simulations of a two-dimensional pilot-wave system that a non-standard distribution relaxes towards the Born rule.",
+   "short": "Origin of quantum probabilities"
+  },
+  {
+   "key": "zurek2005",
+   "title": "Probabilities from Entanglement, Born's Rule from Envariance",
+   "authors": "W. H. Zurek",
+   "year": 2005,
+   "venue": "Phys. Rev. A 71, 052105 (2005) · arXiv:quant-ph/0405161",
+   "url": "https://arxiv.org/abs/quant-ph/0405161",
+   "summary": "Derives the Born rule from a symmetry of entangled states, environment-assisted invariance.",
+   "short": "Born's rule from envariance"
+  },
+  {
+   "key": "dobrescu2006",
+   "title": "Spin-Dependent Macroscopic Forces from New Particle Exchange",
+   "authors": "B. A. Dobrescu, I. Mocioiu",
+   "year": 2006,
+   "venue": "JHEP 11 (2006) 005 · arXiv:hep-ph/0605342",
+   "url": "https://arxiv.org/abs/hep-ph/0605342",
+   "summary": "Classifies the spin-dependent forces that the exchange of a new particle can produce.",
+   "short": "Spin-dependent forces"
+  },
+  {
+   "key": "tumulka2006",
+   "title": "A Relativistic Version of the Ghirardi-Rimini-Weber Model",
+   "authors": "R. Tumulka",
+   "year": 2006,
+   "venue": "J. Stat. Phys. 125, 821 (2006) · arXiv:quant-ph/0406094",
+   "url": "https://arxiv.org/abs/quant-ph/0406094",
+   "summary": "Constructs a relativistic version of the GRW model for non-interacting particles whose local beables are the space-time points at which collapses are centred.",
+   "short": "Relativistic GRW model"
+  },
+  {
+   "key": "engel2007",
+   "title": "Evidence for wavelike energy transfer through quantum coherence in photosynthetic systems",
+   "authors": "G. S. Engel, T. R. Calhoun, E. L. Read et al.",
+   "year": 2007,
+   "venue": "Nature 446, 782 (2007)",
+   "url": "https://doi.org/10.1038/nature05678",
+   "summary": "Reports long-lived oscillating signals in a photosynthetic complex and reads them as electronic quantum coherence.",
+   "short": "Coherence in photosynthesis"
+  },
+  {
+   "key": "jacques2007",
+   "title": "Experimental realization of Wheeler's delayed-choice GedankenExperiment",
+   "authors": "V. Jacques, E. Wu, F. Grosshans et al.",
+   "year": 2007,
+   "venue": "Science 315, 966 (2007) · arXiv:quant-ph/0610241",
+   "url": "https://arxiv.org/abs/quant-ph/0610241",
+   "summary": "Performs Wheeler's experiment with single photons and a choice that is spacelike separated from the photon's entry into the interferometer.",
+   "short": "Delayed choice realised"
+  },
+  {
+   "key": "heckel2008",
+   "title": "Preferred-Frame and CP-Violation Tests with Polarized Electrons",
+   "authors": "B. R. Heckel, E. G. Adelberger, C. E. Cramer et al.",
+   "year": 2008,
+   "venue": "Phys. Rev. D 78, 092006 (2008) · arXiv:0808.2673",
+   "url": "https://arxiv.org/abs/0808.2673",
+   "summary": "Uses a torsion pendulum with about 10^23 polarized electrons to limit new interactions that couple to spin.",
+   "short": "Polarized torsion pendulum"
+  },
+  {
+   "key": "pothos2009",
+   "title": "A quantum probability explanation for violations of ‘rational’ decision theory",
+   "authors": "E. M. Pothos, J. R. Busemeyer",
+   "year": 2009,
+   "venue": "Proc. R. Soc. B 276, 2171 (2009)",
+   "url": "https://doi.org/10.1098/rspb.2009.0121",
+   "summary": "Explains violations of rational decision theory with quantum probability.",
+   "short": "Quantum account of decisions"
+  },
+  {
+   "key": "reimers2009",
+   "title": "Weak, strong, and coherent regimes of Fröhlich condensation and their applications to terahertz medicine and quantum consciousness",
+   "authors": "J. R. Reimers, L. K. McKemmish, R. H. McKenzie, A. E. Mark, N. S. Hush",
+   "year": 2009,
+   "venue": "PNAS 106, 4219 (2009)",
+   "url": "https://doi.org/10.1073/pnas.0806273106",
+   "summary": "Classifies Fröhlich condensates and finds that coherent ones cannot be reached in a biological environment.",
+   "short": "Regimes of Fröhlich condensation"
+  },
+  {
+   "key": "zurek2009",
+   "title": "Quantum Darwinism",
+   "authors": "W. H. Zurek",
+   "year": 2009,
+   "venue": "Nature Physics 5, 181 (2009) · arXiv:0903.5082",
+   "url": "https://arxiv.org/abs/0903.5082",
+   "summary": "Describes how the environment stores many copies of information about selected states of a system.",
+   "short": "Quantum Darwinism"
+  },
+  {
+   "key": "harrigan2010",
+   "title": "Einstein, incompleteness, and the epistemic view of quantum states",
+   "authors": "N. Harrigan, R. W. Spekkens",
+   "year": 2010,
+   "venue": "Found. Phys. 40, 125 (2010) · arXiv:0706.2661",
+   "url": "https://arxiv.org/abs/0706.2661",
+   "summary": "Defines when a model treats the quantum state as a part of reality and when it treats it as knowledge of reality.",
+   "short": "Ontic and epistemic states"
+  },
+  {
+   "key": "busemeyer2011",
+   "title": "A quantum theoretical explanation for probability judgment errors",
+   "authors": "J. R. Busemeyer, E. M. Pothos, R. Franco, J. S. Trueblood",
+   "year": 2011,
+   "venue": "Psychological Review 118, 193 (2011)",
+   "url": "https://doi.org/10.1037/a0022542",
+   "summary": "Accounts for conjunction and disjunction errors with projections in a Hilbert space.",
+   "short": "Probability judgment errors"
+  },
+  {
+   "key": "lewis2012",
+   "title": "Distinct Quantum States Can Be Compatible with a Single State of Reality",
+   "authors": "P. G. Lewis, D. Jennings, J. Barrett, T. Rudolph",
+   "year": 2012,
+   "venue": "Phys. Rev. Lett. 109, 150404 (2012) · arXiv:1201.6554",
+   "url": "https://arxiv.org/abs/1201.6554",
+   "summary": "Constructs models in which distinct quantum states share an underlying state, so a theorem against them always needs an additional assumption.",
+   "short": "Overlapping quantum states"
+  },
+  {
+   "key": "pbr2012",
+   "title": "On the reality of the quantum state",
+   "authors": "M. F. Pusey, J. Barrett, T. Rudolph",
+   "year": 2012,
+   "venue": "Nature Physics 8, 475 (2012) · arXiv:1111.3328",
+   "url": "https://arxiv.org/abs/1111.3328",
+   "summary": "Shows that models in which the quantum state is mere information about an underlying physical state contradict quantum theory if independently prepared systems have independent physical states.",
+   "short": "Reality of the quantum state"
+  },
+  {
+   "key": "nimmrichter2013",
+   "title": "Macroscopicity of Mechanical Quantum Superposition States",
+   "authors": "S. Nimmrichter, K. Hornberger",
+   "year": 2013,
+   "venue": "Phys. Rev. Lett. 110, 160403 (2013) · arXiv:1205.3447",
+   "url": "https://arxiv.org/abs/1205.3447",
+   "summary": "Ranks superposition experiments by the modifications of quantum mechanics that they exclude.",
+   "short": "Measure of macroscopicity"
+  },
+  {
+   "key": "wang2013",
+   "title": "A Quantum Question Order Model Supported by Empirical Tests of an A Priori and Precise Prediction",
+   "authors": "Z. Wang, J. R. Busemeyer",
+   "year": 2013,
+   "venue": "Topics in Cognitive Science 5, 689 (2013)",
+   "url": "https://doi.org/10.1111/tops.12040",
+   "summary": "Derives a parameter-free prediction for the effect of question order and tests it.",
+   "short": "Question order model"
+  },
+  {
+   "key": "fuchs2014",
+   "title": "An Introduction to QBism with an Application to the Locality of Quantum Mechanics",
+   "authors": "C. A. Fuchs, N. D. Mermin, R. Schack",
+   "year": 2014,
+   "venue": "Am. J. Phys. 82, 749 (2014) · arXiv:1311.5253",
+   "url": "https://arxiv.org/abs/1311.5253",
+   "summary": "Presents quantum states as an agent's own degrees of belief about future experience and applies this view to locality.",
+   "short": "Introduction to QBism"
+  },
+  {
+   "key": "hameroff2014",
+   "title": "Consciousness in the universe: A review of the ‘Orch OR’ theory",
+   "authors": "S. Hameroff, R. Penrose",
+   "year": 2014,
+   "venue": "Phys. Life Rev. 11, 39 (2014)",
+   "url": "https://doi.org/10.1016/j.plrev.2013.08.002",
+   "summary": "Reviews and updates the Orch OR theory and answers its critics.",
+   "short": "Orch OR review"
+  },
+  {
+   "key": "khrennikov2014",
+   "title": "Quantum Models for Psychological Measurements: An Unsolved Problem",
+   "authors": "A. Khrennikov, I. Basieva, E. N. Dzhafarov, J. R. Busemeyer",
+   "year": 2014,
+   "venue": "PLoS ONE 9, e110909 (2014)",
+   "url": "https://doi.org/10.1371/journal.pone.0110909",
+   "summary": "Asks whether quantum measurement models can account for question order effects and response replicability together.",
+   "short": "An unsolved problem"
+  },
+  {
+   "key": "wang2014",
+   "title": "Context effects produced by question orders reveal quantum nature of human judgments",
+   "authors": "Z. Wang, T. Solloway, R. M. Shiffrin, J. R. Busemeyer",
+   "year": 2014,
+   "venue": "PNAS 111, 9431 (2014)",
+   "url": "https://doi.org/10.1073/pnas.1407756111",
+   "summary": "Tests the parameter-free prediction for question order in 70 national surveys and two laboratory experiments.",
+   "short": "Order effects in 70 surveys"
+  },
+  {
+   "key": "busemeyer2015",
+   "title": "Bayesian model comparison favors quantum over standard decision theory account of dynamic inconsistency",
+   "authors": "J. R. Busemeyer, Z. Wang, R. M. Shiffrin",
+   "year": 2015,
+   "venue": "Decision 2, 1 (2015)",
+   "url": "https://doi.org/10.1037/dec0000017",
+   "summary": "Compares a quantum and a standard model of dynamic inconsistency with Bayes factors, which favour the quantum model.",
+   "short": "Bayesian model comparison"
+  },
+  {
+   "key": "fisher2015",
+   "title": "Quantum Cognition: The possibility of processing with nuclear spins in the brain",
+   "authors": "M. P. A. Fisher",
+   "year": 2015,
+   "venue": "Ann. Phys. 362, 593 (2015) · arXiv:1508.05929",
+   "url": "https://arxiv.org/abs/1508.05929",
+   "summary": "Proposes that phosphorus nuclear spins held in Posner molecules store and process quantum information in the brain.",
+   "short": "Quantum cognition with nuclear spins"
+  },
+  {
+   "key": "hensen2015",
+   "title": "Experimental loophole-free violation of a Bell inequality using entangled electron spins separated by 1.3 km",
+   "authors": "B. Hensen, H. Bernien, A. E. Dréau et al.",
+   "year": 2015,
+   "venue": "Nature 526, 682 (2015) · arXiv:1508.05949",
+   "url": "https://arxiv.org/abs/1508.05949",
+   "summary": "Violates a Bell inequality with electron spins 1.3 km apart while closing the detection and locality loopholes together.",
+   "short": "Loophole-free Bell test"
+  },
+  {
+   "key": "terrano2015",
+   "title": "Short-range spin-dependent interactions of electrons: a probe for exotic pseudo-Goldstone bosons",
+   "authors": "W. A. Terrano, E. G. Adelberger, J. G. Lee, B. R. Heckel",
+   "year": 2015,
+   "venue": "Phys. Rev. Lett. 115, 201801 (2015) · arXiv:1508.02463",
+   "url": "https://arxiv.org/abs/1508.02463",
+   "summary": "Limits short-range forces between electron spins with a torsion pendulum and a rotating attractor.",
+   "short": "Short-range spin forces"
+  },
+  {
+   "key": "dzhafarov2016",
+   "title": "On Contextuality in Behavioral Data",
+   "authors": "E. N. Dzhafarov, J. V. Kujala, V. H. Cervantes, R. Zhang, M. Jones",
+   "year": 2016,
+   "venue": "Phil. Trans. R. Soc. A 374, 20150234 (2016) · arXiv:1508.04751",
+   "url": "https://arxiv.org/abs/1508.04751",
+   "summary": "Clarifies how contextuality differs from direct influence between measurements in behavioural data.",
+   "short": "Contextuality in behaviour"
+  },
+  {
+   "key": "witten2016",
+   "title": "World's Smartest Physicist Thinks Science Can't Crack Consciousness",
+   "authors": "J. Horgan",
+   "year": 2016,
+   "venue": "Scientific American, Cross-Check (2016)",
+   "url": "https://www.scientificamerican.com/blog/cross-check/world-s-smartest-physicist-thinks-science-can-t-crack-consciousness/",
+   "summary": "Quotes an interview in which Witten expects the workings of the brain to be explained but consciousness to remain mysterious.",
+   "short": "Witten on consciousness"
+  },
+  {
+   "key": "bose2017",
+   "title": "A Spin Entanglement Witness for Quantum Gravity",
+   "authors": "S. Bose, A. Mazumdar, G. W. Morley et al.",
+   "year": 2017,
+   "venue": "Phys. Rev. Lett. 119, 240401 (2017) · arXiv:1707.06050",
+   "url": "https://arxiv.org/abs/1707.06050",
+   "summary": "Proposes to test whether gravity is quantum by letting two masses in adjacent interferometers become entangled through their gravitational interaction.",
+   "short": "Entanglement witness for gravity"
+  },
+  {
+   "key": "marletto2017",
+   "title": "Gravitationally-induced entanglement between two massive particles is sufficient evidence of quantum effects in gravity",
+   "authors": "C. Marletto, V. Vedral",
+   "year": 2017,
+   "venue": "Phys. Rev. Lett. 119, 240402 (2017) · arXiv:1707.06036",
+   "url": "https://arxiv.org/abs/1707.06036",
+   "summary": "Argues that any system able to mediate entanglement between two quantum systems must itself be quantum, and applies this to gravity.",
+   "short": "Gravitationally induced entanglement"
+  },
+  {
+   "key": "vinante2017",
+   "title": "Improved noninterferometric test of collapse models using ultracold cantilevers",
+   "authors": "A. Vinante, R. Mezzena, P. Falferi, M. Carlesso, A. Bassi",
+   "year": 2017,
+   "venue": "Phys. Rev. Lett. 119, 110401 (2017) · arXiv:1611.09776",
+   "url": "https://arxiv.org/abs/1611.09776",
+   "summary": "Constrains collapse models with an ultracold cantilever.",
+   "short": "Cantilever test of collapse"
+  },
+  {
+   "key": "brukner2018",
+   "title": "A no-go theorem for observer-independent facts",
+   "authors": "C. Brukner",
+   "year": 2018,
+   "venue": "Entropy 20, 350 (2018) · arXiv:1804.00749",
+   "url": "https://arxiv.org/abs/1804.00749",
+   "summary": "Combines two Wigner's friend laboratories with a Bell test and derives a no-go theorem for facts that hold independently of the observer.",
+   "short": "Observer-independent facts"
+  },
+  {
+   "key": "cervantes2018",
+   "title": "Snow Queen is Evil and Beautiful: Experimental Evidence for Probabilistic Contextuality in Human Choices",
+   "authors": "V. H. Cervantes, E. N. Dzhafarov",
+   "year": 2018,
+   "venue": "Decision 5, 193 (2018) · arXiv:1711.00418",
+   "url": "https://arxiv.org/abs/1711.00418",
+   "summary": "Reports contextuality in human choices that direct influences cannot explain.",
+   "short": "Snow Queen experiment"
+  },
+  {
+   "key": "frauchiger2018",
+   "title": "Quantum theory cannot consistently describe the use of itself",
+   "authors": "D. Frauchiger, R. Renner",
+   "year": 2018,
+   "venue": "Nature Communications 9, 3711 (2018) · arXiv:1604.07422",
+   "url": "https://arxiv.org/abs/1604.07422",
+   "summary": "A thought experiment in which agents who apply quantum theory to one another reach contradictory conclusions.",
+   "short": "Quantum theory describing its users"
+  },
+  {
+   "key": "li2018",
+   "title": "Nuclear Spin Attenuates the Anesthetic Potency of Xenon Isotopes in Mice",
+   "authors": "N. Li, D. Lu, L. Yang et al.",
+   "year": 2018,
+   "venue": "Anesthesiology 129, 271 (2018)",
+   "url": "https://doi.org/10.1097/ALN.0000000000002226",
+   "summary": "Reports that xenon isotopes with nuclear spin are less potent anaesthetics in mice than those without.",
+   "short": "Xenon isotopes"
+  },
+  {
+   "key": "player2018",
+   "title": "Posner qubits: spin dynamics of entangled Ca₉(PO₄)₆ molecules and their role in neural processing",
+   "authors": "T. C. Player, P. J. Hore",
+   "year": 2018,
+   "venue": "J. R. Soc. Interface 15, 20180494 (2018)",
+   "url": "https://doi.org/10.1098/rsif.2018.0494",
+   "summary": "Derives an upper bound of 37 minutes on the lifetime of entanglement between Posner molecules and argues that the true value is much shorter.",
+   "short": "Posner spin dynamics"
+  },
+  {
+   "key": "zanardi2018",
+   "title": "Towards Quantum Integrated Information Theory",
+   "authors": "P. Zanardi, M. Tomka, L. Campos Venuti",
+   "year": 2018,
+   "venue": "arXiv:1806.01421",
+   "url": "https://arxiv.org/abs/1806.01421",
+   "summary": "Takes the first steps towards integrated information theory for networks of interacting quantum systems.",
+   "short": "Towards quantum IIT"
+  },
+  {
+   "key": "fein2019",
+   "title": "Quantum superposition of molecules beyond 25 kDa",
+   "authors": "Y. Y. Fein, P. Geyer, P. Zwick et al.",
+   "year": 2019,
+   "venue": "Nature Physics 15, 1242 (2019)",
+   "url": "https://doi.org/10.1038/s41567-019-0663-9",
+   "summary": "Demonstrates interference of molecules heavier than 25,000 daltons.",
+   "short": "Molecules beyond 25 kDa"
+  },
+  {
+   "key": "proietti2019",
+   "title": "Experimental test of local observer-independence",
+   "authors": "M. Proietti, A. Pickston, F. Graffitti et al.",
+   "year": 2019,
+   "venue": "Science Advances 5, eaaw9832 (2019) · arXiv:1902.05080",
+   "url": "https://arxiv.org/abs/1902.05080",
+   "summary": "Realises an extended Wigner's friend scenario with six photons, which stand in for the observers, and violates the associated inequality by five standard deviations.",
+   "short": "Six-photon Wigner's friend test"
+  },
+  {
+   "key": "bong2020",
+   "title": "A strong no-go theorem on the Wigner's friend paradox",
+   "authors": "K.-W. Bong, A. Utreras-Alarcón, F. Ghafari et al.",
+   "year": 2020,
+   "venue": "Nature Physics 16, 1199 (2020) · arXiv:1907.05607",
+   "url": "https://arxiv.org/abs/1907.05607",
+   "summary": "Proves that if quantum evolution can be controlled at the scale of an observer, then no-superdeterminism, locality or the absoluteness of observed events must be false.",
+   "short": "Local Friendliness theorem"
+  },
+  {
+   "key": "cao2020",
+   "title": "Quantum biology revisited",
+   "authors": "J. Cao, R. J. Cogdell, D. F. Coker et al.",
+   "year": 2020,
+   "venue": "Science Advances 6, eaaz4888 (2020)",
+   "url": "https://doi.org/10.1126/sciadv.aaz4888",
+   "summary": "Revises the interpretation of coherence signals in photosynthetic systems.",
+   "short": "Quantum biology revisited"
+  },
+  {
+   "key": "ettenberg2020",
+   "title": "Differential effects of lithium isotopes in a ketamine-induced hyperactivity model of mania",
+   "authors": "A. Ettenberg, K. Ayala, J. T. Krug et al.",
+   "year": 2020,
+   "venue": "Pharmacol. Biochem. Behav. 190, 172875 (2020)",
+   "url": "https://doi.org/10.1016/j.pbb.2020.172875",
+   "summary": "Compares lithium-6 and lithium-7 in a rat model of mania.",
+   "short": "Lithium isotopes and hyperactivity"
+  },
+  {
+   "key": "kleiner2020",
+   "title": "The Mathematical Structure of Integrated Information Theory",
+   "authors": "J. Kleiner, S. Tull",
+   "year": 2020,
+   "venue": "arXiv:2002.07655",
+   "url": "https://arxiv.org/abs/2002.07655",
+   "summary": "Defines a generalised integrated information theory that contains the classical and quantum versions as special cases.",
+   "short": "Mathematical structure of IIT"
+  },
+  {
+   "key": "chalmers2021",
+   "title": "Consciousness and the Collapse of the Wave Function",
+   "authors": "D. J. Chalmers, K. J. McQueen",
+   "year": 2021,
+   "venue": "arXiv:2105.02314",
+   "url": "https://arxiv.org/abs/2105.02314",
+   "summary": "Combines integrated information theory with continuous spontaneous localization to make the hypothesis that consciousness collapses the wave function precise enough to test.",
+   "short": "Consciousness and collapse"
+  },
+  {
+   "key": "donadi2021",
+   "title": "Underground test of gravity-related wave function collapse",
+   "authors": "S. Donadi, K. Piscicchia, C. Curceanu et al.",
+   "year": 2021,
+   "venue": "Nature Physics 17, 74 (2021) · arXiv:2111.13490",
+   "url": "https://arxiv.org/abs/2111.13490",
+   "summary": "Searches underground for the radiation that gravity-related collapse would cause and rules out the parameter-free version of the Diósi–Penrose model.",
+   "short": "Gran Sasso test"
+  },
+  {
+   "key": "xu2021",
+   "title": "Magnetic sensitivity of cryptochrome 4 from a migratory songbird",
+   "authors": "J. Xu, L. E. Jarocha, T. Zollitsch et al.",
+   "year": 2021,
+   "venue": "Nature 594, 535 (2021)",
+   "url": "https://doi.org/10.1038/s41586-021-03618-9",
+   "summary": "Measures the magnetic sensitivity of cryptochrome 4 from a migratory songbird in the laboratory.",
+   "short": "Cryptochrome 4 of the robin"
+  },
+  {
+   "key": "arnquist2022",
+   "title": "Search for Spontaneous Radiation from Wavefunction Collapse in the Majorana Demonstrator",
+   "authors": "I. J. Arnquist, F. T. Avignone, A. S. Barabash et al.",
+   "year": 2022,
+   "venue": "Phys. Rev. Lett. 129, 080401 (2022) · arXiv:2202.01343",
+   "url": "https://arxiv.org/abs/2202.01343",
+   "summary": "Finds no spontaneous radiation in germanium detectors and tightens the limits on the CSL collapse rate.",
+   "short": "Majorana collapse search"
+  },
+  {
+   "key": "carlesso2022",
+   "title": "Present status and future challenges of non-interferometric tests of collapse models",
+   "authors": "M. Carlesso, S. Donadi, L. Ferialdi et al.",
+   "year": 2022,
+   "venue": "Nature Physics 18, 243 (2022) · arXiv:2203.04231",
+   "url": "https://arxiv.org/abs/2203.04231",
+   "summary": "Reviews the experiments that test collapse models without interferometry.",
+   "short": "Tests of collapse models"
+  },
+  {
+   "key": "derakhshani2022",
+   "title": "At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory",
+   "authors": "M. Derakhshani, L. Diósi, M. Laubenstein, K. Piscicchia, C. Curceanu",
+   "year": 2022,
+   "venue": "Phys. Life Rev. 42, 8 (2022)",
+   "url": "https://doi.org/10.1016/j.plrev.2022.05.004",
+   "summary": "Examines what the underground limits on spontaneous radiation imply for Orch OR.",
+   "short": "Orch OR and radiation limits"
+  },
+  {
+   "key": "kerskens2022",
+   "title": "Experimental indications of non-classical brain functions",
+   "authors": "C. M. Kerskens, D. López Pérez",
+   "year": 2022,
+   "venue": "J. Phys. Commun. 6, 105001 (2022)",
+   "url": "https://doi.org/10.1088/2399-6528/ac94be",
+   "summary": "Reports NMR signals in the brain that the authors read as evidence of a non-classical mediator.",
+   "short": "Non-classical brain signals"
+  },
+  {
+   "key": "pothos2022",
+   "title": "Quantum Cognition",
+   "authors": "E. M. Pothos, J. R. Busemeyer",
+   "year": 2022,
+   "venue": "Annu. Rev. Psychol. 73, 749 (2022)",
+   "url": "https://doi.org/10.1146/annurev-psych-033020-123501",
+   "summary": "Reviews quantum models of cognition, their empirical support and their shortcomings.",
+   "short": "Quantum cognition review"
+  },
+  {
+   "key": "agarwal2023",
+   "title": "The Biological Qubit: Calcium Phosphate Dimers, Not Trimers",
+   "authors": "S. Agarwal, D. R. Kattnig, C. D. Aiello, A. S. Banerjee",
+   "year": 2023,
+   "venue": "J. Phys. Chem. Lett. 14, 2518 (2023)",
+   "url": "https://doi.org/10.1021/acs.jpclett.2c03945",
+   "summary": "Simulates entanglement between nuclear spins in separate Posner molecules, which decays within a second, and in calcium phosphate dimers, which keep it for hundreds of seconds.",
+   "short": "Dimers, not trimers"
+  },
+  {
+   "key": "albantakis2023",
+   "title": "Computing the Integrated Information of a Quantum Mechanism",
+   "authors": "L. Albantakis, R. Prentner, I. Durham",
+   "year": 2023,
+   "venue": "Entropy 25, 449 (2023) · arXiv:2301.02244",
+   "url": "https://arxiv.org/abs/2301.02244",
+   "summary": "Extends the measure of integrated information in the latest version of IIT to finite-dimensional quantum systems.",
+   "short": "Integrated information of a quantum mechanism"
+  },
+  {
+   "key": "kalra2023",
+   "title": "Electronic Energy Migration in Microtubules",
+   "authors": "A. P. Kalra, A. Benny, S. M. Travis et al.",
+   "year": 2023,
+   "venue": "ACS Central Science 9, 352 (2023)",
+   "url": "https://doi.org/10.1021/acscentsci.2c01114",
+   "summary": "Measures how far electronic energy migrates between aromatic residues in microtubules.",
+   "short": "Energy migration in microtubules"
+  },
+  {
+   "key": "babcock2024",
+   "title": "Ultraviolet superradiance from mega-networks of tryptophan in biological architectures",
+   "authors": "N. S. Babcock, G. Montes-Cabrera, K. E. Oberhofer et al.",
+   "year": 2024,
+   "venue": "J. Phys. Chem. B 128, 4035 (2024) · arXiv:2302.01469",
+   "url": "https://arxiv.org/abs/2302.01469",
+   "summary": "Predicts superradiant states in large networks of tryptophan and confirms an enhanced fluorescence quantum yield.",
+   "short": "Superradiance of tryptophan"
+  },
+  {
+   "key": "khan2024",
+   "title": "Microtubule-Stabilizer Epothilone B Delays Anesthetic-Induced Unconsciousness in Rats",
+   "authors": "S. Khan, Y. Huang, D. Timuçin et al.",
+   "year": 2024,
+   "venue": "eNeuro 11, ENEURO.0291-24.2024 (2024)",
+   "url": "https://doi.org/10.1523/ENEURO.0291-24.2024",
+   "summary": "Finds that a drug that stabilises microtubules delays the loss of consciousness under isoflurane in rats.",
+   "short": "Epothilone delays anaesthesia"
+  },
+  {
+   "key": "huang2025",
+   "title": "An overview of the quantum cognition research program",
+   "authors": "J. Huang, G. Epping, J. S. Trueblood, J. M. Yearsley, J. R. Busemeyer, E. M. Pothos",
+   "year": 2025,
+   "venue": "Psychon. Bull. Rev. 32, 2507 (2025)",
+   "url": "https://doi.org/10.3758/s13423-025-02675-9",
+   "summary": "Surveys the quantum cognition research program.",
+   "short": "Overview of quantum cognition"
+  },
+  {
+   "key": "pedalino2025",
+   "title": "Probing quantum mechanics using nanoparticle Schrödinger cats",
+   "authors": "S. Pedalino, B. E. Ramírez-Galindo, R. Ferstl et al.",
+   "year": 2025,
+   "venue": "arXiv:2507.21211",
+   "url": "https://arxiv.org/abs/2507.21211",
+   "summary": "Demonstrates interference of sodium nanoparticles heavier than 170,000 daltons, with a macroscopicity of 15.5.",
+   "short": "Nanoparticle interference"
+  }
+ ],
+ "claims": [
+  {
+   "id": "measurement-problem",
+   "title": "Linear evolution alone does not turn a superposition into a single outcome.",
+   "label": "Measurement problem & Dirac–von Neumann postulates",
+   "short": "Measurement problem",
+   "summary": "The formal antinomy between continuous unitary evolution and discontinuous projective state reduction.",
+   "status": "open",
+   "category": "measurement",
+   "known": "When a system in superposition α|0⟩ + β|1⟩ interacts unitarily with an apparatus initialized in |A_0⟩, linearity produces the entangled state α|0⟩|A_0⟩ + β|1⟩|A_1⟩ rather than a proper classical mixture. Tracing out the environment yields a reduced density matrix diagonal in the pointer basis, which matches ensemble statistics but does not by itself select a single outcome.\n\nFormulating this precisely requires distinguishing improper mixtures (obtained by partial trace over an entangled pure state) from proper epistemic mixtures.",
+   "unknown": "How can a single definite outcome arise from linear Schrödinger dynamics without adding ad hoc rules? If the apparatus and observer are both quantum systems, where does the Born rule enter the derivation?",
+   "papers": [
+    "vonneumann1932",
+    "maudlin1995",
+    "schlosshauer2005"
+   ],
+   "evidence": "",
+   "related": [
+    "von-neumann-chain",
+    "wigner-friend"
+   ],
+   "reading": [
+    {
+     "title": "Philosophical Issues in Quantum Theory (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-issues/"
+    }
+   ]
+  },
+  {
+   "id": "von-neumann-chain",
+   "title": "The cut between observed system and observer can be moved without changing the predictions for local observables.",
+   "label": "Von Neumann chain & Heisenberg cut",
+   "short": "Von Neumann chain",
+   "summary": "Extending quantum entanglement from system to apparatus to observer, and the debate over whether the cut is movable bookkeeping or a fundamental “shifty split”.",
+   "status": "established",
+   "category": "measurement",
+   "known": "Von Neumann’s psycho-physical parallelism theorem demonstrates that shifting the cut between subsystem A and subsystem B leaves observable probabilities invariant for observables confined to one side. John Bell famously criticized this in ‘Against ‘Measurement’’ (1990) as an ill-defined ‘shifty split’, while Hugh Everett eliminated the cut altogether by keeping universal unitary evolution.\n\nRichard Feynman took an operational stance: the boundary is a pragmatic calculational convenience rather than a mystical wall, and any physical interaction leaving an irreversible record suppresses interference without needing a conscious mind.",
+   "unknown": "Is the Heisenberg cut an arbitrary calculational boundary or a physical transition? What experimental signature would distinguish a genuine physical cut from effective decoherence?",
+   "papers": [
+    "vonneumann1932",
+    "bell1990"
+   ],
+   "evidence": "",
+   "related": [
+    "bell-shifty-split",
+    "everett-universal-wavefunction",
+    "von-neumann-wigner",
+    "wheeler-participatory",
+    "measurement-problem",
+    "wigner-friend"
+   ],
+   "reading": [
+    {
+     "title": "Copenhagen Interpretation of Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-copenhagen/"
+    }
+   ]
+  },
+  {
+   "id": "wigner-friend",
+   "title": "If observers can be treated as quantum systems, then locality, free choice or the absoluteness of observed events must fail.",
+   "label": "Wigner’s friend & Local Friendliness theorems",
+   "short": "Wigner’s friend",
+   "summary": "Extended Wigner’s friend no-go theorems (Brukner, Frauchiger–Renner, Local Friendliness) testing whether observers can be treated as unitary quantum systems.",
+   "status": "established",
+   "category": "measurement",
+   "known": "Wigner initially suggested that conscious awareness breaks linearity and induces collapse—a position he later abandoned in favor of environmental interaction and gravity. Modern extensions (Brukner, Frauchiger–Renner, and the Local Friendliness no-go theorem) replace informal philosophical debate with strict algebraic inequalities.\n\nThese theorems prove that no theory can simultaneously preserve unitary universality for observers, absoluteness of observed events, and locality/no-superdeterminism.",
+   "unknown": "Do nested-observer scenarios force a choice between unitary universality, locality, and absoluteness of observed events? What happens to the Local Friendliness bound when the ‘friend’ is an irreversible thermodynamic record versus a reversible quantum register?",
+   "papers": [
+    "wigner1961",
+    "brukner2018",
+    "frauchiger2018",
+    "bong2020",
+    "proietti2019"
+   ],
+   "evidence": "“we prove that if quantum evolution is controllable on the scale of an observer, then one of 'No-Superdeterminism', 'Locality' or 'Absoluteness of Observed Events' – that every observed event exists absolutely, not relatively – must be false.” (Bong, 2020, abstract)",
+   "related": [
+    "measurement-problem",
+    "von-neumann-chain"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "interpretations",
+   "title": "Everettian, Bohmian, relational and QBist accounts make the observer an ordinary system or agent and need no collapse caused by consciousness.",
+   "label": "Relative states, pilot waves, RQM & QBism",
+   "short": "Collapse-free interpretations",
+   "summary": "Formal comparison of Everettian relative states, Bohmian guidance equations, relational quantum mechanics, and QBist subjective updating.",
+   "status": "partial",
+   "category": "measurement",
+   "known": "In Everettian mechanics, an observer becomes entangled with each branch of the superposition, raising the mathematical problem of deriving the Born rule measure over branches. In Bohmian mechanics, the guidance equation selects definite configurations without invoking consciousness, though the wavefunction remains an active physical field.\n\nIn relational quantum mechanics and QBism, outcomes exist only relative to an interaction or an agent, avoiding global collapse at the cost of observer-independent absolute facts.",
+   "unknown": "Which interpretive differences correspond to distinct mathematical structures versus equivalent empirical predictions? Can any interpretation without dynamical collapse derive the Born rule without circular probabilistic assumptions?",
+   "papers": [
+    "everett1957",
+    "bohm1952",
+    "rovelli1996",
+    "fuchs2014"
+   ],
+   "evidence": "",
+   "related": [],
+   "reading": [
+    {
+     "title": "Many-Worlds Interpretation of Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-manyworlds/"
+    },
+    {
+     "title": "Bohmian Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-bohm/"
+    },
+    {
+     "title": "Relational Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-relational/"
+    }
+   ]
+  },
+  {
+   "id": "von-neumann-wigner",
+   "title": "Conscious awareness causes the collapse of the wave function.",
+   "label": "Von Neumann & Wigner: consciousness-causes-collapse",
+   "short": "Consciousness causes collapse",
+   "summary": "The hypothesis that conscious awareness terminates the von Neumann chain and triggers state reduction—and why Wigner later abandoned it.",
+   "status": "claimed",
+   "category": "positions",
+   "known": "In ‘Remarks on the Mind-Body Question’, Wigner argued that treating a conscious friend as a linear superposition leads to solipsistic tension, concluding that consciousness must enter quantum dynamics nonlinearly. However, Wigner later rejected this view, citing solipsism, the pre-biological universe, and environmental/gravitational decoherence (referencing Zeh’s 1970 work).\n\nMathematically, any modern revival of mind-induced collapse must specify a well-defined collapse criterion (e.g., Chalmers–McQueen’s Φ-collapse models) while obeying Gisin’s no-signaling constraint.",
+   "unknown": "Can observer-triggered collapse be formulated consistently with no-signaling and multi-observer agreement? If consciousness triggers collapse, how did definite classical structures form in the early universe before conscious observers existed?",
+   "papers": [
+    "wigner1961",
+    "chalmers2021"
+   ],
+   "evidence": "“Simple versions of the theory are falsified by the quantum Zeno effect, but more complex versions remain compatible with empirical evidence.” (Chalmers, 2021, abstract)",
+   "related": [
+    "von-neumann-chain",
+    "bell-shifty-split",
+    "everett-universal-wavefunction",
+    "wheeler-participatory",
+    "schrodinger-singular-mind",
+    "stapp-quantum-zeno"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "wheeler-participatory",
+   "title": "Physical reality is built from yes-or-no answers registered by observer-participants.",
+   "label": "Wheeler: participatory universe & “It from Bit”",
+   "short": "Wheeler: It from Bit",
+   "summary": "John Archibald Wheeler’s proposal that observer-participancy and binary quantum registrations ground physical reality, illustrated by delayed-choice experiments.",
+   "status": "claimed",
+   "category": "positions",
+   "known": "In Wheeler’s delayed-choice interferometer, the decision to insert or remove the second beam splitter is made after the photon has already traversed the first splitter. Quantum mechanics predicts interference or which-path statistics depending solely on the final measurement setting, ruling out naive pre-existing classical histories.\n\nWheeler conjectured that physical law and spacetime geometry emerge from binary yes-no measurement answers, contrasting sharply with Everett’s observer-independent universal wavefunction.",
+   "unknown": "Does ‘It from Bit’ require a conscious observer, or only irreversible thermodynamic registration?",
+   "papers": [
+    "wheeler1978",
+    "jacques2007"
+   ],
+   "evidence": "“The choice between measuring either the 'open' or 'closed' configuration is made by a quantum random number generator, and is space-like separated – in the relativistic sense – from the entering of the photon into the interferometer.” (Jacques, 2007, abstract)",
+   "related": [
+    "von-neumann-chain",
+    "bell-shifty-split",
+    "everett-universal-wavefunction",
+    "von-neumann-wigner",
+    "schrodinger-singular-mind",
+    "stapp-quantum-zeno"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    },
+    {
+     "title": "Quantum Logic and Probability Theory (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-quantlog/"
+    }
+   ]
+  },
+  {
+   "id": "schrodinger-singular-mind",
+   "title": "Consciousness is singular, and the multiplicity of minds is only apparent.",
+   "label": "Schrödinger: singular universal consciousness",
+   "short": "Schrödinger: one mind",
+   "summary": "Erwin Schrödinger’s arithmetical paradox of multiplicity and non-dualism, formalized as either a passive witness or a globally coupled field.",
+   "status": "claimed",
+   "category": "positions",
+   "known": "Schrödinger noted that a single shared objective world is constructed out of many individual minds, yet the equations of physics contain no index labeling ‘whose’ experience occurs. Drawing on Advaita Vedanta, he suggested that the total number of minds in the universe is one.\n\nTo test whether this philosophical intuition can be cast as mathematical physics, one must formalize it either as a passive kinematic witness (which cannot alter physical evolution) or as a global field coupled to local neural degrees of freedom—subject to strict fifth-force and boundary-individuation constraints.",
+   "unknown": "Can a singular observer ontology be formalized consistently with local quantum dynamics and individuation? If consciousness is ontologically singular, what physical mechanism accounts for the privacy and boundary of each individual mind?",
+   "papers": [
+    "schrodinger1944",
+    "schrodinger1958"
+   ],
+   "evidence": "",
+   "related": [
+    "no-cloning-minds",
+    "quantum-iit",
+    "witten-emergence",
+    "von-neumann-wigner",
+    "wheeler-participatory",
+    "stapp-quantum-zeno"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "stapp-quantum-zeno",
+   "title": "Mental effort can hold a pattern of brain activity in place through the quantum Zeno effect.",
+   "label": "Stapp: Process 1 & quantum Zeno mind",
+   "short": "Stapp: Zeno effect of attention",
+   "summary": "Henry Stapp’s orthodox von Neumann formulation linking conscious attention to repeated Process 1 projections that hold neural templates via the quantum Zeno effect.",
+   "status": "claimed",
+   "category": "positions",
+   "known": "In standard quantum mechanics, projecting a state |ψ(t)⟩ onto a subspace P at intervals Δt yields survival probability p(Δt) = 1 − (ΔE · Δt / ℏ)² + O(Δt⁴); in the limit of frequent projections, transitions out of P are suppressed. Stapp argues this allows mental effort to bias brain dynamics without violating Born-rule statistics or energy conservation in Process 2.\n\nThe central physical challenge is timescale: for Zeno stabilization to operate on ion-channel or synaptic superpositions, the effective projection interval Δt must be shorter than the environmental decoherence time τ_D—a formidable barrier at 310 K.",
+   "unknown": "Can Zeno-stabilized neural states survive physiological decoherence rates without violating standard quantum mechanics? Does the quantum Zeno effect survive realistic environmental decoherence in synaptic calcium-ion channels?",
+   "papers": [
+    "misra1977",
+    "stapp1999",
+    "schwartz2005"
+   ],
+   "evidence": "",
+   "related": [
+    "von-neumann-wigner",
+    "wheeler-participatory",
+    "schrodinger-singular-mind"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "bell-shifty-split",
+   "title": "A fundamental theory can be stated in terms of local beables, without the words measurement or observer.",
+   "label": "Bell: the “shifty split” & local beables",
+   "short": "Bell: local beables",
+   "summary": "John Bell’s critique of the Heisenberg cut in “Against ‘Measurement’”, demanding exact observer-free physical beables rather than pragmatic measurement rules.",
+   "status": "partial",
+   "category": "positions",
+   "known": "Bell emphasized that for all practical purposes (FAPP), shifting the Heisenberg cut works, but a fundamental theory must specify exact mathematical ‘beables’—elements of physical reality that exist independently of observation.\n\nBell pointed to two mathematically sharp ways out of the shifty split: adding hidden variables (as in de Broglie–Bohm pilot-wave theory) or modifying the Schrödinger equation to produce objective collapse (as in GRW).",
+   "unknown": "Can quantum theory be formulated rigorously in terms of local beables without any fundamental reference to observers? Can any observer-free beable ontology be made strictly Lorentz-covariant without sacrificing single outcomes?",
+   "papers": [
+    "bell1976",
+    "bell1990",
+    "tumulka2006"
+   ],
+   "evidence": "“As suggested by Bell, we take the primitive ontology, or local beables, of our model to be a discrete set of space-time points, at which the collapses are centered.” (Tumulka, 2006, abstract)",
+   "related": [
+    "von-neumann-chain",
+    "everett-universal-wavefunction",
+    "von-neumann-wigner",
+    "wheeler-participatory",
+    "feynman-operational-gravity",
+    "witten-emergence"
+   ],
+   "reading": [
+    {
+     "title": "Bell’s Theorem (SEP)",
+     "url": "https://plato.stanford.edu/entries/bell-theorem/"
+    }
+   ]
+  },
+  {
+   "id": "everett-universal-wavefunction",
+   "title": "The universal wave function evolves unitarily, and observers have definite records relative to its branches.",
+   "label": "Everett: universal wavefunction without a cut",
+   "short": "Everett: no cut",
+   "summary": "Hugh Everett’s 1957 relative-state formulation eliminating the Heisenberg cut and collapse postulate by treating observers as unitary quantum subsystems.",
+   "status": "partial",
+   "category": "positions",
+   "known": "When an observer interacts with a superposed system, the joint state splits into orthogonal branches |k⟩|O_k⟩ in which each relative observer state |O_k⟩ has a definite memory record of outcome k. Combined with modern decoherence, branches rapidly become dynamically non-interacting.\n\nThe primary mathematical challenges are the preferred-basis problem (addressed via einselection) and deriving the Born-rule probability weight |c_k|² when every outcome occurs deterministically in some branch.",
+   "unknown": "How do definite conscious experiences and Born-rule probabilities emerge from a purely unitary universal wavefunction? Does decoherence plus decision theory non-circularly derive the Born rule for conscious observers in Everettian quantum mechanics?",
+   "papers": [
+    "everett1957",
+    "deutsch1999",
+    "zurek2005"
+   ],
+   "evidence": "“For more general states, envariance leads to Born's rule” (Zurek, 2005, abstract)",
+   "related": [
+    "von-neumann-chain",
+    "bell-shifty-split",
+    "von-neumann-wigner",
+    "wheeler-participatory",
+    "feynman-operational-gravity",
+    "witten-emergence"
+   ],
+   "reading": [
+    {
+     "title": "Many-Worlds Interpretation of Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-manyworlds/"
+    }
+   ]
+  },
+  {
+   "id": "feynman-operational-gravity",
+   "title": "A mass in superposition forces a choice: gravity is quantum, or quantum mechanics fails at some scale.",
+   "label": "Feynman: operational measurement & Chapel Hill gravity",
+   "short": "Feynman: mass in superposition",
+   "summary": "Richard Feynman’s operational rejection of mind-driven collapse, his pragmatic movable boundary, and his 1957 Chapel Hill gravitational-superposition thought experiment.",
+   "status": "open",
+   "category": "positions",
+   "known": "In The Feynman Lectures on Physics (Vol. III), Feynman stressed that any physical interaction recording which-way information destroys interference—whether a human looks or not—and treated the boundary between system and apparatus as a pragmatic calculational choice rather than a metaphysical wall.\n\nAt Chapel Hill (1957), however, Feynman asked what happens if a mass is placed in a spatial superposition of two positions and interacts gravitationally with a second mass: either gravity itself must be quantized (mediating entanglement), or quantum mechanics breaks down at gravitational scales. This directly inspired both Penrose’s gravitational collapse program and modern BMV tabletop tests of quantum gravity.",
+   "unknown": "Does coupling a macroscopic superposition to gravity enforce quantum gravity or signal a breakdown of unitary quantum mechanics? Will tabletop BMV-style gravitational-entanglement experiments resolve Feynman’s 1957 dichotomy between quantized gravity and gravitational collapse?",
+   "papers": [
+    "feynman1957",
+    "bose2017",
+    "marletto2017"
+   ],
+   "evidence": "“we introduce an idea for such a test based on the principle that two objects cannot be entangled without a quantum mediator.” (Bose, 2017, abstract)",
+   "related": [
+    "penrose-godel-gravity",
+    "diosi-penrose",
+    "orch-or",
+    "bell-shifty-split",
+    "everett-universal-wavefunction",
+    "witten-emergence"
+   ],
+   "reading": [
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "witten-emergence",
+   "title": "Consciousness emerges from the known laws of physics, yet may never be explained.",
+   "label": "Witten: emergence & explanatory limits",
+   "short": "Witten: emergence",
+   "summary": "Edward Witten’s perspective that consciousness emerges from standard physical laws yet may remain beyond reductive human explanation.",
+   "status": "open",
+   "category": "positions",
+   "known": "From the standpoint of effective field theory and quantum mechanics, macroscopic biological brains operate in a regime where the standard model and quantum electrodynamics are extraordinarily well tested. Witten’s perspective highlights a sharp distinction: one can accept that no new fundamental particles or collapse modifications are needed for brain dynamics, while still recognizing that explaining subjective experience may lie outside standard reductive physics.\n\nThis stance serves as an essential null hypothesis and critical benchmark against which every proposal for new quantum-consciousness physics must be weighed.",
+   "unknown": "Does emergent physicalism leave an irreducible explanatory boundary within closed effective field theory? Can effective field theory in the brain be completely closed while still leaving an irreducible explanatory gap for subjective experience?",
+   "papers": [
+    "chalmers1995",
+    "witten2016"
+   ],
+   "evidence": "",
+   "related": [
+    "schrodinger-singular-mind",
+    "no-cloning-minds",
+    "quantum-iit",
+    "bell-shifty-split",
+    "everett-universal-wavefunction",
+    "feynman-operational-gravity"
+   ],
+   "reading": [
+    {
+     "title": "Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/consciousness/"
+    },
+    {
+     "title": "Emergent Properties (SEP)",
+     "url": "https://plato.stanford.edu/entries/properties-emergent/"
+    }
+   ]
+  },
+  {
+   "id": "penrose-godel-gravity",
+   "title": "Consciousness depends on a non-computable reduction of the quantum state caused by gravity.",
+   "label": "Penrose: Gödelian non-computability & gravitational OR",
+   "short": "Penrose: Gödel and gravity",
+   "summary": "Roger Penrose’s synthesis linking Gödel’s incompleteness theorem to non-computable quantum-gravity state reduction at timescale τ ≈ ℏ / E_G.",
+   "status": "claimed",
+   "category": "positions",
+   "known": "Penrose’s stance is uniquely falsifiable among physicists’ consciousness proposals because its physics core—Diósi–Penrose objective reduction at τ_OR ≈ ℏ / E_G—predicts spontaneous radiation and interference loss testable in underground and optomechanical laboratories.\n\nSeparating his logical thesis (Gödel–Penrose), his gravitational collapse mechanism (Diósi–Penrose), and its neural implementation (Orch OR) allows each link in the chain to be mathematically audited on its own merits.",
+   "unknown": "Do mathematical non-computability and gravitational self-energy collapse stand or fall independently? If the parameter-free Diósi–Penrose collapse scale is ruled out experimentally, what survives of Penrose’s broader non-computability thesis?",
+   "papers": [
+    "penrose1989",
+    "penrose1994",
+    "penrose1996"
+   ],
+   "evidence": "",
+   "related": [
+    "feynman-operational-gravity",
+    "diosi-penrose",
+    "orch-or",
+    "bohm-implicate-order"
+   ],
+   "reading": [
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    },
+    {
+     "title": "Gödel’s Incompleteness Theorems (SEP)",
+     "url": "https://plato.stanford.edu/entries/goedel-incompleteness/"
+    }
+   ]
+  },
+  {
+   "id": "bohm-implicate-order",
+   "title": "The quantum potential acts as active information, a link between mind and matter.",
+   "label": "Bohm: pilot-wave ontology & active information",
+   "short": "Bohm: active information",
+   "summary": "David Bohm’s deterministic quantum-potential formulation and his later implicate-order framework treating mind and matter as projections of an undivided whole.",
+   "status": "claimed",
+   "category": "positions",
+   "known": "Writing ψ = R exp(iS/ℏ) in the Schrödinger equation yields a modified Hamilton–Jacobi equation where Q depends on the *form* (curvature) of R rather than its amplitude—meaning Q does not necessarily fall off with distance. Bohm and Basil Hiley termed this ‘active information’, suggesting it provides a physical prototype for how subtle mental information could guide physical energy without violating conservation laws.\n\nBecause standard Bohmian mechanics reproduces all quantum statistical predictions exactly when initialized in quantum equilibrium |ψ|², any empirical distinction from standard QM requires either quantum non-equilibrium or an explicit dynamical extension.",
+   "unknown": "Does Bohm’s quantum potential provide a rigorous mathematical bridge for ‘active information’ without modifying quantum statistics? Could quantum non-equilibrium states in Bohmian mechanics ever produce testable deviations from standard quantum statistics?",
+   "papers": [
+    "bohm1952",
+    "bohm1990"
+   ],
+   "evidence": "",
+   "related": [
+    "penrose-godel-gravity"
+   ],
+   "reading": [
+    {
+     "title": "Bohmian Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-bohm/"
+    },
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "pbr-ontic-epistemic",
+   "title": "The quantum state cannot be mere information about an underlying reality if independent systems have independent states.",
+   "label": "Ontic vs. epistemic states & the PBR theorem",
+   "short": "PBR theorem",
+   "summary": "The Pusey–Barrett–Rudolph theorem proving that under preparation independence, distinct quantum states cannot represent overlapping epistemic distributions over underlying ontic states.",
+   "status": "established",
+   "category": "nogo",
+   "known": "In ψ-epistemic models, the quantum state represents only an observer’s incomplete knowledge of an underlying classical reality, which would dissolve collapse into ordinary Bayesian updating. PBR constructs an entangled measurement on two copies prepared in {|0⟩, |+⟩} such that every outcome has zero probability for one of the four preparations, yielding a contradiction if their ontic distributions overlap.\n\nFor consciousness theories, PBR shows that treating |ψ⟩ purely as subjective mental information requires either abandoning preparation independence or adopting a neo-Copenhagen/QBist anti-realist framework.",
+   "unknown": "What ontic constraints does PBR impose on epistemic or observer-centered models of the wavefunction? What remains of epistemic or mind-centered interpretations of |ψ⟩ once the PBR constraint is imposed?",
+   "papers": [
+    "harrigan2010",
+    "pbr2012",
+    "lewis2012"
+   ],
+   "evidence": "“any model in which a quantum state represents mere information about an underlying physical state of the system, and in which systems that are prepared independently have independent physical states, must make predictions which contradict those of quantum theory.” (Pusey, 2012, abstract)",
+   "related": [
+    "entanglement-contextuality",
+    "povms-histories"
+   ],
+   "reading": [
+    {
+     "title": "Philosophical Issues in Quantum Theory (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-issues/"
+    }
+   ]
+  },
+  {
+   "id": "entanglement-contextuality",
+   "title": "No theory of local, context-independent hidden values can reproduce quantum mechanics.",
+   "label": "Bell’s theorem, entanglement & contextuality",
+   "short": "Bell and Kochen–Specker",
+   "summary": "EPR non-separability, Bell inequality violations, and Kochen–Specker contextuality ruling out local non-contextual hidden variables.",
+   "status": "established",
+   "category": "nogo",
+   "known": "The EPR paradox highlighted that entangled subsystems share a joint state without independent local states. Bell’s CHSH inequality turns this into an experimental test (|S| ≤ 2 classically, up to 2√2 quantumly), repeatedly violated in loophole-free experiments.\n\nBoth non-separability (often invoked for the unity of consciousness) and contextuality (invoked in quantum cognition) have strict mathematical witnesses that separate them from classical correlation.",
+   "unknown": "Which operational witnesses separate genuine quantum nonlocality and contextuality from classical correlations? How can contextuality in behavioral or neural statistics be distinguished from classical signaling or disturbance?",
+   "papers": [
+    "epr1935",
+    "bell1964",
+    "kochen1967",
+    "chsh1969",
+    "hensen2015"
+   ],
+   "evidence": "",
+   "related": [
+    "pbr-ontic-epistemic",
+    "povms-histories"
+   ],
+   "reading": [
+    {
+     "title": "Bell’s Theorem (SEP)",
+     "url": "https://plato.stanford.edu/entries/bell-theorem/"
+    },
+    {
+     "title": "The Kochen–Specker Theorem (SEP)",
+     "url": "https://plato.stanford.edu/entries/kochen-specker/"
+    }
+   ]
+  },
+  {
+   "id": "povms-histories",
+   "title": "Decoherent histories give probabilities to events in a closed system without an external observer.",
+   "label": "POVMs & decoherent histories",
+   "short": "Decoherent histories",
+   "summary": "Generalized measurements via Positive Operator-Valued Measures and Omnès / Gell-Mann–Hartle consistent histories for closed quantum systems.",
+   "status": "partial",
+   "category": "nogo",
+   "known": "A POVM is a set of positive semidefinite operators {E_m} summing to the identity, with outcome probabilities Tr(ρ E_m). By Naimark’s dilation theorem, every POVM arises from a projective measurement on a larger Hilbert space.\n\nDecoherent histories define a decoherence functional D(α, α′) = Tr(C_α ρ C_α′†). When off-diagonal elements vanish, histories obey classical probability sum rules without invoking an external observer—though multiple incompatible consistent frameworks can coexist.",
+   "unknown": "Do decoherence functionals and generalized measurements eliminate the need for an external observer? Does the existence of multiple incompatible consistent history sets reintroduce a role for the observer?",
+   "papers": [
+    "griffiths1984",
+    "gellmann1993",
+    "dowker1996"
+   ],
+   "evidence": "“the consistent histories approach illustrates the need to supplement quantum mechanics by some selection principle in order to produce a fundamental theory capable of unconditional predictions.” (Dowker, 1996, abstract)",
+   "related": [
+    "pbr-ontic-epistemic",
+    "entanglement-contextuality"
+   ],
+   "reading": [
+    {
+     "title": "The Consistent Histories Approach to Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-consistent-histories/"
+    }
+   ]
+  },
+  {
+   "id": "no-signaling",
+   "title": "Neither a measurement nor a collapse on one system can send a signal to a distant one.",
+   "label": "Relativistic no-signaling constraint",
+   "short": "No-signaling",
+   "summary": "Proof that local operations or state reduction on one subsystem leave the reduced density matrix of a spacelike-separated subsystem invariant.",
+   "status": "established",
+   "category": "nogo",
+   "known": "Even if an observer at A collapses an entangled pair into a definite eigenstate, the ensemble statistics accessible at B are obtained by averaging over A’s outcomes, which reproduces the exact pre-measurement reduced state ρ_B.\n\nGisin’s theorem further proves that any deterministic nonlinear modification to the Schrödinger equation (as in naive consciousness-induced collapse models) generically enables superluminal signaling unless carefully balanced by stochastic noise.",
+   "unknown": "How does no-signaling restrict proposals for consciousness-induced collapse or nonlinear state updates? Can any observer-dependent collapse rule modify quantum probabilities without violating relativistic causality?",
+   "papers": [
+    "ghirardi1980",
+    "gisin1990"
+   ],
+   "evidence": "",
+   "related": [
+    "no-cloning-minds"
+   ],
+   "reading": [
+    {
+     "title": "Bell’s Theorem (SEP)",
+     "url": "https://plato.stanford.edu/entries/bell-theorem/"
+    }
+   ]
+  },
+  {
+   "id": "no-cloning-minds",
+   "title": "An unknown quantum state cannot be copied, so a mind encoded in one could be moved but not duplicated.",
+   "label": "No-cloning theorem & quantum privacy of minds",
+   "short": "No-cloning and minds",
+   "summary": "Applying the Wootters–Zurek no-cloning theorem to localized quantum conscious states, prohibiting lossless copying while permitting destructive teleportation.",
+   "status": "partial",
+   "category": "nogo",
+   "known": "If an individual conscious state is encoded in a localized, unknown quantum state |ψ_mind⟩ rather than a purely classical bit-string, then No-Cloning mathematically prohibits creating an exact duplicate while preserving the original.\n\nQuantum teleportation transfers |ψ_mind⟩ to another substrate only by performing a Bell measurement that destroys the original state—making copying impossible and state transfer strictly destructive.",
+   "unknown": "If a conscious state is an unknown quantum state, what does linearity imply for mind uploading and privacy? Does quantum no-cloning provide a physical basis for the irreducible first-person privacy of conscious experience?",
+   "papers": [
+    "wootters1982",
+    "bennett1993",
+    "barnum1996"
+   ],
+   "evidence": "“there are no physical means for broadcasting that state onto two separate quantum systems” (Barnum, 1996, abstract)",
+   "related": [
+    "schrodinger-singular-mind",
+    "quantum-iit",
+    "witten-emergence",
+    "no-signaling"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Computing & Information (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-quantcomp/"
+    }
+   ]
+  },
+  {
+   "id": "decoherence",
+   "title": "Contact with the environment suppresses interference between macroscopically different states.",
+   "label": "Environment-induced decoherence",
+   "short": "Decoherence",
+   "summary": "Tracing out environmental modes via Lindblad and Caldeira–Leggett master equations to derive off-diagonal suppression of the reduced density matrix.",
+   "status": "established",
+   "category": "decoherence",
+   "known": "In a minimal spin-boson or collisional model, the off-diagonal element decays as ⟨E_i(t)|E_j(t)⟩ ~ exp(−t/τ_D). For a macroscopic dust grain in air or thermal radiation, τ_D is far shorter than any dynamical timescale.\n\nCrucially, decoherence alone produces an improper mixture rather than a single definite outcome; it explains the disappearance of local interference without resolving why one specific outcome is experienced.",
+   "unknown": "What does decoherence solve regarding apparent collapse, and what part of the measurement problem remains? Why does diagonalization of the reduced density matrix not by itself explain the occurrence of a single definite event?",
+   "papers": [
+    "zeh1970",
+    "lindblad1976",
+    "caldeira1983",
+    "joos1985",
+    "schlosshauer2005"
+   ],
+   "evidence": "",
+   "related": [
+    "einselection-darwinism",
+    "classical-quantum-boundary"
+   ],
+   "reading": [
+    {
+     "title": "The Role of Decoherence in Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-decoherence/"
+    }
+   ]
+  },
+  {
+   "id": "einselection-darwinism",
+   "title": "The environment selects stable states and spreads copies of them, which is why observers agree.",
+   "label": "Einselection & Quantum Darwinism",
+   "short": "Quantum Darwinism",
+   "summary": "Zurek’s environment-induced superselection of robust pointer states and redundant proliferation of classical information across environmental fragments.",
+   "status": "partial",
+   "category": "decoherence",
+   "known": "Zurek’s predictability sieve selects states whose von Neumann entropy grows slowest under environmental coupling. Because photons and air molecules scatter repeatedly off macroscopic objects, many disjoint fragments of the environment each carry nearly the full classical information H(S) about the pointer state.\n\nIndependent observers intercepting different photon fragments therefore obtain matching records without disturbing the object—explaining intersubjective classical objectivity within unitary quantum mechanics.",
+   "unknown": "How does redundant environmental encoding explain why independent observers agree on a single classical world? Does Quantum Darwinism presuppose a preferred tensor-product factorization into system and environment?",
+   "papers": [
+    "zurek1981",
+    "zurek2003",
+    "ollivier2004",
+    "zurek2009"
+   ],
+   "evidence": "“Many observers can act in this fashion independently and without perturbing the system: they will agree about the state of the system.” (Ollivier, 2004, abstract)",
+   "related": [
+    "decoherence",
+    "classical-quantum-boundary"
+   ],
+   "reading": [
+    {
+     "title": "The Role of Decoherence in Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-decoherence/"
+    }
+   ]
+  },
+  {
+   "id": "classical-quantum-boundary",
+   "title": "There is no size at which quantum superposition stops working.",
+   "label": "Quantum-to-classical transition",
+   "short": "Size limit of superposition",
+   "summary": "Scaling of interference visibility with mass, temperature, and coupling, testing universal unitary decoherence against collapse thresholds.",
+   "status": "open",
+   "category": "decoherence",
+   "known": "If universal unitary quantum mechanics holds at all scales without a fundamental cut, there is no intrinsic mass or complexity threshold where quantum superposition fails—only increasing sensitivity to environmental decoherence.\n\nConversely, objective collapse theories predict a fundamental loss of visibility even in perfect vacuum, making high-mass interferometry a direct experimental arbiter.",
+   "unknown": "Where do mesoscopic interferometry experiments bound any deviation from standard unitary decoherence? At what mass and superposition separation will interferometry decisively separate universal unitarity from gravitational collapse?",
+   "papers": [
+    "arndt1999",
+    "nimmrichter2013",
+    "fein2019",
+    "pedalino2025"
+   ],
+   "evidence": "“We specifically demonstrate quantum interference of sodium nanoparticles, which can each contain more than 7'000 atoms at masses greater than 170'000 dalton.” (Pedalino, 2025, abstract)",
+   "related": [
+    "decoherence",
+    "einselection-darwinism"
+   ],
+   "reading": [
+    {
+     "title": "The Role of Decoherence in Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-decoherence/"
+    },
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "decoherence-brain",
+   "title": "Superpositions of charges in the brain decohere far too fast to take part in neural processing.",
+   "label": "Decoherence timescales in neural tissue",
+   "short": "Decoherence in the brain",
+   "summary": "Tegmark’s scattering-rate calculations for ionic superpositions and microtubular states versus revised estimates under dielectric and spin-coupling assumptions.",
+   "status": "partial",
+   "category": "decoherence",
+   "known": "Tegmark modeled decoherence via ion–ion Coulomb scattering and Debye-screened electrostatic interactions. Subsequent critiques (Hagan, Hameroff, Tuszyński) argued that revised separation distances, dielectric constants, and ordered water layers shift microtubule estimates by several orders of magnitude, though still leaving a major gap to millisecond timescales.\n\nEvaluating these claims requires explicit, transparent Hamiltonian derivations rather than order-of-magnitude handwaving.",
+   "unknown": "Which physical degrees of freedom in warm tissue can retain coherence over dynamically relevant timescales? Which specific physical shielding mechanism, if any, can bridge the gap between picosecond thermal scattering and millisecond neural events?",
+   "papers": [
+    "tegmark2000",
+    "hagan2002"
+   ],
+   "evidence": "“We find that the decoherence timescales ~10⁻¹³–10⁻²⁰ seconds are typically much shorter than the relevant dynamical timescales (~0.001-0.1 seconds), both for regular neuron firing and for kink-like polarization excitations in microtubules.” (Tegmark, 2000, abstract)",
+   "related": [
+    "spin-mechanisms",
+    "microtubule-physics",
+    "quantum-neuroscience-tests",
+    "decoherence-free-subspaces"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "decoherence-free-subspaces",
+   "title": "Symmetry in the noise can leave a subspace of states free of decoherence.",
+   "label": "Decoherence-free subspaces & error suppression",
+   "short": "Decoherence-free subspaces",
+   "summary": "Symmetry-protected subspaces, zero-quadrupole nuclear spins, and dynamical decoupling mechanisms that resist collective environmental noise.",
+   "status": "established",
+   "category": "decoherence",
+   "known": "When environmental noise couples symmetrically to multiple qubits (collective dephasing), singlet and symmetric states form protected subspaces where relative phases are immune to noise. Similarly, spin-1/2 nuclei have zero electric quadrupole moment (Q = 0), decoupling them from fluctuating local electric field gradients.\n\nWhether biological molecules naturally realize approximate DFSs long enough to influence biochemical kinetics is a precise, calculable question in open-system physics.",
+   "unknown": "Can naturally occurring symmetries in biological molecules sustain protected quantum subspaces at physiological temperature? How sensitive are molecular decoherence-free subspaces to realistic thermal asymmetries and rotational diffusion?",
+   "papers": [
+    "zanardi1997",
+    "lidar1998",
+    "kwiat2000"
+   ],
+   "evidence": "“When the system is subject to collective decoherence, one particular entangled state is seen to be decoherence-free, as predicted by theory.” (Kwiat, 2000, abstract)",
+   "related": [
+    "decoherence-brain"
+   ],
+   "reading": [
+    {
+     "title": "The Role of Decoherence in Quantum Mechanics (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-decoherence/"
+    }
+   ]
+  },
+  {
+   "id": "collapse-theories",
+   "title": "The wave function collapses spontaneously, at a rate that grows with the size of the system.",
+   "label": "GRW & Continuous Spontaneous Localization (CSL)",
+   "short": "GRW and CSL",
+   "summary": "Stochastic modifications of unitary evolution with collapse rate and localization length parameters, yielding falsifiable predictions for spontaneous radiation and heating.",
+   "status": "claimed",
+   "category": "collapse",
+   "known": "Because localization narrows wavepackets in position space, the uncertainty principle increases mean kinetic energy, causing tiny spontaneous heating and electromagnetic radiation from charged particles.\n\nUnderground germanium detectors (Majorana, Gran Sasso), cantilever force sensors, and cold-atom interferometers have ruled out large swaths of the (λ, r_C) plane, steadily tightening the remaining viable parameter window.",
+   "unknown": "Which regions of GRW and CSL parameter space remain open under current underground and interferometric bounds? Can relativistic, energy-conserving (dissipative) extensions of CSL evade current spontaneous-radiation bounds?",
+   "papers": [
+    "ghirardi1986",
+    "ghirardi1990",
+    "vinante2017",
+    "arnquist2022",
+    "carlesso2022"
+   ],
+   "evidence": "“we find no evidence of such radiation in the 19–100 keV range in a 37.5 kg-y enriched germanium exposure” (Arnquist, 2022, abstract)",
+   "related": [
+    "spin-csl-fields"
+   ],
+   "reading": [
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "spin-csl-fields",
+   "title": "A new field tied to collapse or consciousness could couple to spins only extremely weakly.",
+   "label": "Field-theoretic & spin-coupled collapse models",
+   "short": "Fields coupled to spin",
+   "summary": "Canonical quantization of a hypothetical consciousness or collapse scalar field coupled to axial spin densities, bounded by Eöt-Wash fifth-force and astrophysical constraints.",
+   "status": "open",
+   "category": "collapse",
+   "known": "If a hypothetical field Φ_C couples dynamically to matter (for example via an axial-vector or Yukawa interaction L_int = g_C Φ_C ψ̄ iγ⁵ ψ), exchange of virtual Φ_C quanta mediates a long-range spin-dependent fifth force.\n\nPrecision torsion-pendulum experiments (such as Eöt-Wash) and astrophysical cooling bounds (red giants, SN 1987A) severely constrain the dimensionless coupling constant (e.g., g_C ≲ 10⁻²⁴ for ultralight scalars), allowing quantitative calculation of any induced spin phase shift inside a biological coherence window.",
+   "unknown": "Can a gauge-consistent interaction Lagrangian couple a new field to neural spins without violating fifth-force bounds? At coupling strengths permitted by fifth-force and astrophysical bounds, can a new field produce any measurable phase shift in neural spins?",
+   "papers": [
+    "moody1984",
+    "dobrescu2006",
+    "heckel2008",
+    "terrano2015"
+   ],
+   "evidence": "“We used a torsion pendulum containing ≈ 10²³ polarized electrons to search new interactions that couple to electron spin.” (Heckel, 2008, abstract)",
+   "related": [
+    "collapse-theories"
+   ],
+   "reading": [
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "diosi-penrose",
+   "title": "Gravity makes a superposition of different mass distributions collapse in a time set by its gravitational self-energy.",
+   "label": "Diósi–Penrose gravitational objective reduction",
+   "short": "Diósi–Penrose collapse",
+   "summary": "The hypothesis that superpositions of distinct mass distributions create ill-defined spacetime geometries that decay on timescale τ ≈ ℏ / E_G.",
+   "status": "claimed",
+   "category": "collapse",
+   "known": "Penrose motivated E_G from the impossibility of defining a single global timelike Killing vector across superposed curved spacetimes. Because E_G diverges for point masses, the model requires a spatial cutoff R_0 (often taken near the nuclear or atomic radius).\n\nIn 2021, the Gran Sasso underground germanium experiment ruled out the parameter-free Diósi–Penrose model with nuclear-scale cutoff R_0, pushing any surviving version to much larger cutoffs (R_0 ≳ 10⁻¹⁰ m) or non-Markovian/dissipative variants.",
+   "unknown": "How do gravitational self-energy estimates and underground X-ray emission limits constrain the Diósi–Penrose model? Does a consistent quantum-gravity derivation of E_G determine the cutoff scale R_0 from first principles?",
+   "papers": [
+    "diosi1987",
+    "penrose1996",
+    "donadi2021"
+   ],
+   "evidence": "“This rules out the natural parameter-free version of the Diósi-Penrose model.” (Donadi, 2021, abstract)",
+   "related": [
+    "feynman-operational-gravity",
+    "penrose-godel-gravity",
+    "orch-or",
+    "godel-noncomputability"
+   ],
+   "reading": [
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "godel-noncomputability",
+   "title": "Gödel's theorem shows that human understanding is not computable.",
+   "label": "Gödel’s incompleteness & non-computability",
+   "short": "Gödel and the mind",
+   "summary": "The Penrose–Lucas argument that mathematical insight transcends Turing computation, alongside the Feferman–Putnam soundness critique.",
+   "status": "partial",
+   "category": "collapse",
+   "known": "Logicians—including Solomon Feferman, Hilary Putnam, and Stewart Shapiro—pointed out that recognizing G(F) as true requires first knowing that F itself is consistent (or sound). If the human mind’s underlying formal system F is extraordinarily complex, we may be unable to survey F or prove its consistency without stepping outside it.\n\nThe argument therefore reduces to a conditional theorem: if human mathematical belief is sound and we can know the exact formal specification of our own reasoning algorithm, then it cannot be captured by a single consistent formal system.",
+   "unknown": "Does Gödel’s theorem establish non-computable physics in human understanding, or rely on an unprovable soundness assumption? Even if mathematical insight were non-algorithmic, why would gravitational objective reduction provide non-computable rather than merely stochastic dynamics?",
+   "papers": [
+    "godel1931",
+    "lucas1961",
+    "penrose1994",
+    "feferman1995"
+   ],
+   "evidence": "",
+   "related": [
+    "diosi-penrose",
+    "orch-or"
+   ],
+   "reading": [
+    {
+     "title": "Gödel’s Incompleteness Theorems (SEP)",
+     "url": "https://plato.stanford.edu/entries/goedel-incompleteness/"
+    },
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "orch-or",
+   "title": "Conscious moments are gravitational reductions of quantum states in the microtubules of neurons.",
+   "label": "Orchestrated Objective Reduction (Orch OR)",
+   "short": "Orch OR",
+   "summary": "The Penrose–Hameroff proposal coupling gravitational objective reduction to coherent quantum states in neuronal microtubules.",
+   "status": "claimed",
+   "category": "collapse",
+   "known": "Orch OR couples a specific quantum-gravity collapse mechanism (τ_OR ≈ ℏ / E_G ≈ 25 ms, requiring E_G ~ 10⁻¹³ eV across ~10⁹–10¹¹ tubulin dimers) to a biological substrate (microtubule dipolar or optical states) and an anesthetic binding site.\n\nThe proposal faces dual quantitative hurdles: sustaining coherence against 310 K thermal decoherence long enough to reach τ_OR, and surviving underground X-ray constraints on Diósi–Penrose collapse cutoffs.",
+   "unknown": "Can Orch OR produce quantitative, falsifiable predictions that survive both collapse-radiation and biophysical bounds? What experiment could simultaneously test both microtubule quantum coherence and gravitational state reduction rather than classical anesthetic binding?",
+   "papers": [
+    "hameroff1996",
+    "hameroff2014",
+    "derakhshani2022"
+   ],
+   "evidence": "“We conclude that Orch OR theory, when based on the simplest version of gravity-related dynamical collapse, is highly implausible in all the cases analyzed.” (Derakhshani, 2022, abstract)",
+   "related": [
+    "feynman-operational-gravity",
+    "penrose-godel-gravity",
+    "diosi-penrose",
+    "godel-noncomputability"
+   ],
+   "reading": [
+    {
+     "title": "Consciousness in the universe: a review of the Orch OR theory",
+     "url": "https://www.sciencedirect.com/science/article/pii/S1571064513001188"
+    },
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-biology",
+   "title": "Some biological processes depend on quantum effects at the scale of molecules.",
+   "label": "Quantum biology: established mechanisms & limits",
+   "short": "Quantum biology",
+   "summary": "Experimentally investigated quantum effects in biology—exciton transport, radical-pair spin chemistry, and tunneling—and why they do not automatically scale to consciousness.",
+   "status": "partial",
+   "category": "brain",
+   "known": "In radical-pair magnetoreception, singlet–triplet interconversion driven by hyperfine coupling and the Earth’s ~50 μT magnetic field alters chemical reaction yields on microsecond timescales. In photosynthesis, vibronic coupling assists picosecond energy transfer.\n\nThese systems demonstrate that warm, wet biology is not universally classical—but each operates over nanometer distances and short timescales, far removed from macroscopic brain-wide entanglement.",
+   "unknown": "What physical parameters allow nontrivial quantum effects to survive in specific biomolecular complexes? What physical features allow spin chemistry to survive microseconds at 310 K where charge superpositions decohere in femtoseconds?",
+   "papers": [
+    "ritz2000",
+    "engel2007",
+    "cao2020",
+    "xu2021"
+   ],
+   "evidence": "“We revise the interpretation of coherence signals in photosynthetic systems and clarify what they tell us about light harvesting.” (Cao, 2020, abstract)",
+   "related": [
+    "microtubule-physics",
+    "spin-mechanisms",
+    "quantum-brain-dynamics"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "microtubule-physics",
+   "title": "Microtubules support collective quantum states that could influence neurons.",
+   "label": "Microtubule biophysics & dipolar models",
+   "short": "Microtubules",
+   "summary": "Models of aromatic tryptophan networks, excitonic superradiance, and Fröhlich condensation in tubulin lattices under physiological conditions.",
+   "status": "claimed",
+   "category": "brain",
+   "known": "Recent ultraviolet spectroscopy experiments have reported enhanced quantum yield consistent with collective superradiance in tryptophan megastructures within microtubules. Separately, Fröhlich’s 1968 model proposed Bose–Einstein-like condensation of longitudinal dipole oscillations under metabolic pumping.\n\nOpen quantitative questions remain: whether UV-excited superradiance occurs under physiological non-UV conditions, whether Fröhlich condensates survive realistic thermal damping, and how any sub-nanosecond optical state could influence millisecond action potentials.",
+   "unknown": "Are collective optical or dipolar quantum states sustained in microtubules in vivo, and could they alter neural dynamics? Can sub-nanosecond excitonic or dipolar modes in microtubules couple causally to ion-channel kinetics or synaptic transmission?",
+   "papers": [
+    "frohlich1968",
+    "reimers2009",
+    "kalra2023",
+    "babcock2024"
+   ],
+   "evidence": "“leads to an enhancement of the fluorescence quantum yield that is confirmed by our experiments.” (Babcock, 2024, abstract)",
+   "related": [
+    "decoherence-brain",
+    "spin-mechanisms",
+    "quantum-neuroscience-tests",
+    "quantum-biology",
+    "quantum-brain-dynamics"
+   ],
+   "reading": [
+    {
+     "title": "Consciousness in the universe: a review of the Orch OR theory",
+     "url": "https://www.sciencedirect.com/science/article/pii/S1571064513001188"
+    }
+   ]
+  },
+  {
+   "id": "spin-mechanisms",
+   "title": "Phosphorus nuclear spins in calcium phosphate clusters store quantum information in the brain.",
+   "label": "Nuclear spin & Posner molecule proposals",
+   "short": "Posner nuclear spins",
+   "summary": "Matthew Fisher’s proposal of long-lived ³¹P nuclear-spin qubits (I = 1/2, Q = 0) in calcium-phosphate Posner clusters and radical-pair spin models in neural chemistry.",
+   "status": "claimed",
+   "category": "brain",
+   "known": "Because spin-1/2 nuclei have Q = 0, they do not couple to fluctuating electric field gradients in water, leaving only weak magnetic dipolar interactions. Fisher’s mechanism requires pyrophosphate hydrolysis to generate singlet-entangled ³¹P pairs that assemble into Posner clusters and remain protected during transport.\n\nSubsequent calculations revised the estimates downward: Player and Hore derived an upper bound of 37 minutes on the entanglement lifetime and argued that the true value is much shorter, and Agarwal et al. found decay within a second between separate Posner molecules. This is still far longer than charge decoherence, but it requires stringent tests of Posner stability and chemical spin-selectivity in vivo.",
+   "unknown": "What are the true relaxation times and chemical binding selectivities of nuclear spins in Posner clusters? Do Ca₉(PO₄)₆ Posner clusters form stably under physiological pH and ionic concentrations, and do their binding kinetics actually depend on nuclear spin state?",
+   "papers": [
+    "fisher2015",
+    "player2018",
+    "agarwal2023"
+   ],
+   "evidence": "“Our simulations show that entanglement between two nuclear spins prepared in a Bell state in separate Posner molecules decays on a subsecond time scale” (Agarwal, 2023, abstract)",
+   "related": [
+    "decoherence-brain",
+    "microtubule-physics",
+    "quantum-neuroscience-tests",
+    "quantum-biology",
+    "quantum-brain-dynamics"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-brain-dynamics",
+   "title": "Memory is stored in ordered states of a quantum field in the water of the brain.",
+   "label": "Quantum field theory of the brain (QBD)",
+   "short": "Quantum brain dynamics",
+   "summary": "The Ricciardi–Umezawa and Vitiello program applying spontaneous symmetry breaking, Nambu–Goldstone dipole modes, and dissipative QFT to cortical water and memory.",
+   "status": "claimed",
+   "category": "brain",
+   "known": "In Umezawa’s many-body QFT framework, long-term memory is encoded as unitarily inequivalent vacuum states labeled by a macroscopic order parameter, while Vitiello’s dissipative QFT doubles the degrees of freedom to model open-system thermodynamics and irreversible memory.\n\nPhysicists debate whether thermal fluctuations at 310 K destroy the dipolar order parameter and whether the formalism makes any prediction that differs from classical dielectric electrodynamics.",
+   "unknown": "Do macroscopic dipole-wave condensates survive thermal fluctuations and yield distinct predictions beyond classical electrodynamics? Does Quantum Brain Dynamics yield a falsifiable physical signature that cannot be reproduced by classical Maxwell electrodynamics in polarizable media?",
+   "papers": [
+    "ricciardi1967",
+    "vitiello1995"
+   ],
+   "evidence": "“It is shown that infinitely many vacua are accessible to memory printing in a way that in sequential information recording the storage of a new information does not destroy the previously stored ones, thus allowing a huge memory capacity.” (Vitiello, 1995, abstract)",
+   "related": [
+    "quantum-biology",
+    "microtubule-physics",
+    "spin-mechanisms"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "neural-coherence",
+   "title": "Entanglement in living brain tissue can be certified by an experiment.",
+   "label": "Signatures of coherence & entanglement in vivo",
+   "short": "Entanglement in the brain",
+   "summary": "Distinguishing genuine quantum coherence and non-separability from classical phase synchronization and electromagnetic correlations in neural tissue.",
+   "status": "open",
+   "category": "brain",
+   "known": "In quantum information theory, certifying entanglement requires measuring an entanglement witness W such that Tr(W ρ_sep) ≥ 0 for all separable states while Tr(W ρ) < 0, or violating a Bell or Leggett–Garg temporal inequality.\n\nRecent proposals use MRI spin-echo sequences to probe whether proton spins in brain water exhibit nonclassical correlations mediated by an unknown quantum subsystem—an approach requiring extreme care to exclude classical dipolar and hydrodynamic artifacts.",
+   "unknown": "What operational witness could certify quantum entanglement inside biological tissue without classical loopholes? What is the minimal experimental protocol that could certify genuine quantum entanglement in living neural tissue?",
+   "papers": [
+    "leggett1985",
+    "kerskens2022"
+   ],
+   "evidence": "“there are doubts that today’s NMR signals can contain quantum correlations in general, and specifically in the brain environment.” (Kerskens, 2022, abstract)",
+   "related": [
+    "quantum-neuroscience-tests"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-neuroscience-tests",
+   "title": "Isotopes that differ in nuclear spin act differently on the brain.",
+   "label": "Falsifiable tests & precision constraints",
+   "short": "Isotope and anesthetic tests",
+   "summary": "Isotope-effect experiments (e.g., lithium and xenon nuclear spin tests), anesthetic perturbations of optical states, and underground collapse-radiation searches.",
+   "status": "claimed",
+   "category": "brain",
+   "known": "Isotope substitution is an exceptionally clean physical probe: isotopes share identical electronic structure and nearly identical chemistry, differing primarily in mass and nuclear spin (I = 0 vs. I = 1/2, 3/2). Reported differences in xenon anesthetic potency or lithium effects—if replicated with tight mass/kinetic controls—would directly implicate nuclear spin physics.\n\nParallel underground experiments constrain objective collapse models independently of biology.",
+   "unknown": "Which controlled physical interventions can decisively rule in or rule out specific quantum brain mechanisms? Which single precision experiment today offers the sharpest decisive test between classical biophysics and a specific quantum brain proposal?",
+   "papers": [
+    "sechzer1986",
+    "li2018",
+    "ettenberg2020",
+    "khan2024"
+   ],
+   "evidence": "“Xenon isotopes with nuclear spin are less potent than those without” (Li, 2018, abstract)",
+   "related": [
+    "decoherence-brain",
+    "spin-mechanisms",
+    "microtubule-physics",
+    "neural-coherence"
+   ],
+   "reading": [
+    {
+     "title": "Collapse Theories (SEP)",
+     "url": "https://plato.stanford.edu/entries/qm-collapse/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-iit",
+   "title": "Integrated information can be defined for quantum systems.",
+   "label": "Quantum Integrated Information (Φ_Q)",
+   "short": "Quantum IIT",
+   "summary": "Extending Integrated Information Theory to quantum systems via density operators, minimum information partitions, trace distance, and quantum discord.",
+   "status": "claimed",
+   "category": "models",
+   "known": "For a quantum system partitioned into A and B, integrated information Φ_Q measures the distance (e.g., trace distance, Bures distance, or relative entropy) between the actual quantum state or channel E(ρ) and its factorized product across the Minimum Information Partition (MIP).\n\nUnlike classical IIT, quantum IIT naturally incorporates basis-independent unitary invariants and entanglement, allowing one to test whether Φ_Q or quantum discord can rigorously define the boundary of an individuated conscious system.",
+   "unknown": "Does a quantum formulation of Φ resolve classical boundary individuation and basis-dependence problems? Does a basis-independent quantum formulation of Φ eliminate the arbitrariness of state-space coarse-graining in classical IIT?",
+   "papers": [
+    "tononi2004",
+    "zanardi2018",
+    "kleiner2020",
+    "albantakis2023"
+   ],
+   "evidence": "“it remains to be determined whether IIT as a theory of consciousness is compatible with quantum mechanics as a theory of microphysics.” (Albantakis, 2023, abstract)",
+   "related": [
+    "schrodinger-singular-mind",
+    "no-cloning-minds",
+    "witten-emergence",
+    "entanglement-binding",
+    "quantum-information"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Approaches to Consciousness (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+    }
+   ]
+  },
+  {
+   "id": "entanglement-binding",
+   "title": "Entanglement accounts for the unity of conscious experience.",
+   "label": "Entanglement & the binding problem",
+   "short": "Entanglement and binding",
+   "summary": "Contrasting classical factorizable product states with non-separable entangled tensor states as a mathematical model for unified conscious experience.",
+   "status": "open",
+   "category": "models",
+   "known": "The neurological binding problem asks how distributed physical processes combine into a single unified phenomenal field. Mathematically, classical factorizability means any partition of a classical system is merely a convenient grouping, whereas an entangled quantum state is ontologically non-separable.\n\nTesting this as a formal model requires quantifying how much non-separability survives thermal noise and whether entanglement across subsystems actually accounts for compositional structure (distinct simultaneous features within one unified experience).",
+   "unknown": "Does quantum non-separability offer a principled resolution to the combination and binding problems? How does entanglement monogamy constrain models that identify unified conscious experience with multipartite entanglement?",
+   "papers": [
+    "schrodinger1935",
+    "coffman2000"
+   ],
+   "evidence": "“We show that there is a trade-off between A's entanglement with B and its entanglement with C.” (Coffman, 2000, abstract)",
+   "related": [
+    "quantum-iit",
+    "quantum-information"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Entanglement and Information (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-entangle/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-information",
+   "title": "Everything an observer can learn about a system passes through a quantum channel, which cannot add information.",
+   "label": "Quantum channels & observer-system maps",
+   "short": "Observer channels",
+   "summary": "Modeling perception, coarse-graining, and observer-environment coupling using completely positive trace-preserving (CPTP) maps and Kraus operators.",
+   "status": "established",
+   "category": "models",
+   "known": "In both standard decoherence and filter-theory models of consciousness, a local observer does not access the full global Hilbert space, but rather a reduced or filtered state ρ_i = F_i(ρ_global) produced by a quantum channel.\n\nData-processing inequalities and Holevo’s bound strictly limit how much classical information can be extracted from a quantum state through any such channel.",
+   "unknown": "How do channel capacity and coarse-graining maps formalize the interface between physical states and local records? What mathematical constraints must a CPTP filter map satisfy to produce stable, classical-looking perceptual records?",
+   "papers": [
+    "kraus1971",
+    "lindblad1975"
+   ],
+   "evidence": "",
+   "related": [
+    "quantum-iit",
+    "entanglement-binding"
+   ],
+   "reading": [
+    {
+     "title": "Quantum Computing & Information (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-quantcomp/"
+    }
+   ]
+  },
+  {
+   "id": "quantum-probability",
+   "title": "Quantum probability describes human judgments that violate classical probability.",
+   "label": "Quantum probability & non-commuting observables",
+   "short": "Quantum probability",
+   "summary": "Replacing Kolmogorov Boolean event spaces with subspaces of a Hilbert space and the Born rule to model incompatible judgments.",
+   "status": "partial",
+   "category": "models",
+   "known": "When [P_A, P_B] ≠ 0, the quantum law of total probability acquires a cross-term 2 Re⟨ψ|P_A P_B (I−P_A)|ψ⟩ that violates classical additivity, offering a compact geometric account of conjunction and disjunction fallacies.\n\nBecause Hilbert-space models have continuous phase and rotation parameters, rigorous evaluation requires checking whether non-commutativity genuinely explains structure rather than merely adding free parameters.",
+   "unknown": "When does a non-commutative probability algebra outperform classical Bayesian models without overfitting? Which structural axioms of human judgment uniquely select a complex Hilbert space over a classical or generalized probabilistic theory?",
+   "papers": [
+    "luders1951",
+    "gleason1957",
+    "pothos2009",
+    "busemeyer2011",
+    "pothos2022"
+   ],
+   "evidence": "",
+   "related": [
+    "order-effects",
+    "model-comparison"
+   ],
+   "reading": [
+    {
+     "title": "An Overview of the Quantum Cognition Research Program",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40608277/"
+    },
+    {
+     "title": "Quantum Logic and Probability Theory (SEP)",
+     "url": "https://plato.stanford.edu/entries/qt-quantlog/"
+    }
+   ]
+  },
+  {
+   "id": "order-effects",
+   "title": "Quantum probability predicts how the order of two questions changes the answers, with no free parameter.",
+   "label": "Order, context & interference effects",
+   "short": "Question order effects",
+   "summary": "Deriving parameter-free quantitative predictions—such as the Quantum Question (QQ) equality—from non-commuting projectors.",
+   "status": "partial",
+   "category": "models",
+   "known": "Wang and Busemeyer proved that for any pure or mixed state ρ and any pair of projectors P_A, P_B, the sum of order differences q = [P(A_y, B_n) + P(A_n, B_y)] − [P(B_y, A_n) + P(B_n, A_y)] is identically zero.\n\nBecause the QQ equality holds with zero free parameters, it provides a crisp mathematical falsification test for pure projective models—and its systematic violations motivate generalizing to POVMs or open-system cognitive dynamics.",
+   "unknown": "How reliably do parameter-free commutator identities hold across independent experimental datasets? When empirical data violate the exact QQ equality, do generalized POVM models retain stronger predictive constraints than classical Markov models?",
+   "papers": [
+    "wang2013",
+    "wang2014",
+    "khrennikov2014"
+   ],
+   "evidence": "“this prediction was strongly upheld in 70 national surveys carried out over the last decade (and in two laboratory experiments)” (Wang, 2014, abstract)",
+   "related": [
+    "quantum-probability",
+    "model-comparison"
+   ],
+   "reading": [
+    {
+     "title": "An Overview of the Quantum Cognition Research Program",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40608277/"
+    }
+   ]
+  },
+  {
+   "id": "model-comparison",
+   "title": "Quantum models of cognition beat classical ones for reasons other than extra parameters.",
+   "label": "Formal comparison with classical & Bayesian models",
+   "short": "Quantum vs classical models",
+   "summary": "Rigorous model selection comparing Hilbert-space models against classical probabilistic, contextuality-by-default, and dynamical process models.",
+   "status": "open",
+   "category": "models",
+   "known": "A flexible classical model with context-dependent latent variables can often mimic a quantum interference term post hoc. Decisive comparison therefore relies on joint predictions across multiple experimental conditions using fixed parameters.\n\nInformation-geometric model comparison also clarifies where quantum-like open-system dynamics (Lindblad equations) outperform both pure unitary and pure Markovian models.",
+   "unknown": "Are empirical gains driven by non-commutative structure or by extra parametric degrees of freedom? What benchmark task produces the cleanest, complexity-controlled separation between Hilbert-space and classical Bayesian models?",
+   "papers": [
+    "busemeyer2015",
+    "dzhafarov2016",
+    "cervantes2018",
+    "huang2025"
+   ],
+   "evidence": "“none of these data sets exhibited contextuality if understood in the generalized sense” (Dzhafarov, 2016, abstract)",
+   "related": [
+    "quantum-probability",
+    "order-effects"
+   ],
+   "reading": [
+    {
+     "title": "An Overview of the Quantum Cognition Research Program",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/40608277/"
+    }
+   ]
+  }
+ ]
+}

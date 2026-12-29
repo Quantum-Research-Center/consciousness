@@ -1,0 +1,468 @@
+{
+ "measurement": {
+  "folder": "measurement-observer",
+  "title": "Measurement & the observer",
+  "summary": "The mathematical tension between linear unitary evolution and definite observation, and the formal theorems constraining observer models.",
+  "intro": "Quantum mechanics combines linear, reversible unitary evolution with a nonlinear rule for updating states upon measurement. Since von Neumann’s 1932 axiomatization, physicists have debated whether the observer plays a merely pragmatic role or an irreducible ontological one.",
+  "heading": "Why does the observer enter quantum mechanics at all?",
+  "discussion": [
+   "In classical mechanics, an observer can be modeled as an ordinary physical subsystem whose interaction with a measured object can be made arbitrarily weak. In quantum mechanics, coupling a measuring apparatus to a superposition generically entangles the apparatus with the system, propagating the superposition up the von Neumann chain.",
+   "Different physicists resolved this tension in sharply different ways: von Neumann and Wigner considered placing the cut at conscious awareness; Feynman rejected any fundamental Heisenberg cut; Everett kept pure unitary evolution; Wheeler promoted the observer-participator; Schrödinger argued for a singular non-dual consciousness; and Witten treats consciousness as a deep emergent mystery."
+  ],
+  "roadmap": [
+   "Derive the formal contradiction between unitary evolution and projective collapse for a coupled system–apparatus–observer Hilbert space.",
+   "Compare how Everettian relative states, Bohmian trajectories, relational QM, and QBism account for Wigner’s friend scenarios.",
+   "Contrast observer-dependent collapse proposals against decoherence and objective collapse models."
+  ],
+  "reading": [
+   {
+    "title": "Quantum Approaches to Consciousness (SEP)",
+    "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+   },
+   {
+    "title": "Philosophical Issues in Quantum Theory (SEP)",
+    "url": "https://plato.stanford.edu/entries/qt-issues/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "von-neumann-and-cut",
+    "title": "Measurement problem & the cut",
+    "summary": "Where does unitary evolution end and a definite measurement outcome enter the formalism?",
+    "intro": "The measurement problem arises when the measuring device and the observer are themselves governed by the Schrödinger equation. Where—if anywhere—the unitary chain terminates is the location of the Heisenberg cut.",
+    "heading": "Can the cut be moved without changing predictions?",
+    "discussion": [
+     "Von Neumann showed that for any practical measurement of local observables, the boundary between quantum system and classical apparatus can be shifted arbitrarily far along the chain of interactions without altering statistical predictions, provided no global interference measurement is performed on the combined system.",
+     "Feynman emphasized that there is no fundamental Heisenberg cut in nature—only a practical boundary where phase coherence becomes unrecoverable—whereas Wigner’s friend thought experiments probe what happens when a super-observer does perform interference measurements on an observer."
+    ],
+    "roadmap": [
+     "Construct the explicit tensor-product pre-measurement state across system, pointer, and memory registers.",
+     "Analyze the consistency conditions of extended Wigner’s friend no-go theorems (Brukner, Frauchiger–Renner, Bong et al.)."
+    ],
+    "nodes": [
+     "measurement-problem",
+     "von-neumann-chain",
+     "wigner-friend"
+    ]
+   },
+   {
+    "id": "interpretive-frameworks",
+    "title": "Formal interpretations & update rules",
+    "summary": "How standard interpretations formalize states, outcomes, and the Born rule without invoking observer-driven collapse.",
+    "intro": "Foundational interpretations of quantum mechanics assign sharply different roles to observers and consciousness—from redundant emergent subsystems to participatory agents or a singular non-dual witness.",
+    "heading": "Mapping physicists’ proposals onto formal structures",
+    "discussion": [
+     "Comparing Everett, Bohm, Rovelli, Wheeler, Schrödinger, and Witten clarifies which claims are mathematical reformulations of standard quantum theory and which introduce genuinely new physical or ontological postulates.",
+     "Each proposal can be tested against the same mathematical checklist: unitary dynamics, Lorentz covariance, Born-rule derivation, and compatibility with no-go theorems."
+    ],
+    "roadmap": [
+     "Compare the ontology and state-update rule across Everett, Bohm, relational QM, QBism, Wheeler, and Schrödinger.",
+     "Distinguish interpretive differences that yield identical statistics from dynamical modifications that predict new physics."
+    ],
+    "nodes": [
+     "interpretations"
+    ]
+   }
+  ]
+ },
+ "positions": {
+  "folder": "physicists-positions",
+  "title": "Physicists’ positions on consciousness",
+  "summary": "Major foundational stances proposed by physicists on how consciousness relates to quantum mechanics—from mind-induced collapse and non-dualism to no-cut realism and emergence.",
+  "intro": "Across a century of quantum mechanics, major physicists have staked out sharply contrasting positions on how consciousness relates to physical reality—ranging from consciousness-causes-collapse and non-dualism to no-cut realism, gravitational collapse, and emergent physicalism.",
+  "heading": "Comparing foundational stances on common mathematical ground",
+  "discussion": [
+   "Grouping physicists’ positions into a dedicated category makes it possible to compare their exact ontological commitments side by side: does the proposal keep linear unitary evolution? Does it introduce new dynamical terms, new fields, or hidden variables? Does it treat consciousness as fundamental, participatory, or emergent?",
+   "Separating accurate historical attribution—for instance, distinguishing Bell’s critique of the ‘shifty split’ and Everett’s no-cut unitarity from Feynman’s operational pragmatism and 1957 Chapel Hill thought experiment—prevents conflating distinct physical arguments."
+  ],
+  "roadmap": [
+   "Classify each physicist’s position by its answer to Maudlin’s trilemma (completeness, linearity, unique outcomes).",
+   "Identify which positions are empirically equivalent interpretations of standard QM and which predict testable new physics."
+  ],
+  "reading": [
+   {
+    "title": "Quantum Approaches to Consciousness (SEP)",
+    "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+   },
+   {
+    "title": "Philosophical Issues in Quantum Theory (SEP)",
+    "url": "https://plato.stanford.edu/entries/qt-issues/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "observer-centric-positions",
+    "title": "Observer-centric & mind-fundamental views",
+    "summary": "Proposals that assign consciousness or the observer an irreducible, participatory, or singular ontological role.",
+    "intro": "Observer-centric stances—explored by von Neumann, Wigner, Wheeler, Schrödinger, and Stapp—treat observation, participation, or awareness as an irreducible element of quantum ontology rather than a secondary byproduct.",
+    "heading": "Four distinct ways minds enter quantum theory",
+    "discussion": [
+     "Even among observer-centric proposals, the mathematical roles assigned to consciousness differ drastically: Wigner posited nonlinear collapse triggered by mind; Stapp used repeated orthodox Process 1 projections (quantum Zeno); Wheeler framed reality around binary observer-participancy; and Schrödinger argued for a single non-dual witness behind all observers.",
+     "Each faces its own mathematical test: no-signaling, multi-observer consistency, decoherence rates, and boundary individuation."
+    ],
+    "roadmap": [
+     "Contrast dynamical collapse (Wigner), orthodox projection (Stapp), participatory registration (Wheeler), and singular-witness non-dualism (Schrödinger).",
+     "Check each stance against the PBR theorem, Local Friendliness, and relativistic no-signaling."
+    ],
+    "nodes": [
+     "von-neumann-wigner",
+     "wheeler-participatory",
+     "schrodinger-singular-mind",
+     "stapp-quantum-zeno"
+    ]
+   },
+   {
+    "id": "no-cut-and-emergent-positions",
+    "title": "No-cut, realist & emergent views",
+    "summary": "Positions that reject a fundamental Heisenberg cut or observer-induced collapse, treating consciousness as physically emergent or outside quantum measurement.",
+    "intro": "A major lineage of physicists—including Bell, Everett, Feynman, and Witten—rejects observer-induced collapse and any mystical Heisenberg cut, insisting either on exact observer-free physical laws or on consciousness as an emergent phenomenon.",
+    "heading": "Eliminating the cut vs. treating consciousness as emergent",
+    "discussion": [
+     "Bell demanded exact physical ‘beables’ so that ‘measurement’ never appears in fundamental axioms; Everett eliminated collapse by keeping the universal wavefunction strictly unitary; Feynman treated measurement operationally as irreversible physical recording; and Witten treats consciousness as emergent from closed physical laws yet possibly beyond reductive explanation.",
+     "Together, these stances define the rigorous physicalist and realist benchmark against which any quantum-consciousness proposal must be justified."
+    ],
+    "roadmap": [
+     "Compare how Bell, Everett, Feynman, and Witten each account for definite classical records without invoking conscious collapse.",
+     "Identify what empirical anomaly would falsify the emergentist null hypothesis."
+    ],
+    "nodes": [
+     "bell-shifty-split",
+     "everett-universal-wavefunction",
+     "feynman-operational-gravity",
+     "witten-emergence"
+    ]
+   },
+   {
+    "id": "gravity-and-noncomputable-positions",
+    "title": "Gravity, non-computability & wholeness",
+    "summary": "Proposals introducing new physical principles—gravitational state reduction or implicate pilot-wave wholeness—to connect mind and matter.",
+    "intro": "Roger Penrose and David Bohm both rejected standard Copenhagen instrumentalism, proposing deeper physical structures—gravitational spacetime reduction and pilot-wave implicate wholeness—to place mind within fundamental physics.",
+    "heading": "New physical principles beyond standard quantum mechanics",
+    "discussion": [
+     "Penrose modifies quantum dynamics via gravitational self-energy collapse and argues from Gödel’s theorem that conscious understanding is non-computable. Bohm preserves exact quantum statistics via a deterministic pilot wave and quantum potential, interpreting the non-local quantum potential as a prototype of ‘active information’ bridging matter and mind.",
+     "Comparing them clarifies the difference between empirically distinct modifications of QM (Penrose) and realist ontological extensions (Bohm)."
+    ],
+    "roadmap": [
+     "Compare Penrose’s dynamical modification (τ_OR ≈ ℏ / E_G) with Bohm’s statistically equivalent quantum-potential dynamics.",
+     "Examine how each addresses nonlocality, determinism, and the unity of conscious experience."
+    ],
+    "nodes": [
+     "penrose-godel-gravity",
+     "bohm-implicate-order"
+    ]
+   }
+  ]
+ },
+ "nogo": {
+  "folder": "mathematical-bounds",
+  "title": "Mathematical postulates & no-go theorems",
+  "summary": "Axiomatic structure and information-theoretic bounds that any quantum theory of consciousness must obey.",
+  "intro": "Any mathematically consistent proposal connecting consciousness to quantum mechanics must satisfy the Hilbert-space axioms and established no-go theorems—including PBR, Bell, Kochen–Specker, No-Signaling, and No-Cloning.",
+  "heading": "Boundary conditions on observer-coupled ontology",
+  "discussion": [
+   "Many informal claims about ‘quantum consciousness’ fail immediately because they violate linearity, permit superluminal signaling via conscious collapse, or treat quantum states as classical probability distributions over hidden variables.",
+   "Establishing these theorems mathematically first creates a rigorous filter: any viable proposal must explicitly state how it respects—or systematically modifies—these bounds."
+  ],
+  "roadmap": [
+   "Derive the PBR, Bell–CHSH, No-Signaling, and No-Cloning theorems directly from Hilbert-space postulates.",
+   "Map how each no-go theorem constrains both singular-field and localized-mind models of consciousness."
+  ],
+  "reading": [
+   {
+    "title": "Bell’s Theorem (SEP)",
+    "url": "https://plato.stanford.edu/entries/bell-theorem/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "axioms-and-reality",
+    "title": "Quantum states & ontic constraints",
+    "summary": "What the Hilbert-space formalism and no-go theorems establish about the reality of quantum states and correlations.",
+    "intro": "Quantum states live in complex Hilbert spaces, observables are Hermitian operators (generalized to POVMs), and no-go theorems severely restrict what underlying reality can reproduce quantum statistics.",
+    "heading": "What is real in the quantum formalism?",
+    "discussion": [
+     "The PBR theorem constrains epistemic views of the wavefunction; Bell’s theorem and Kochen–Specker rule out local non-contextual hidden variables; and POVMs plus decoherent histories generalize standard projective measurement to closed systems.",
+     "Together, these results define the mathematical arena in which any quantum ontology of mind must operate."
+    ],
+    "roadmap": [
+     "Derive the PBR measurement basis and contradiction for overlapping epistemic states.",
+     "Compare projective measurements, POVMs (Naimark dilation), and decoherence functionals."
+    ],
+    "nodes": [
+     "pbr-ontic-epistemic",
+     "entanglement-contextuality",
+     "povms-histories"
+    ]
+   },
+   {
+    "id": "information-no-go",
+    "title": "Information-theoretic no-go bounds",
+    "summary": "Strict prohibitions derived from linearity and relativity that constrain observer-coupled dynamics and quantum minds.",
+    "intro": "Linearity of unitary evolution and the tensor-product structure of relativistic quantum theory yield strict information-theoretic prohibitions, notably the No-Signaling and No-Cloning theorems.",
+    "heading": "What quantum linearity forbids",
+    "discussion": [
+     "No-Signaling prevents any local measurement or observer-induced collapse from transmitting information faster than light. No-Cloning forbids duplicating an arbitrary unknown quantum state.",
+     "Both theorems directly constrain speculative theories of telepathy, observer-driven nonlinear collapse, and digital uploading of quantum minds."
+    ],
+    "roadmap": [
+     "Prove No-Signaling for arbitrary local CPTP maps and selective measurements.",
+     "Prove Wootters–Zurek No-Cloning and show how nonlinear modifications break both theorems simultaneously."
+    ],
+    "nodes": [
+     "no-signaling",
+     "no-cloning-minds"
+    ]
+   }
+  ]
+ },
+ "decoherence": {
+  "folder": "decoherence-classicality",
+  "title": "Decoherence & the classical limit",
+  "summary": "Open-system master equations, pointer-state selection, and thermal bounds governing how classicality emerges from quantum dynamics.",
+  "intro": "Real physical systems are never perfectly isolated. Interaction with environmental degrees of freedom rapidly suppresses quantum interference between macroscopically distinct states, establishing the quantitative timescale for classicality.",
+  "heading": "What decoherence solves—and what it leaves open",
+  "discussion": [
+   "Decoherence is derived purely from standard unitary quantum mechanics applied to system plus environment. It explains why superpositions of pointer states cannot easily interfere and why classical macroscopic objects appear stable.",
+   "At the same time, decoherence sets the single toughest quantitative hurdle for any proposal of functional quantum coherence in the warm, wet brain."
+  ],
+  "roadmap": [
+   "Derive the Gorini–Kossakowski–Sudarshan–Lindblad (GKSL) master equation from a system–bath Hamiltonian.",
+   "Compute thermal decoherence rates in biological tissue and test whether symmetry-protected subspaces can evade them."
+  ],
+  "reading": [
+   {
+    "title": "The Role of Decoherence in Quantum Mechanics (SEP)",
+    "url": "https://plato.stanford.edu/entries/qm-decoherence/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "open-quantum-systems",
+    "title": "Open quantum systems",
+    "summary": "How coupling to environmental degrees of freedom suppresses interference and creates redundant classical records.",
+    "intro": "Open quantum systems evolve non-unitarily under reduced master equations obtained by tracing over an unobserved bath, driving phase damping and selecting environmentally stable pointer states.",
+    "heading": "From unitary entanglement to classical records",
+    "discussion": [
+     "When a system couples to a large bath, phase information leaks rapidly into orthogonal environmental states. Locally, the reduced density matrix diagonalizes in a preferred basis determined by the interaction Hamiltonian.",
+     "Quantum Darwinism extends this picture by showing how multiple environmental fragments independently store redundant copies of pointer-state information."
+    ],
+    "roadmap": [
+     "Derive the Caldeira–Leggett collisional decoherence rate Γ = Λ (Δx)².",
+     "Compute the quantum mutual information I(S : F) between a system and an environmental fragment F."
+    ],
+    "nodes": [
+     "decoherence",
+     "einselection-darwinism",
+     "classical-quantum-boundary"
+    ]
+   },
+   {
+    "id": "thermal-constraints",
+    "title": "Thermal & biological decoherence bounds",
+    "summary": "Quantitative decoherence rates in warm, wet environments and physical symmetries that could shelter quantum states.",
+    "intro": "At physiological temperature (T ≈ 310 K, k_B T ≈ 26.7 meV), thermal collisions and Coulomb scattering generate rapid decoherence for charge and position superpositions, imposing strict quantitative bounds on brain models.",
+    "heading": "Evaluating warm, wet quantum proposals quantitatively",
+    "discussion": [
+     "Any physical model of quantum processing in neural tissue must explicitly compute τ_D for its proposed degrees of freedom and compare it with the relevant neural timescale (microseconds to tens of milliseconds).",
+     "Degrees of freedom that couple weakly to electric fields—such as spin-1/2 nuclear spins—have vastly different decoherence rates from ionic or dipolar charge superpositions."
+    ],
+    "roadmap": [
+     "Re-derive Tegmark’s Coulomb-scattering decoherence timescales for neurons and microtubules.",
+     "Compare electric-dipole versus magnetic-dipole/nuclear-spin coupling strengths in aqueous environments."
+    ],
+    "nodes": [
+     "decoherence-brain",
+     "decoherence-free-subspaces"
+    ]
+   }
+  ]
+ },
+ "collapse": {
+  "folder": "collapse-and-gravity",
+  "title": "Objective collapse & quantum gravity",
+  "summary": "Dynamical modifications to the Schrödinger equation that produce physical state reduction, including gravitational and non-computable proposals.",
+  "intro": "Objective collapse theories modify the Schrödinger equation by adding nonlinear, stochastic, or gravitational terms that drive macroscopic superpositions into localized states without invoking a conscious observer.",
+  "heading": "Physical state reduction as testable new physics",
+  "discussion": [
+   "Unlike pure interpretations of quantum mechanics, objective collapse models—such as GRW, CSL, and Diósi–Penrose—make falsifiable experimental predictions: anomalous Brownian heating, spontaneous X-ray emission, and loss of matter-wave interference.",
+   "Penrose further linked gravitational objective reduction to Gödel’s incompleteness theorem and microtubule biology in Orch OR, making this field a central bridge between quantum gravity and consciousness proposals."
+  ],
+  "roadmap": [
+   "Derive the stochastic differential equations for GRW/CSL and verify norm preservation and no-signaling.",
+   "Compute the Diósi–Penrose gravitational self-energy E_G and compare its collapse rate against underground radiation bounds."
+  ],
+  "reading": [
+   {
+    "title": "Collapse Theories (SEP)",
+    "url": "https://plato.stanford.edu/entries/qm-collapse/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "spontaneous-collapse",
+    "title": "Spontaneous localization models",
+    "summary": "Stochastic, nonlinear extensions of quantum dynamics and field-theoretic couplings tested by precision experiments.",
+    "intro": "Spontaneous localization models introduce a universal collapse rate λ and localization length r_C so that microscopic particles evolve nearly unitarily while macroscopic aggregates collapse rapidly via the N-particle amplification mechanism.",
+    "heading": "Stochastic dynamics and field-theoretic extensions",
+    "discussion": [
+     "To preserve no-signaling, any nonlinear collapse term must be paired with a martingale stochastic noise process whose ensemble average yields a linear Lindblad master equation.",
+     "Recent theoretical work also explores field-theoretic couplings between collapse or consciousness scalar fields and matter spin densities, tightly constrained by precision fifth-force experiments."
+    ],
+    "roadmap": [
+     "Derive the amplification scaling Γ_macro ~ N λ for N-particle entangled bodies in GRW and CSL.",
+     "Compute the spontaneous heating and X-ray emission rate predicted by localization noise."
+    ],
+    "nodes": [
+     "collapse-theories",
+     "spin-csl-fields"
+    ]
+   },
+   {
+    "id": "penrose-gravity",
+    "title": "Penrose, gravity & non-computability",
+    "summary": "Roger Penrose’s synthesis of spacetime superposition, gravitational self-energy, and Gödelian non-computability.",
+    "intro": "Roger Penrose proposed a three-part synthesis: (1) mathematical understanding is non-computable by Gödel’s theorem, (2) therefore brain physics must involve non-computable quantum-gravity state reduction, and (3) spacetime superpositions decay on timescale τ_OR ≈ ℏ / E_G.",
+    "heading": "Disentangling the three pillars of Penrose’s program",
+    "discussion": [
+     "It is crucial to analyze Penrose’s three claims independently: the Diósi–Penrose gravitational collapse formula is a pure physics hypothesis testable without reference to minds; the Gödel–Penrose argument is a claim in mathematical logic; and Orch OR is a biophysical hypothesis about microtubules.",
+     "Each pillar faces distinct mathematical and experimental tests."
+    ],
+    "roadmap": [
+     "Derive the gravitational self-energy E_G of a displaced uniform sphere and its collapse time τ_OR.",
+     "Formalize the Gödel–Penrose argument and the Feferman–Putnam soundness critique side by side."
+    ],
+    "nodes": [
+     "diosi-penrose",
+     "godel-noncomputability",
+     "orch-or"
+    ]
+   }
+  ]
+ },
+ "brain": {
+  "folder": "quantum-brain-physics",
+  "title": "Quantum mechanisms in physical & neural systems",
+  "summary": "Concrete Hamiltonians, molecular substrates, and precision experimental tests for nonclassical physics in biological tissue.",
+  "intro": "Testing whether nontrivial quantum mechanics operates functionally in the brain requires explicit molecular Hamiltonians, decoherence calculations, and controlled experiments that rule out classical biophysical alternatives.",
+  "heading": "From quantum biology to neural Hamiltonians",
+  "discussion": [
+   "Established quantum biology demonstrates that evolution can exploit quantum tunneling, excitonic coherence, and radical-pair spin dynamics at picosecond-to-microsecond scales. Extending such mechanisms to neural computation or consciousness requires a quantitative bridge from molecular states to synaptic or firing dynamics.",
+   "Promising experimental handles include nuclear-spin isotope effects (identical chemistry, different spin), optical superradiance in protein lattices, and precision magnetic perturbations."
+  ],
+  "roadmap": [
+   "Write explicit model Hamiltonians for radical pairs, tubulin tryptophan excitons, and ³¹P Posner nuclear spins.",
+   "Design operational experimental witnesses that separate quantum spin/coherence effects from classical chemistry."
+  ],
+  "reading": [
+   {
+    "title": "Quantum Approaches to Consciousness (SEP)",
+    "url": "https://plato.stanford.edu/entries/qt-consciousness/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "biological-substrates",
+    "title": "Physical & biological substrates",
+    "summary": "Candidate molecular, spin, and collective field degrees of freedom proposed to support nonclassical dynamics in living systems.",
+    "intro": "Four main physical substrates have been analyzed for biological quantum effects: photosynthetic/radical-pair complexes, microtubule aromatic lattices, nuclear-spin Posner clusters, and collective water-dipole fields.",
+    "heading": "Comparing substrates by coupling strength and timescale",
+    "discussion": [
+     "Every candidate substrate is governed by a trade-off: degrees of freedom that couple strongly to neural electrodynamics (ions, electric dipoles) decohere rapidly, while degrees of freedom that resist decoherence (nuclear spins) couple only weakly to neural firing.",
+     "Quantifying both the coherence time τ_D and the readout coupling rate Γ_readout is essential for every substrate."
+    ],
+    "roadmap": [
+     "Tabulate energy scales, coupling Hamiltonians, and decoherence times across excitons, dipoles, and nuclear spins.",
+     "Identify the physical transduction step connecting each molecular state to a measurable neural variable."
+    ],
+    "nodes": [
+     "quantum-biology",
+     "microtubule-physics",
+     "spin-mechanisms",
+     "quantum-brain-dynamics"
+    ]
+   },
+   {
+    "id": "experimental-tests",
+    "title": "Experimental discrimination",
+    "summary": "Operational criteria and precision measurements capable of distinguishing quantum mechanisms from classical biophysics.",
+    "intro": "Establishing a physical quantum mechanism in neural systems requires operational witnesses of nonclassicality and controlled interventions—such as isotope substitution—that hold classical chemistry fixed while varying quantum parameters.",
+    "heading": "Separating quantum effects from classical biophysics",
+    "discussion": [
+     "Observing oscillations or long-range synchrony in EEG/MEG is fully compatible with classical Hodgkin–Huxley electrodynamics. A decisive test must target a strictly nonclassical property: entanglement witnesses, nuclear-spin isotope effects, or anomalous collapse radiation.",
+     "Negative results are equally valuable: they place quantitative upper bounds on coherence times, coupling constants, and collapse parameters."
+    ],
+    "roadmap": [
+     "Formulate Bell-type or Leggett–Garg inequality tests adapted to biological or molecular systems.",
+     "Analyze the statistical power and classical confounders of nuclear-spin isotope experiments (Xe, Li)."
+    ],
+    "nodes": [
+     "neural-coherence",
+     "quantum-neuroscience-tests"
+    ]
+   }
+  ]
+ },
+ "models": {
+  "folder": "mathematical-formulations",
+  "title": "Mathematical & information-theoretic models",
+  "summary": "Hilbert-space, operator-algebraic, and quantum-information formalisms for conscious unity, boundary individuation, and non-Boolean cognition.",
+  "intro": "Independent of whether the brain sustains macroscopic quantum coherence, Hilbert-space operator algebras, density matrices, and quantum information theory provide rigorous mathematical tools for modeling conscious unity, boundary individuation, and non-Boolean cognition.",
+  "heading": "Quantum formalism as mathematical structure vs. physical substrate",
+  "discussion": [
+   "Keeping mathematical formalism distinct from physical brain claims prevents confusion. Quantum Integrated Information (Φ_Q) and entanglement-based binding models apply quantum information geometry to the unity of experience, while quantum probability models use non-commuting projectors to predict cognitive order and context effects.",
+   "Both programs can be evaluated by strict mathematical criteria: basis invariance, parameter-free identities, and out-of-sample predictive accuracy."
+  ],
+  "roadmap": [
+   "Formalize Φ_Q using von Neumann entropy, trace distance, and minimum information partitions.",
+   "Derive parameter-free commutator identities (such as the QQ equality) in Hilbert-space probability."
+  ],
+  "reading": [
+   {
+    "title": "An Overview of the Quantum Cognition Research Program",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40608277/"
+   }
+  ],
+  "areas": [
+   {
+    "id": "quantum-information-consciousness",
+    "title": "Quantum information & conscious unity",
+    "summary": "Formalizing integrated experience and non-separable unity using density matrices, entanglement, and quantum channels.",
+    "intro": "Quantum information theory characterizes composite systems via tensor-product Hilbert spaces, von Neumann entropy S(ρ) = −Tr(ρ log ρ), quantum mutual information, quantum discord, and CPTP channels.",
+    "heading": "Formalizing unity and individuation mathematically",
+    "discussion": [
+     "Classical physical systems are composed of separable parts whose joint state is a Cartesian product of subsystem states. Quantum systems admit entangled states whose whole cannot be reduced to the states of its parts—motivating mathematical models of unified experience and intrinsic boundaries.",
+     "Quantum channels (CPTP maps) likewise formalize how an observer subsystem extracts coarse-grained information from a larger physical state."
+    ],
+    "roadmap": [
+     "Compare classical mutual information, quantum mutual information, and quantum discord across bipartitions.",
+     "Formalize observer-system interfaces as Kraus operator-sum representations."
+    ],
+    "nodes": [
+     "quantum-iit",
+     "entanglement-binding",
+     "quantum-information"
+    ]
+   },
+   {
+    "id": "quantum-cognition-formalism",
+    "title": "Quantum probability & Hilbert-space cognition",
+    "summary": "Applying non-commutative operator algebras and projective probability to cognitive data without assuming physical brain coherence.",
+    "intro": "Quantum cognition replaces Kolmogorov’s classical probability axioms (Boolean σ-algebras) with von Neumann’s Hilbert-space probability calculus (orthomodular lattices of subspaces) to model human judgment and decision-making.",
+    "heading": "Non-commutative probability without quantum brains",
+    "discussion": [
+     "This research program makes no claim about quantum coherence in neurons. Instead, it asks whether cognitive measurements—like asking a question or eliciting a choice—act as non-commuting projections that actively update the cognitive state.",
+     "Its scientific value rests entirely on deriving sharp, parameter-free mathematical constraints that classical probability cannot match without ad hoc additions."
+    ],
+    "roadmap": [
+     "Compare Kolmogorov’s law of total probability with the quantum law of total probability including the interference term.",
+     "Derive and test parameter-free constraints like the QQ equality against empirical survey and decision datasets."
+    ],
+    "nodes": [
+     "quantum-probability",
+     "order-effects",
+     "model-comparison"
+    ]
+   }
+  ]
+ }
+}
