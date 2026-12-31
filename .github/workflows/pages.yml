@@ -29,6 +29,11 @@ jobs:
           # research/ holds redirects from the addresses used before the pages moved to problems/.
           cp -r assets problems paper research _site/
           touch _site/.nojekyll
+      # The bar, breadcrumb and appearance setting of quantumresearch.center, on every page that is not a redirect.
+      # The site builds both files (scripts/project_bar.py in its repository) and a change there needs no deploy here.
+      - name: Add the site's bar
+        run: |
+          grep -rLZiE --include='*.html' 'http-equiv="?refresh' _site | xargs -0 sed -i 's#</head>#<link rel="stylesheet" href="/assets/project-bar.css"><script src="/assets/project-bar.js" data-project="Consciousness and quantum mechanics"></script></head>#'
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
