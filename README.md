@@ -40,3 +40,7 @@ python3 build_problems.py
 ```
 
 A new claim needs an entry in all four JSON files. The script stops with a message, before writing anything, if they do not fit together.
+
+## Maths
+
+Formulas and variables in the JSON files are TeX between `\\(` and `\\)` (the backslash is doubled in JSON), and MathJax sets them on every page. The build stops at maths outside TeX.

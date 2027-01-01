@@ -143,7 +143,7 @@
      "Comparing them clarifies the difference between empirically distinct modifications of QM (Penrose) and realist ontological extensions (Bohm)."
     ],
     "roadmap": [
-     "Compare Penrose’s dynamical modification (τ_OR ≈ ℏ / E_G) with Bohm’s statistically equivalent quantum-potential dynamics.",
+     "Compare Penrose’s dynamical modification (\\(\\tau_{\\mathrm{OR}} \\approx \\hbar / E_G\\)) with Bohm’s statistically equivalent quantum-potential dynamics.",
      "Examine how each addresses nonlocality, determinism, and the unity of conscious experience."
     ],
     "nodes": [
@@ -247,8 +247,8 @@
      "Quantum Darwinism extends this picture by showing how multiple environmental fragments independently store redundant copies of pointer-state information."
     ],
     "roadmap": [
-     "Derive the Caldeira–Leggett collisional decoherence rate Γ = Λ (Δx)².",
-     "Compute the quantum mutual information I(S : F) between a system and an environmental fragment F."
+     "Derive the Caldeira–Leggett collisional decoherence rate \\(\\Gamma = \\Lambda (\\Delta x)^2\\).",
+     "Compute the quantum mutual information \\(I(S:F)\\) between a system and an environmental fragment \\(F\\)."
     ],
     "nodes": [
      "decoherence",
@@ -260,11 +260,11 @@
     "id": "thermal-constraints",
     "title": "Thermal & biological decoherence bounds",
     "summary": "Quantitative decoherence rates in warm, wet environments and physical symmetries that could shelter quantum states.",
-    "intro": "At physiological temperature (T ≈ 310 K, k_B T ≈ 26.7 meV), thermal collisions and Coulomb scattering generate rapid decoherence for charge and position superpositions, imposing strict quantitative bounds on brain models.",
+    "intro": "At physiological temperature (\\(T\\approx310\\ \\mathrm K\\), \\(k_BT\\approx26.7\\ \\mathrm{meV}\\)), thermal collisions and Coulomb scattering generate rapid decoherence for charge and position superpositions, imposing strict quantitative bounds on brain models.",
     "heading": "Evaluating warm, wet quantum proposals quantitatively",
     "discussion": [
-     "Any physical model of quantum processing in neural tissue must explicitly compute τ_D for its proposed degrees of freedom and compare it with the relevant neural timescale (microseconds to tens of milliseconds).",
-     "Degrees of freedom that couple weakly to electric fields—such as spin-1/2 nuclear spins—have vastly different decoherence rates from ionic or dipolar charge superpositions."
+     "Any physical model of quantum processing in neural tissue must explicitly compute \\(\\tau_D\\) for its proposed degrees of freedom and compare it with the relevant neural timescale (microseconds to tens of milliseconds).",
+     "Degrees of freedom that couple weakly to electric fields—such as spin-\\(1/2\\) nuclear spins—have vastly different decoherence rates from ionic or dipolar charge superpositions."
     ],
     "roadmap": [
      "Re-derive Tegmark’s Coulomb-scattering decoherence timescales for neurons and microtubules.",
@@ -289,7 +289,7 @@
   ],
   "roadmap": [
    "Derive the stochastic differential equations for GRW/CSL and verify norm preservation and no-signaling.",
-   "Compute the Diósi–Penrose gravitational self-energy E_G and compare its collapse rate against underground radiation bounds."
+   "Compute the Diósi–Penrose gravitational self-energy \\(E_G\\) and compare its collapse rate against underground radiation bounds."
   ],
   "reading": [
    {
@@ -302,14 +302,14 @@
     "id": "spontaneous-collapse",
     "title": "Spontaneous localization models",
     "summary": "Stochastic, nonlinear extensions of quantum dynamics and field-theoretic couplings tested by precision experiments.",
-    "intro": "Spontaneous localization models introduce a universal collapse rate λ and localization length r_C so that microscopic particles evolve nearly unitarily while macroscopic aggregates collapse rapidly via the N-particle amplification mechanism.",
+    "intro": "Spontaneous localization models introduce a universal collapse rate \\(\\lambda\\) and localization length \\(r_C\\) so that microscopic particles evolve nearly unitarily while macroscopic aggregates collapse rapidly via the \\(N\\)-particle amplification mechanism.",
     "heading": "Stochastic dynamics and field-theoretic extensions",
     "discussion": [
      "To preserve no-signaling, any nonlinear collapse term must be paired with a martingale stochastic noise process whose ensemble average yields a linear Lindblad master equation.",
      "Recent theoretical work also explores field-theoretic couplings between collapse or consciousness scalar fields and matter spin densities, tightly constrained by precision fifth-force experiments."
     ],
     "roadmap": [
-     "Derive the amplification scaling Γ_macro ~ N λ for N-particle entangled bodies in GRW and CSL.",
+     "Derive the amplification scaling \\(\\Gamma_{\\mathrm{macro}}\\sim N\\lambda\\) for \\(N\\)-particle entangled bodies in GRW and CSL.",
      "Compute the spontaneous heating and X-ray emission rate predicted by localization noise."
     ],
     "nodes": [
@@ -321,14 +321,14 @@
     "id": "penrose-gravity",
     "title": "Penrose, gravity & non-computability",
     "summary": "Roger Penrose’s synthesis of spacetime superposition, gravitational self-energy, and Gödelian non-computability.",
-    "intro": "Roger Penrose proposed a three-part synthesis: (1) mathematical understanding is non-computable by Gödel’s theorem, (2) therefore brain physics must involve non-computable quantum-gravity state reduction, and (3) spacetime superpositions decay on timescale τ_OR ≈ ℏ / E_G.",
+    "intro": "Roger Penrose proposed a three-part synthesis: (1) mathematical understanding is non-computable by Gödel’s theorem, (2) therefore brain physics must involve non-computable quantum-gravity state reduction, and (3) spacetime superpositions decay on timescale \\(\\tau_{\\mathrm{OR}} \\approx \\hbar / E_G\\).",
     "heading": "Disentangling the three pillars of Penrose’s program",
     "discussion": [
      "It is crucial to analyze Penrose’s three claims independently: the Diósi–Penrose gravitational collapse formula is a pure physics hypothesis testable without reference to minds; the Gödel–Penrose argument is a claim in mathematical logic; and Orch OR is a biophysical hypothesis about microtubules.",
      "Each pillar faces distinct mathematical and experimental tests."
     ],
     "roadmap": [
-     "Derive the gravitational self-energy E_G of a displaced uniform sphere and its collapse time τ_OR.",
+     "Derive the gravitational self-energy \\(E_G\\) of a displaced uniform sphere and its collapse time \\(\\tau_{\\mathrm{OR}}\\).",
      "Formalize the Gödel–Penrose argument and the Feferman–Putnam soundness critique side by side."
     ],
     "nodes": [
@@ -350,7 +350,7 @@
    "Promising experimental handles include nuclear-spin isotope effects (identical chemistry, different spin), optical superradiance in protein lattices, and precision magnetic perturbations."
   ],
   "roadmap": [
-   "Write explicit model Hamiltonians for radical pairs, tubulin tryptophan excitons, and ³¹P Posner nuclear spins.",
+   "Write explicit model Hamiltonians for radical pairs, tubulin tryptophan excitons, and \\({}^{31}\\mathrm{P}\\) Posner nuclear spins.",
    "Design operational experimental witnesses that separate quantum spin/coherence effects from classical chemistry."
   ],
   "reading": [
@@ -368,7 +368,7 @@
     "heading": "Comparing substrates by coupling strength and timescale",
     "discussion": [
      "Every candidate substrate is governed by a trade-off: degrees of freedom that couple strongly to neural electrodynamics (ions, electric dipoles) decohere rapidly, while degrees of freedom that resist decoherence (nuclear spins) couple only weakly to neural firing.",
-     "Quantifying both the coherence time τ_D and the readout coupling rate Γ_readout is essential for every substrate."
+     "Quantifying both the coherence time \\(\\tau_D\\) and the readout coupling rate \\(\\Gamma_{\\mathrm{readout}}\\) is essential for every substrate."
     ],
     "roadmap": [
      "Tabulate energy scales, coupling Hamiltonians, and decoherence times across excitons, dipoles, and nuclear spins.",
@@ -409,11 +409,11 @@
   "intro": "Independent of whether the brain sustains macroscopic quantum coherence, Hilbert-space operator algebras, density matrices, and quantum information theory provide rigorous mathematical tools for modeling conscious unity, boundary individuation, and non-Boolean cognition.",
   "heading": "Quantum formalism as mathematical structure vs. physical substrate",
   "discussion": [
-   "Keeping mathematical formalism distinct from physical brain claims prevents confusion. Quantum Integrated Information (Φ_Q) and entanglement-based binding models apply quantum information geometry to the unity of experience, while quantum probability models use non-commuting projectors to predict cognitive order and context effects.",
+   "Keeping mathematical formalism distinct from physical brain claims prevents confusion. Quantum Integrated Information (\\(\\Phi_Q\\)) and entanglement-based binding models apply quantum information geometry to the unity of experience, while quantum probability models use non-commuting projectors to predict cognitive order and context effects.",
    "Both programs can be evaluated by strict mathematical criteria: basis invariance, parameter-free identities, and out-of-sample predictive accuracy."
   ],
   "roadmap": [
-   "Formalize Φ_Q using von Neumann entropy, trace distance, and minimum information partitions.",
+   "Formalize \\(\\Phi_Q\\) using von Neumann entropy, trace distance, and minimum information partitions.",
    "Derive parameter-free commutator identities (such as the QQ equality) in Hilbert-space probability."
   ],
   "reading": [
@@ -427,7 +427,7 @@
     "id": "quantum-information-consciousness",
     "title": "Quantum information & conscious unity",
     "summary": "Formalizing integrated experience and non-separable unity using density matrices, entanglement, and quantum channels.",
-    "intro": "Quantum information theory characterizes composite systems via tensor-product Hilbert spaces, von Neumann entropy S(ρ) = −Tr(ρ log ρ), quantum mutual information, quantum discord, and CPTP channels.",
+    "intro": "Quantum information theory characterizes composite systems via tensor-product Hilbert spaces, von Neumann entropy \\(S(\\rho) = -\\operatorname{Tr}(\\rho \\log \\rho)\\), quantum mutual information, quantum discord, and CPTP channels.",
     "heading": "Formalizing unity and individuation mathematically",
     "discussion": [
      "Classical physical systems are composed of separable parts whose joint state is a Cartesian product of subsystem states. Quantum systems admit entangled states whose whole cannot be reduced to the states of its parts—motivating mathematical models of unified experience and intrinsic boundaries.",
@@ -447,7 +447,7 @@
     "id": "quantum-cognition-formalism",
     "title": "Quantum probability & Hilbert-space cognition",
     "summary": "Applying non-commutative operator algebras and projective probability to cognitive data without assuming physical brain coherence.",
-    "intro": "Quantum cognition replaces Kolmogorov’s classical probability axioms (Boolean σ-algebras) with von Neumann’s Hilbert-space probability calculus (orthomodular lattices of subspaces) to model human judgment and decision-making.",
+    "intro": "Quantum cognition replaces Kolmogorov’s classical probability axioms (Boolean \\(\\sigma\\)-algebras) with von Neumann’s Hilbert-space probability calculus (orthomodular lattices of subspaces) to model human judgment and decision-making.",
     "heading": "Non-commutative probability without quantum brains",
     "discussion": [
      "This research program makes no claim about quantum coherence in neurons. Instead, it asks whether cognitive measurements—like asking a question or eliciting a choice—act as non-commuting projections that actively update the cognitive state.",

@@ -3,7 +3,7 @@
   "directions": [
    {
     "title": "Derive the contradiction for a coupled apparatus",
-    "text": "Derive the pre-measurement unitary U|k⟩|A_0⟩ = |k⟩|A_k⟩ and show why linearity forbids a unitary map to a single outcome.",
+    "text": "Derive the pre-measurement unitary \\(U|k\\rangle|A_0\\rangle = |k\\rangle|A_k\\rangle\\) and show why linearity forbids a unitary map to a single outcome.",
     "kind": "theory",
     "builds_on": [
      "vonneumann1932"
@@ -19,7 +19,7 @@
    },
    {
     "title": "Formalize Maudlin's trilemma",
-    "text": "Formalize Maudlin’s trilemma: completeness of |ψ⟩, strict linearity of evolution, and uniqueness of measurement outcomes.",
+    "text": "Formalize Maudlin’s trilemma: completeness of \\(|\\psi\\rangle\\), strict linearity of evolution, and uniqueness of measurement outcomes.",
     "kind": "theory",
     "builds_on": [
      "maudlin1995"
@@ -31,7 +31,7 @@
   "directions": [
    {
     "title": "Prove that the cut can be moved",
-    "text": "Prove von Neumann’s cut-invariance for local observables acting on a three-part Hilbert space H_S ⊗ H_A ⊗ H_O.",
+    "text": "Prove von Neumann’s cut-invariance for local observables acting on a three-part Hilbert space \\(H_S \\otimes H_A \\otimes H_O\\).",
     "kind": "theory",
     "builds_on": [
      "vonneumann1932"
@@ -39,7 +39,7 @@
    },
    {
     "title": "Find the observable that detects the cut",
-    "text": "Show how a global interference observable on H_S ⊗ H_A distinguishes a cut placed before versus after the apparatus.",
+    "text": "Show how a global interference observable on \\(H_S \\otimes H_A\\) distinguishes a cut placed before versus after the apparatus.",
     "kind": "theory",
     "builds_on": [
      "vonneumann1932",
@@ -100,7 +100,7 @@
    },
    {
     "title": "Write the Bohmian guidance and continuity equations",
-    "text": "Write the Bohmian guidance equation and continuity equation for probability density |ψ|².",
+    "text": "Write the Bohmian guidance equation and continuity equation for probability density \\(|\\psi|^2\\).",
     "kind": "theory",
     "builds_on": [
      "bohm1952"
@@ -130,7 +130,7 @@
    },
    {
     "title": "Analyze collapse driven by integrated information",
-    "text": "Analyze Chalmers–McQueen’s attempt to formalize consciousness-collapse via CSL coupled to integrated information Φ.",
+    "text": "Analyze Chalmers–McQueen’s attempt to formalize consciousness-collapse via CSL coupled to integrated information \\(\\Phi\\).",
     "kind": "theory",
     "builds_on": [
      "chalmers2021"
@@ -210,7 +210,7 @@
   "directions": [
    {
     "title": "Derive the Zeno survival probability",
-    "text": "Derive the quantum Zeno survival probability P_N(T) = [1 − (ΔE · T / (N ℏ))²]^N → 1 as N → ∞.",
+    "text": "Derive the quantum Zeno survival probability \\(P_N(T) = [1 - (\\Delta E \\cdot T / (N \\hbar))^2]^N \\to 1\\) as \\(N \\to \\infty\\).",
     "kind": "theory",
     "builds_on": [
      "misra1977"
@@ -226,7 +226,7 @@
    },
    {
     "title": "Compare Zeno rates with neural decoherence",
-    "text": "Compare the required Zeno interrogation rate 1/Δt against physiological neural decoherence rates.",
+    "text": "Compare the required Zeno interrogation rate \\(1/\\Delta t\\) against physiological neural decoherence rates.",
     "kind": "computation",
     "builds_on": [
      "schwartz2005",
@@ -307,7 +307,7 @@
    },
    {
     "title": "Derive the gravitational phase of two masses",
-    "text": "Derive the gravitational phase shift Δφ = (G m_1 m_2 / ℏ d) Δt in Feynman’s Chapel Hill / BMV two-mass superposition protocol.",
+    "text": "Derive the gravitational phase shift \\(\\Delta\\phi=\\frac{G m_1m_2}{\\hbar d}\\,\\Delta t\\) in Feynman’s Chapel Hill / BMV two-mass superposition protocol.",
     "kind": "computation",
     "builds_on": [
      "bose2017",
@@ -366,7 +366,7 @@
    },
    {
     "title": "Derive the collapse time from space-time geometry",
-    "text": "Derive the Diósi–Penrose collapse time τ_OR ≈ ℏ / E_G from spacetime Killing-vector mismatch.",
+    "text": "Derive the Diósi–Penrose collapse time \\(\\tau_{\\mathrm{OR}} \\approx \\hbar / E_G\\) from spacetime Killing-vector mismatch.",
     "kind": "theory",
     "builds_on": [
      "penrose1996"
@@ -387,7 +387,7 @@
   "directions": [
    {
     "title": "Derive the quantum potential",
-    "text": "Derive the quantum Hamilton–Jacobi equation and quantum potential Q = −(ℏ² / 2m)(∇²R / R) from the polar decomposition of ψ.",
+    "text": "Derive the quantum Hamilton–Jacobi equation and quantum potential \\(Q=-\\frac{\\hbar^2}{2m}\\frac{\\nabla^2R}{R}\\) from the polar decomposition of \\(\\psi\\).",
     "kind": "theory",
     "builds_on": [
      "bohm1952"
@@ -395,7 +395,7 @@
    },
    {
     "title": "Verify that the Born distribution is preserved",
-    "text": "Verify equivariance of the Born probability density ρ = |ψ|² under the guidance velocity v = ∇S / m.",
+    "text": "Verify equivariance of the Born probability density \\(\\rho = |\\psi|^2\\) under the guidance velocity \\(v = \\nabla S / m\\).",
     "kind": "theory",
     "builds_on": [
      "bohm1952",
@@ -416,7 +416,7 @@
   "directions": [
    {
     "title": "Derive the entangled measurement basis",
-    "text": "Derive the four-state entangled PBR measurement basis {|ξ_1⟩, |ξ_2⟩, |ξ_3⟩, |ξ_4⟩} for |0⟩ and |+⟩ explicitly.",
+    "text": "Derive the four-state entangled PBR measurement basis \\(\\{|\\xi_1\\rangle, |\\xi_2\\rangle, |\\xi_3\\rangle, |\\xi_4\\rangle\\}\\) for \\(|0\\rangle\\) and \\(|+\\rangle\\) explicitly.",
     "kind": "theory",
     "builds_on": [
      "pbr2012"
@@ -445,7 +445,7 @@
   "directions": [
    {
     "title": "Derive the CHSH and Tsirelson bounds",
-    "text": "Derive the CHSH inequality |S| ≤ 2 and Tsirelson’s quantum bound 2√2 for the singlet state.",
+    "text": "Derive the CHSH inequality \\(|S| \\le 2\\) and Tsirelson’s quantum bound \\(2\\sqrt{2}\\) for the singlet state.",
     "kind": "theory",
     "builds_on": [
      "chsh1969"
@@ -461,7 +461,7 @@
    },
    {
     "title": "Formulate witnesses for mixed states",
-    "text": "Formulate entanglement witnesses and PPT criteria for mixed states ρ.",
+    "text": "Formulate entanglement witnesses and PPT criteria for mixed states \\(\\rho\\).",
     "kind": "theory",
     "builds_on": [
      "chsh1969"
@@ -481,7 +481,7 @@
    },
    {
     "title": "Derive the consistency condition",
-    "text": "Derive the consistency condition Re D(α, α′) = 0 (α ≠ α′) for classical additivity of history probabilities.",
+    "text": "Derive the consistency condition \\(\\operatorname{Re}D(\\alpha,\\alpha^\\prime)=0\\) (\\(\\alpha\\ne\\alpha^\\prime\\)) for classical additivity of history probabilities.",
     "kind": "theory",
     "builds_on": [
      "griffiths1984"
@@ -502,7 +502,7 @@
   "directions": [
    {
     "title": "Prove no-signalling for local operations",
-    "text": "Prove Tr_A[(∑_k (M_k ⊗ I) ρ_AB (M_k† ⊗ I))] = Tr_A(ρ_AB) using cyclic invariance of the trace and ∑ M_k† M_k = I.",
+    "text": "Prove \\(\\operatorname{Tr}_A\\left[\\sum_k(M_k\\otimes I)\\rho_{AB}(M_k^\\dagger\\otimes I)\\right]=\\operatorname{Tr}_A(\\rho_{AB})\\) using cyclic invariance of the trace and \\(\\sum_k M_k^\\dagger M_k=I\\).",
     "kind": "theory",
     "builds_on": [
      "ghirardi1980"
@@ -531,7 +531,7 @@
   "directions": [
    {
     "title": "Prove the no-cloning theorem",
-    "text": "Prove the Wootters–Zurek no-cloning theorem from inner-product preservation ⟨ψ|φ⟩ = ⟨ψ|φ⟩².",
+    "text": "Prove the Wootters–Zurek no-cloning theorem from inner-product preservation \\(\\langle\\psi|\\phi\\rangle = \\langle\\psi|\\phi\\rangle^2\\).",
     "kind": "theory",
     "builds_on": [
      "wootters1982"
@@ -559,7 +559,7 @@
   "directions": [
    {
     "title": "Derive the Lindblad master equation",
-    "text": "Derive the Lindblad master equation dρ/dt = −(i/ℏ)[H, ρ] + ∑_k γ_k (L_k ρ L_k† − ½{L_k† L_k, ρ}).",
+    "text": "Derive the Lindblad master equation \\(\\frac{d\\rho}{dt}=-\\frac{i}{\\hbar}[H,\\rho]+\\sum_k\\gamma_k\\left(L_k\\rho L_k^\\dagger-\\tfrac12\\{L_k^\\dagger L_k,\\rho\\}\\right)\\).",
     "kind": "theory",
     "builds_on": [
      "lindblad1976"
@@ -567,7 +567,7 @@
    },
    {
     "title": "Solve the pure-dephasing model",
-    "text": "Solve the pure-dephasing spin-boson model and extract τ_D as a function of bath spectral density J(ω) and temperature T.",
+    "text": "Solve the pure-dephasing spin-boson model and extract \\(\\tau_D\\) as a function of bath spectral density \\(J(\\omega)\\) and temperature \\(T\\).",
     "kind": "computation",
     "builds_on": [
      "caldeira1983"
@@ -587,7 +587,7 @@
   "directions": [
    {
     "title": "Derive the criterion for pointer states",
-    "text": "Derive the commutation criterion [H_int, P_k] = 0 for exact pointer states.",
+    "text": "Derive the commutation criterion \\([H_{\\mathrm{int}}, P_k] = 0\\) for exact pointer states.",
     "kind": "theory",
     "builds_on": [
      "zurek1981"
@@ -595,7 +595,7 @@
    },
    {
     "title": "Calculate the redundancy of records",
-    "text": "Calculate the redundancy R_δ from the classical plateau of the partial-information plot I(S : F_f) versus fragment fraction f.",
+    "text": "Calculate the redundancy \\(R_\\delta\\) from the classical plateau of the partial-information plot \\(I(S:F_f)\\) versus fragment fraction \\(f\\).",
     "kind": "computation",
     "builds_on": [
      "ollivier2004",
@@ -616,7 +616,7 @@
   "directions": [
    {
     "title": "Compute visibility against mass and pressure",
-    "text": "Compute fringe visibility V = exp(−Γ t) as a function of particle mass, blackbody emission, and background gas pressure.",
+    "text": "Compute fringe visibility \\(V = \\exp(-\\Gamma t)\\) as a function of particle mass, blackbody emission, and background gas pressure.",
     "kind": "computation",
     "builds_on": [
      "joos1985"
@@ -633,7 +633,7 @@
    },
    {
     "title": "Rank experiments by macroscopicity",
-    "text": "Evaluate macroscopicity measures (Nimmrichter–Hornberger μ) across current and planned experiments.",
+    "text": "Evaluate macroscopicity measures (Nimmrichter–Hornberger \\(\\mu\\)) across current and planned experiments.",
     "kind": "synthesis",
     "builds_on": [
      "nimmrichter2013",
@@ -646,7 +646,7 @@
   "directions": [
    {
     "title": "Derive Tegmark's scattering formula",
-    "text": "Derive Tegmark’s scattering formula τ_D ≈ (D² √(m k_B T)) / (N g² q² e⁴) and verify each biophysical parameter.",
+    "text": "Derive Tegmark’s scattering formula \\(\\tau_D\\approx\\frac{D^2\\sqrt{m k_BT}}{N g^2q^2e^4}\\) and verify each biophysical parameter.",
     "kind": "computation",
     "builds_on": [
      "tegmark2000"
@@ -663,7 +663,7 @@
    },
    {
     "title": "Contrast charges with nuclear spins",
-    "text": "Contrast charge-superposition τ_D against nuclear-spin relaxation times T_1 and T_2 in solution.",
+    "text": "Contrast charge-superposition \\(\\tau_D\\) against nuclear-spin relaxation times \\(T_1\\) and \\(T_2\\) in solution.",
     "kind": "computation",
     "builds_on": [
      "fisher2015",
@@ -676,15 +676,15 @@
   "directions": [
    {
     "title": "Derive the condition for protection",
-    "text": "Derive the algebraic condition L_k |ψ⟩ = c_k |ψ⟩ for a subspace to be decoherence-free under Lindblad evolution.",
+    "text": "Derive the algebraic condition \\(L_k |\\psi\\rangle = c_k |\\psi\\rangle\\) for a subspace to be decoherence-free under Lindblad evolution.",
     "kind": "theory",
     "builds_on": [
      "lidar1998"
     ]
    },
    {
-    "title": "Compute the relaxation of spin-1/2 nuclei",
-    "text": "Show why spin-1/2 nuclei (I = 1/2, Q = 0) avoid quadrupolar relaxation and compute their residual dipolar T_2 rate.",
+    "title": "Compute the relaxation of spin-\\(1/2\\) nuclei",
+    "text": "Show why spin-\\(1/2\\) nuclei (\\(I=1/2\\), \\(Q = 0\\)) avoid quadrupolar relaxation and compute their residual dipolar \\(T_2\\) rate.",
     "kind": "computation",
     "builds_on": [
      "player2018"
@@ -705,7 +705,7 @@
   "directions": [
    {
     "title": "Verify that the average state evolves linearly",
-    "text": "Write the Itô stochastic Schrödinger equation for CSL and verify that E[|ψ⟩⟨ψ|] obeys a linear Lindblad equation.",
+    "text": "Write the Itô stochastic Schrödinger equation for CSL and verify that \\(E[|\\psi\\rangle\\langle\\psi|]\\) obeys a linear Lindblad equation.",
     "kind": "theory",
     "builds_on": [
      "ghirardi1990",
@@ -714,7 +714,7 @@
    },
    {
     "title": "Derive the heating rate of a free particle",
-    "text": "Derive the energy-increase rate d⟨H⟩/dt ∝ λ ℏ² / (m r_C²) for a free particle under CSL.",
+    "text": "Derive the energy-increase rate \\(d\\langle H\\rangle/dt \\propto \\lambda \\hbar^2 / (m r_C^2)\\) for a free particle under CSL.",
     "kind": "computation",
     "builds_on": [
      "ghirardi1990"
@@ -722,7 +722,7 @@
    },
    {
     "title": "Map the excluded parameters",
-    "text": "Map current experimental exclusion bounds in the (λ, r_C) parameter plane.",
+    "text": "Map current experimental exclusion bounds in the (\\(\\lambda, r_C\\)) parameter plane.",
     "kind": "synthesis",
     "builds_on": [
      "carlesso2022",
@@ -735,7 +735,7 @@
   "directions": [
    {
     "title": "Quantize the field and its coupling to spin",
-    "text": "Perform canonical quantization of a free scalar field Φ_C and write a gauge-consistent axial-spin interaction Lagrangian.",
+    "text": "Perform canonical quantization of a free scalar field \\(\\Phi_C\\) and write a gauge-consistent axial-spin interaction Lagrangian.",
     "kind": "theory",
     "builds_on": [
      "moody1984",
@@ -744,7 +744,7 @@
    },
    {
     "title": "Derive the force and apply the limits",
-    "text": "Derive the induced spin-dependent potential V(r) and apply Eöt-Wash and stellar-cooling upper bounds on g_C.",
+    "text": "Derive the induced spin-dependent potential \\(V(r)\\) and apply Eöt-Wash and stellar-cooling upper bounds on \\(g_C\\).",
     "kind": "computation",
     "builds_on": [
      "dobrescu2006",
@@ -753,7 +753,7 @@
    },
    {
     "title": "Compute the largest allowed phase shift",
-    "text": "Compute the maximum accumulated spin phase shift Δφ = ΔE · τ / ℏ within a Posner-molecule coherence window.",
+    "text": "Compute the maximum accumulated spin phase shift \\(\\Delta\\phi = \\Delta E \\cdot \\tau / \\hbar\\) within a Posner-molecule coherence window.",
     "kind": "computation",
     "builds_on": [
      "terrano2015",
@@ -766,7 +766,7 @@
   "directions": [
    {
     "title": "Evaluate the self-energy of a displaced sphere",
-    "text": "Evaluate E_G explicitly for a homogeneous sphere of mass M and radius R displaced by distance d.",
+    "text": "Evaluate \\(E_G\\) explicitly for a homogeneous sphere of mass \\(M\\) and radius \\(R\\) displaced by distance \\(d\\).",
     "kind": "computation",
     "builds_on": [
      "penrose1996",
@@ -775,7 +775,7 @@
    },
    {
     "title": "Show why a cutoff is needed",
-    "text": "Show why a UV cutoff R_0 is mathematically required and derive the resulting spontaneous X-ray radiation rate.",
+    "text": "Show why a UV cutoff \\(R_0\\) is mathematically required and derive the resulting spontaneous X-ray radiation rate.",
     "kind": "theory",
     "builds_on": [
      "diosi1987",
@@ -784,7 +784,7 @@
    },
    {
     "title": "Compare the cutoff with biological timescales",
-    "text": "Compare the Gran Sasso exclusion bound R_0 against the cutoff scales needed for biological OR timescales.",
+    "text": "Compare the Gran Sasso exclusion bound \\(R_0\\) against the cutoff scales needed for biological OR timescales.",
     "kind": "computation",
     "builds_on": [
      "donadi2021",
@@ -826,7 +826,7 @@
   "directions": [
    {
     "title": "Calculate how many dimers must be displaced",
-    "text": "Calculate the number of displaced tubulin dimers or nuclei required to achieve τ_OR = ℏ / E_G ≈ 25 ms.",
+    "text": "Calculate the number of displaced tubulin dimers or nuclei required to achieve \\(\\tau_{\\mathrm{OR}} = \\hbar / E_G \\approx 25\\) ms.",
     "kind": "computation",
     "builds_on": [
      "hameroff2014",
@@ -857,7 +857,7 @@
   "directions": [
    {
     "title": "Derive the radical-pair Hamiltonian",
-    "text": "Derive the singlet–triplet spin Hamiltonian H = g μ_B B · (S_1 + S_2) + ∑ A_i I_i · S_i for a cryptochrome radical pair.",
+    "text": "Derive the singlet–triplet spin Hamiltonian \\(H = g \\mu_B B \\cdot (S_1 + S_2) + \\sum A_i I_i \\cdot S_i\\) for a cryptochrome radical pair.",
     "kind": "theory",
     "builds_on": [
      "ritz2000"
@@ -865,7 +865,7 @@
    },
    {
     "title": "Compute the yield against field direction",
-    "text": "Compute the singlet yield Φ_S as a function of magnetic field inclination θ using the Haberkorn master equation.",
+    "text": "Compute the singlet yield \\(\\Phi_S\\) as a function of magnetic field inclination \\(\\theta\\) using the Haberkorn master equation.",
     "kind": "computation",
     "builds_on": [
      "ritz2000",
@@ -886,7 +886,7 @@
   "directions": [
    {
     "title": "Construct the exciton Hamiltonian",
-    "text": "Construct the Frenkel exciton Hamiltonian H = ∑ ε_n |n⟩⟨n| + ∑ J_nm |n⟩⟨m| for a tubulin tryptophan network.",
+    "text": "Construct the Frenkel exciton Hamiltonian \\(H = \\sum \\varepsilon_n |n\\rangle\\langle n| + \\sum J_{nm} |n\\rangle\\langle m|\\) for a tubulin tryptophan network.",
     "kind": "computation",
     "builds_on": [
      "babcock2024"
@@ -894,7 +894,7 @@
    },
    {
     "title": "Derive superradiant decay under disorder",
-    "text": "Derive the Dicke superradiant decay enhancement Γ_SR = N Γ_0 and its robustness to static disorder and thermal dephasing.",
+    "text": "Derive the Dicke superradiant decay enhancement \\(\\Gamma_{\\mathrm{SR}} = N \\Gamma_0\\) and its robustness to static disorder and thermal dephasing.",
     "kind": "computation",
     "builds_on": [
      "babcock2024"
@@ -915,7 +915,7 @@
   "directions": [
    {
     "title": "Calculate the relaxation of tumbling clusters",
-    "text": "Derive the nuclear magnetic dipole–dipole Hamiltonian and Redfield relaxation rate 1/T_2 for ³¹P spins in tumbling Posner clusters.",
+    "text": "Derive the nuclear magnetic dipole–dipole Hamiltonian and Redfield relaxation rate \\(1/T_2\\) for \\({}^{31}\\mathrm{P}\\) spins in tumbling Posner clusters.",
     "kind": "computation",
     "builds_on": [
      "player2018"
@@ -923,7 +923,7 @@
    },
    {
     "title": "Analyze how spin states select binding",
-    "text": "Analyze the symmetry-selection rules connecting ³¹P nuclear singlet states to Posner-pair binding rates.",
+    "text": "Analyze the symmetry-selection rules connecting \\({}^{31}\\mathrm{P}\\) nuclear singlet states to Posner-pair binding rates.",
     "kind": "theory",
     "builds_on": [
      "fisher2015"
@@ -931,7 +931,7 @@
    },
    {
     "title": "Model the effect of lithium isotopes",
-    "text": "Model lithium-isotope (⁶Li vs. ⁷Li) nuclear-spin perturbation of Posner cluster coherence.",
+    "text": "Model lithium-isotope (\\({}^6\\mathrm{Li}\\) vs. \\({}^7\\mathrm{Li}\\)) nuclear-spin perturbation of Posner cluster coherence.",
     "kind": "computation",
     "builds_on": [
      "fisher2015",
@@ -952,7 +952,7 @@
    },
    {
     "title": "Write the doubled thermal vacuum",
-    "text": "Write Vitiello’s doubled-Hilbert-space thermal vacuum |0(β)⟩ via Bogoliubov transformations.",
+    "text": "Write Vitiello’s doubled-Hilbert-space thermal vacuum \\(|0(\\beta)\\rangle\\) via Bogoliubov transformations.",
     "kind": "theory",
     "builds_on": [
      "vitiello1995"
@@ -960,7 +960,7 @@
    },
    {
     "title": "Test dipole waves against body temperature",
-    "text": "Test the thermal stability of dipole-wave quanta against k_B T at 310 K.",
+    "text": "Test the thermal stability of dipole-wave quanta against \\(k_B T\\) at \\(310\\ \\mathrm K\\).",
     "kind": "computation",
     "builds_on": [
      "vitiello1995"
@@ -972,7 +972,7 @@
   "directions": [
    {
     "title": "Define the witnesses and inequalities",
-    "text": "Define entanglement witnesses W, negativity N(ρ), and Leggett–Garg inequalities K_3 ≤ 1.",
+    "text": "Define entanglement witnesses W, negativity \\(N(\\rho)\\), and Leggett–Garg inequalities \\(K_3 \\le 1\\).",
     "kind": "theory",
     "builds_on": [
      "leggett1985"
@@ -988,7 +988,7 @@
    },
    {
     "title": "Contrast quantum coherence with phase locking",
-    "text": "Contrast quantum coherence measures (l_1-norm, relative entropy of coherence) with classical phase-locking value.",
+    "text": "Contrast quantum coherence measures (\\(\\ell_1\\)-norm, relative entropy of coherence) with classical phase-locking value.",
     "kind": "synthesis",
     "builds_on": [
      "kerskens2022"
@@ -1000,7 +1000,7 @@
   "directions": [
    {
     "title": "Separate mass effects from spin effects",
-    "text": "Calculate the kinetic isotope mass-shift versus nuclear-spin hyperfine/quadrupolar differences for ¹²⁹Xe/¹³¹Xe and ⁶Li/⁷Li.",
+    "text": "Calculate the kinetic isotope mass-shift versus nuclear-spin hyperfine/quadrupolar differences for \\({}^{129}\\mathrm{Xe}/{}^{131}\\mathrm{Xe}\\) and \\({}^6\\mathrm{Li}/{}^7\\mathrm{Li}\\).",
     "kind": "computation",
     "builds_on": [
      "li2018",
@@ -1040,7 +1040,7 @@
    },
    {
     "title": "Compute integrated information of small networks",
-    "text": "Compute Φ_Q = min_MIP D(ρ ‖ ρ_A ⊗ ρ_B) for maximally entangled, separable, and partially decohered qubit networks.",
+    "text": "Compute \\(\\Phi_Q = \\min_{\\mathrm{MIP}} D(\\rho \\| \\rho_A \\otimes \\rho_B)\\) for maximally entangled, separable, and partially decohered qubit networks.",
     "kind": "computation",
     "builds_on": [
      "zanardi2018",
@@ -1049,7 +1049,7 @@
    },
    {
     "title": "Follow integrated information under decoherence",
-    "text": "Analyze how Φ_Q scales under environmental decoherence and compare it with quantum discord D(A|B).",
+    "text": "Analyze how \\(\\Phi_Q\\) scales under environmental decoherence and compare it with quantum discord \\(D(A|B)\\).",
     "kind": "computation",
     "builds_on": [
      "albantakis2023"
@@ -1061,7 +1061,7 @@
   "directions": [
    {
     "title": "Prove that parts of an entangled state are mixed",
-    "text": "Prove via Schmidt decomposition why an entangled pure state has mixed reduced states ρ_A = Tr_B(|Ψ⟩⟨Ψ|) with S(ρ_A) > 0.",
+    "text": "Prove via Schmidt decomposition why an entangled pure state has mixed reduced states \\(\\rho_A = \\operatorname{Tr}_B(|\\Psi\\rangle\\langle\\Psi|)\\) with \\(S(\\rho_A) > 0\\).",
     "kind": "theory",
     "builds_on": [
      "schrodinger1935"
@@ -1089,7 +1089,7 @@
   "directions": [
    {
     "title": "Derive the operator-sum form",
-    "text": "Derive the Kraus operator-sum representation from Stinespring dilation E(ρ) = Tr_E[U(ρ ⊗ |0⟩⟨0|)U†].",
+    "text": "Derive the Kraus operator-sum representation from Stinespring dilation \\(E(\\rho) = \\operatorname{Tr}_E[U(\\rho \\otimes |0\\rangle\\langle0|)U^\\dagger]\\).",
     "kind": "theory",
     "builds_on": [
      "kraus1971"
@@ -1097,7 +1097,7 @@
    },
    {
     "title": "Prove the limits on observer channels",
-    "text": "Prove the monotonicity of relative entropy (data-processing inequality) and Holevo’s bound χ(ρ) for observer channels.",
+    "text": "Prove the monotonicity of relative entropy (data-processing inequality) and Holevo’s bound \\(\\chi(\\rho)\\) for observer channels.",
     "kind": "theory",
     "builds_on": [
      "lindblad1975"
@@ -1117,7 +1117,7 @@
   "directions": [
    {
     "title": "Derive the interference term",
-    "text": "Derive the quantum law of total probability P(B) = P(A)P(B|A) + P(Ā)P(B|Ā) + Int(A, B) from projective operators.",
+    "text": "Derive the quantum law of total probability \\(P(B)=P(A)P(B|A)+P(\\bar A)P(B|\\bar A)+\\mathrm{Int}(A,B)\\) from projective operators.",
     "kind": "theory",
     "builds_on": [
      "busemeyer2011"
@@ -1125,7 +1125,7 @@
    },
    {
     "title": "Prove Gleason's theorem",
-    "text": "Prove Gleason’s theorem showing why the Born rule Tr(ρ P) is the unique probability measure on subspaces for dim(H) ≥ 3.",
+    "text": "Prove Gleason’s theorem showing why the Born rule \\(\\operatorname{Tr}(\\rho P)\\) is the unique probability measure on subspaces for \\(\\dim(H) \\ge 3\\).",
     "kind": "theory",
     "builds_on": [
      "gleason1957"
@@ -1145,7 +1145,7 @@
   "directions": [
    {
     "title": "Prove the question order equality",
-    "text": "Prove the QQ equality q = 0 algebraically using cyclic invariance of the trace and P² = P.",
+    "text": "Prove the QQ equality \\(q = 0\\) algebraically using cyclic invariance of the trace and \\(P^2 = P\\).",
     "kind": "theory",
     "builds_on": [
      "wang2013"

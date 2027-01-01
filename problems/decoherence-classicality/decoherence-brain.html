@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,11 +23,11 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Tegmark’s scattering-rate calculations for ionic superpositions and microtubular states versus revised estimates under dielectric and spin-coupling assumptions.</p><p>Max Tegmark’s 2000 calculation estimated decoherence times of 10⁻¹³–10⁻²⁰ s for neuronal firing superpositions and microtubule charge states in water at 310 K, far shorter than millisecond neural dynamics.</p></section>
+<p class="lede">Tegmark’s scattering-rate calculations for ionic superpositions and microtubular states versus revised estimates under dielectric and spin-coupling assumptions.</p><p>Max Tegmark’s 2000 calculation estimated decoherence times of \(10^{-13}\text{–}10^{-20}\,\mathrm s\) for neuronal firing superpositions and microtubule charge states in water at \(310\ \mathrm K\), far shorter than millisecond neural dynamics.</p></section>
 <section id="known"><h2>What is known</h2>
 <p>Tegmark modeled decoherence via ion–ion Coulomb scattering and Debye-screened electrostatic interactions. Subsequent critiques (Hagan, Hameroff, Tuszyński) argued that revised separation distances, dielectric constants, and ordered water layers shift microtubule estimates by several orders of magnitude, though still leaving a major gap to millisecond timescales.</p>
 <p>Evaluating these claims requires explicit, transparent Hamiltonian derivations rather than order-of-magnitude handwaving.</p>
-<blockquote>“We find that the decoherence timescales ~10⁻¹³–10⁻²⁰ seconds are typically much shorter than the relevant dynamical timescales (~0.001-0.1 seconds), both for regular neuron firing and for kink-like polarization excitations in microtubules.” (Tegmark, 2000, abstract)</blockquote>
+<blockquote>“We find that the decoherence timescales \(\sim10^{-13}\text{–}10^{-20}\) seconds are typically much shorter than the relevant dynamical timescales (\(\sim0.001\)–\(0.1\) seconds), both for regular neuron firing and for kink-like polarization excitations in microtubules.” (Tegmark, 2000, abstract)</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
 <li>
@@ -42,7 +43,7 @@
 <div class="dot"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--bg);stroke:var(--ink)" stroke-width="1.4"/><path d="M0,-5 A5,5 0 0 1 0,5 Z" style="fill:var(--ink)"/></svg></div>
 <div class="body">
 <div class="stage">Development · Partial</div>
-<p>Hagan, Hameroff and Tuszyński changed the assumptions for microtubules and obtained 10⁻⁵ to 10⁻⁴ seconds, still shorter than the 25 ms that Orch OR needs.</p>
+<p>Hagan, Hameroff and Tuszyński changed the assumptions for microtubules and obtained \(10^{-5}\) to \(10^{-4}\) seconds, still shorter than the 25 ms that Orch OR needs.</p>
 <div class="src">S. Hagan, S. R. Hameroff, J. A. Tuszyński (2002). <a href="https://arxiv.org/abs/quant-ph/0005025" target="_blank" rel="noopener"><i>Quantum Computation in Brain Microtubules? Decoherence and Biological Feasibility</i></a>. Phys. Rev. E 65, 061901 (2002) · arXiv:quant-ph/0005025</div>
 </div></li>
 <li>
@@ -63,7 +64,7 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Derive Tegmark&#x27;s scattering formula</h3><span class=kind>Computation</span></div>
-<p>Derive Tegmark’s scattering formula τ_D ≈ (D² √(m k_B T)) / (N g² q² e⁴) and verify each biophysical parameter.</p>
+<p>Derive Tegmark’s scattering formula \(\tau_D\approx\frac{D^2\sqrt{m k_BT}}{N g^2q^2e^4}\) and verify each biophysical parameter.</p>
 <div class="src">Start from: <a href="https://arxiv.org/abs/quant-ph/9907009" target="_blank" rel="noopener">Decoherence in the brain</a> (2000)</div>
 </li>
 <li>
@@ -73,7 +74,7 @@
 </li>
 <li>
 <div class="dhead"><h3>Contrast charges with nuclear spins</h3><span class=kind>Computation</span></div>
-<p>Contrast charge-superposition τ_D against nuclear-spin relaxation times T_1 and T_2 in solution.</p>
+<p>Contrast charge-superposition \(\tau_D\) against nuclear-spin relaxation times \(T_1\) and \(T_2\) in solution.</p>
 <div class="src">Start from: <a href="https://arxiv.org/abs/1508.05929" target="_blank" rel="noopener">Quantum cognition with nuclear spins</a> (2015); <a href="https://doi.org/10.1098/rsif.2018.0494" target="_blank" rel="noopener">Posner spin dynamics</a> (2018)</div>
 </li>
 </ol>

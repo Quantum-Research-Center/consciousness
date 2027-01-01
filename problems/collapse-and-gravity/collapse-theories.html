@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,10 +23,10 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Stochastic modifications of unitary evolution with collapse rate and localization length parameters, yielding falsifiable predictions for spontaneous radiation and heating.</p><p>The Ghirardi–Rimini–Weber (GRW) model applies spontaneous Gaussian localizations at rate λ ≈ 10⁻¹⁶ s⁻¹ with width r_C ≈ 10⁻⁷ m; Continuous Spontaneous Localization (CSL) formulates this as a continuous Itô stochastic Schrödinger equation coupled to mass density.</p></section>
+<p class="lede">Stochastic modifications of unitary evolution with collapse rate and localization length parameters, yielding falsifiable predictions for spontaneous radiation and heating.</p><p>The Ghirardi–Rimini–Weber (GRW) model applies spontaneous Gaussian localizations at rate \(\lambda \approx 10^{-16}\,\mathrm s^{-1}\) with width \(r_C \approx 10^{-7}\,\mathrm m\); Continuous Spontaneous Localization (CSL) formulates this as a continuous Itô stochastic Schrödinger equation coupled to mass density.</p></section>
 <section id="known"><h2>What is known</h2>
 <p>Because localization narrows wavepackets in position space, the uncertainty principle increases mean kinetic energy, causing tiny spontaneous heating and electromagnetic radiation from charged particles.</p>
-<p>Underground germanium detectors (Majorana, Gran Sasso), cantilever force sensors, and cold-atom interferometers have ruled out large swaths of the (λ, r_C) plane, steadily tightening the remaining viable parameter window.</p>
+<p>Underground germanium detectors (Majorana, Gran Sasso), cantilever force sensors, and cold-atom interferometers have ruled out large swaths of the (\(\lambda, r_C\)) plane, steadily tightening the remaining viable parameter window.</p>
 <blockquote>“we find no evidence of such radiation in the 19–100 keV range in a 37.5 kg-y enriched germanium exposure” (Arnquist, 2022, abstract)</blockquote>
 <h3>How it got here</h3>
 <ol class="traj">
@@ -79,17 +80,17 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Verify that the average state evolves linearly</h3><span class=kind>Theory</span></div>
-<p>Write the Itô stochastic Schrödinger equation for CSL and verify that E[|ψ⟩⟨ψ|] obeys a linear Lindblad equation.</p>
+<p>Write the Itô stochastic Schrödinger equation for CSL and verify that \(E[|\psi\rangle\langle\psi|]\) obeys a linear Lindblad equation.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.42.78" target="_blank" rel="noopener">CSL model</a> (1990); <a href="https://doi.org/10.1007/BF01608499" target="_blank" rel="noopener">Generators of quantum semigroups</a> (1976)</div>
 </li>
 <li>
 <div class="dhead"><h3>Derive the heating rate of a free particle</h3><span class=kind>Computation</span></div>
-<p>Derive the energy-increase rate d⟨H⟩/dt ∝ λ ℏ² / (m r_C²) for a free particle under CSL.</p>
+<p>Derive the energy-increase rate \(d\langle H\rangle/dt \propto \lambda \hbar^2 / (m r_C^2)\) for a free particle under CSL.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevA.42.78" target="_blank" rel="noopener">CSL model</a> (1990)</div>
 </li>
 <li>
 <div class="dhead"><h3>Map the excluded parameters</h3><span class=kind>Synthesis</span></div>
-<p>Map current experimental exclusion bounds in the (λ, r_C) parameter plane.</p>
+<p>Map current experimental exclusion bounds in the (\(\lambda, r_C\)) parameter plane.</p>
 <div class="src">Start from: <a href="https://arxiv.org/abs/2203.04231" target="_blank" rel="noopener">Tests of collapse models</a> (2022); <a href="https://arxiv.org/abs/2202.01343" target="_blank" rel="noopener">Majorana collapse search</a> (2022)</div>
 </li>
 </ol>

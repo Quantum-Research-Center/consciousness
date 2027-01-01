@@ -1,6 +1,6 @@
 {
  "measurement-problem": {
-  "overview": "The Dirac–von Neumann postulates specify two incompatible dynamics: continuous unitary evolution (iℏ ∂t|ψ⟩ = H|ψ⟩) for isolated systems, and discontinuous projective reduction (|ψ⟩ → P_k|ψ⟩ / ‖P_k|ψ⟩‖) with Born probabilities p_k = ⟨ψ|P_k|ψ⟩ upon measurement.",
+  "overview": "The Dirac–von Neumann postulates specify two incompatible dynamics: continuous unitary evolution (\\(i\\hbar\\,\\partial_t|\\psi\\rangle=H|\\psi\\rangle\\)) for isolated systems, and discontinuous projective reduction (\\(|\\psi\\rangle \\to P_k|\\psi\\rangle / \\|P_k|\\psi\\rangle\\|\\)) with Born probabilities \\(p_k = \\langle\\psi|P_k|\\psi\\rangle\\) upon measurement.",
   "steps": [
    {
     "year": 1932,
@@ -226,7 +226,7 @@
   "outlook": "The claim is philosophical as it stands. It enters physics only if a formal version makes a prediction, for example through a field that couples to matter."
  },
  "stapp-quantum-zeno": {
-  "overview": "Physicist Henry Stapp developed an orthodox von Neumann formulation of mind–brain interaction in which conscious intention selects a projection operator P (von Neumann’s Process 1), and rapid repeated projections hold a neural ‘template for action’ in place via the quantum Zeno effect.",
+  "overview": "Physicist Henry Stapp developed an orthodox von Neumann formulation of mind–brain interaction in which conscious intention selects a projection operator \\(P\\) (von Neumann’s Process 1), and rapid repeated projections hold a neural ‘template for action’ in place via the quantum Zeno effect.",
   "steps": [
    {
     "year": 1977,
@@ -454,7 +454,7 @@
   "outlook": "The three parts can fail separately. The gravitational part is the one that experiments can decide first."
  },
  "bohm-implicate-order": {
-  "overview": "David Bohm (1952) formulated a deterministic, nonlocal pilot-wave theory in which particles follow trajectories guided by the wavefunction via a ‘quantum potential’ Q = −(ℏ² / 2m)(∇²R / R), and later developed the ‘implicate order’ as a unified ontological ground for matter and consciousness.",
+  "overview": "David Bohm (1952) formulated a deterministic, nonlocal pilot-wave theory in which particles follow trajectories guided by the wavefunction via a ‘quantum potential’ \\(Q=-\\frac{\\hbar^2}{2m}\\frac{\\nabla^2R}{R}\\), and later developed the ‘implicate order’ as a unified ontological ground for matter and consciousness.",
   "steps": [
    {
     "year": 1952,
@@ -484,7 +484,7 @@
   "outlook": "Evidence for matter outside quantum equilibrium would make the underlying theory testable. The link to mind would still need a prediction of its own."
  },
  "pbr-ontic-epistemic": {
-  "overview": "The Pusey–Barrett–Rudolph (PBR) theorem proves that if independently prepared quantum systems have independent underlying physical (ontic) states, then distinct pure quantum states |ψ_0⟩ and |ψ_1⟩ cannot correspond to overlapping probability distributions over those ontic states.",
+  "overview": "The Pusey–Barrett–Rudolph (PBR) theorem proves that if independently prepared quantum systems have independent underlying physical (ontic) states, then distinct pure quantum states \\(|\\psi_0\\rangle\\) and \\(|\\psi_1\\rangle\\) cannot correspond to overlapping probability distributions over those ontic states.",
   "steps": [
    {
     "year": 2010,
@@ -590,7 +590,7 @@
   "outlook": "A principle that selects one set of histories without appeal to an observer would complete the approach."
  },
  "no-signaling": {
-  "overview": "For any bipartite state ρ_AB, performing any local POVM or unitary operation on subsystem A leaves the reduced density matrix ρ_B = Tr_A(ρ_AB) strictly invariant, ensuring ΔS(ρ_B) = 0.",
+  "overview": "For any bipartite state \\(\\rho_{AB}\\), performing any local POVM or unitary operation on subsystem A leaves the reduced density matrix \\(\\rho_B = \\operatorname{Tr}_A(\\rho_{AB})\\) strictly invariant, ensuring \\(\\Delta S(\\rho_B) = 0\\).",
   "steps": [
    {
     "year": 1980,
@@ -612,7 +612,7 @@
   "outlook": "Settled within quantum mechanics. It serves as a test that every proposal for collapse by observers has to pass."
  },
  "no-cloning-minds": {
-  "overview": "The Wootters–Zurek theorem proves that no unitary operator U can map |ψ⟩|0⟩ → |ψ⟩|ψ⟩ for arbitrary unknown states |ψ⟩; linearity restricts cloning exclusively to mutually orthogonal basis states.",
+  "overview": "The Wootters–Zurek theorem proves that no unitary operator \\(U\\) can map \\(|\\psi\\rangle|0\\rangle \\to |\\psi\\rangle|\\psi\\rangle\\) for arbitrary unknown states \\(|\\psi\\rangle\\); linearity restricts cloning exclusively to mutually orthogonal basis states.",
   "steps": [
    {
     "year": 1982,
@@ -642,7 +642,7 @@
   "outlook": "The theorem is settled. The application would need evidence that something essential to a mind is stored in quantum states."
  },
  "decoherence": {
-  "overview": "Tracing out an environment entangled with a system suppresses the off-diagonal coherence terms ρ_ij (i ≠ j) exponentially on the decoherence timescale τ_D, often many orders of magnitude faster than thermal relaxation.",
+  "overview": "Tracing out an environment entangled with a system suppresses the off-diagonal coherence terms \\(\\rho_{ij}\\) (\\(i\\ne j\\)) exponentially on the decoherence timescale \\(\\tau_D\\), often many orders of magnitude faster than thermal relaxation.",
   "steps": [
    {
     "year": 1970,
@@ -756,7 +756,7 @@
   "outlook": "Interference at still larger masses would exclude more collapse models. An unexplained loss of visibility would be a discovery."
  },
  "decoherence-brain": {
-  "overview": "Max Tegmark’s 2000 calculation estimated decoherence times of 10⁻¹³–10⁻²⁰ s for neuronal firing superpositions and microtubule charge states in water at 310 K, far shorter than millisecond neural dynamics.",
+  "overview": "Max Tegmark’s 2000 calculation estimated decoherence times of \\(10^{-13}\\text{–}10^{-20}\\,\\mathrm s\\) for neuronal firing superpositions and microtubule charge states in water at \\(310\\ \\mathrm K\\), far shorter than millisecond neural dynamics.",
   "steps": [
    {
     "year": 2000,
@@ -771,7 +771,7 @@
     "paper": "hagan2002",
     "ref": null,
     "stage": "development",
-    "text": "Hagan, Hameroff and Tuszyński changed the assumptions for microtubules and obtained 10⁻⁵ to 10⁻⁴ seconds, still shorter than the 25 ms that Orch OR needs.",
+    "text": "Hagan, Hameroff and Tuszyński changed the assumptions for microtubules and obtained \\(10^{-5}\\) to \\(10^{-4}\\) seconds, still shorter than the 25 ms that Orch OR needs.",
     "status": "partial"
    },
    {
@@ -786,7 +786,7 @@
   "outlook": "A direct measurement of coherence times in microtubules under physiological conditions would replace the competing estimates."
  },
  "decoherence-free-subspaces": {
-  "overview": "A decoherence-free subspace (DFS) is a subspace of Hilbert space invariant under all system–environment interaction operators L_k, allowing coherent superpositions to evolve unitarily despite strong environmental coupling.",
+  "overview": "A decoherence-free subspace (DFS) is a subspace of Hilbert space invariant under all system–environment interaction operators \\(L_k\\), allowing coherent superpositions to evolve unitarily despite strong environmental coupling.",
   "steps": [
    {
     "year": 1997,
@@ -816,7 +816,7 @@
   "outlook": "Settled in physics. Whether molecules in living tissue have the required symmetry is open."
  },
  "collapse-theories": {
-  "overview": "The Ghirardi–Rimini–Weber (GRW) model applies spontaneous Gaussian localizations at rate λ ≈ 10⁻¹⁶ s⁻¹ with width r_C ≈ 10⁻⁷ m; Continuous Spontaneous Localization (CSL) formulates this as a continuous Itô stochastic Schrödinger equation coupled to mass density.",
+  "overview": "The Ghirardi–Rimini–Weber (GRW) model applies spontaneous Gaussian localizations at rate \\(\\lambda \\approx 10^{-16}\\,\\mathrm s^{-1}\\) with width \\(r_C \\approx 10^{-7}\\,\\mathrm m\\); Continuous Spontaneous Localization (CSL) formulates this as a continuous Itô stochastic Schrödinger equation coupled to mass density.",
   "steps": [
    {
     "year": 1986,
@@ -862,7 +862,7 @@
   "outlook": "A confirmed signal would change physics. Without one, experiments keep closing the remaining range of parameters."
  },
  "spin-csl-fields": {
-  "overview": "Field-theoretic proposals for consciousness or collapse introduce a quantized scalar or pseudoscalar field Φ_C coupled to fermionic axial-spin currents, subject to gauge consistency, Lorentz invariance, and precision torsion-balance bounds.",
+  "overview": "Field-theoretic proposals for consciousness or collapse introduce a quantized scalar or pseudoscalar field \\(\\Phi_C\\) coupled to fermionic axial-spin currents, subject to gauge consistency, Lorentz invariance, and precision torsion-balance bounds.",
   "steps": [
    {
     "year": 1984,
@@ -900,7 +900,7 @@
   "outlook": "A calculation of the largest phase shift that the limits allow would show whether such a field could matter to a neuron at all."
  },
  "diosi-penrose": {
-  "overview": "Lajos Diósi and Roger Penrose independently proposed that a superposition of two mass distributions ρ_1(r) and ρ_2(r) has an inherent gravitational energy uncertainty E_G = (G/2) ∬ [ρ_1(r)−ρ_2(r)][ρ_1(r′)−ρ_2(r′)] / |r−r′| d³r d³r′, inducing objective collapse on timescale τ ≈ ℏ / E_G.",
+  "overview": "Lajos Diósi and Roger Penrose independently proposed that a superposition of two mass distributions \\(\\rho_1(r)\\) and \\(\\rho_2(r)\\) has an inherent gravitational energy uncertainty \\(E_G=\\frac G2\\iint\\frac{[\\rho_1(r)-\\rho_2(r)][\\rho_1(r')-\\rho_2(r')]}{|r-r'|}\\,d^3r\\,d^3r'\\), inducing objective collapse on timescale \\(\\tau \\approx \\hbar / E_G\\).",
   "steps": [
    {
     "year": 1987,
@@ -938,7 +938,7 @@
   "outlook": "A version that predicts no radiation, or an interference experiment with masses heavy enough to test the lifetime directly, would decide what survives."
  },
  "godel-noncomputability": {
-  "overview": "Drawing on Gödel’s first incompleteness theorem, Lucas and Penrose argued that for any consistent formal system F capable of arithmetic, a human mathematician can recognize the truth of F’s Gödel sentence G(F), proving human reasoning is not equivalent to any Turing machine.",
+  "overview": "Drawing on Gödel’s first incompleteness theorem, Lucas and Penrose argued that for any consistent formal system \\(F\\) capable of arithmetic, a human mathematician can recognize the truth of F’s Gödel sentence \\(G(F)\\), proving human reasoning is not equivalent to any Turing machine.",
   "steps": [
    {
     "year": 1931,
@@ -976,7 +976,7 @@
   "outlook": "The conditional form stands. The unconditional claim would need a proof that human reasoning is sound and that we could know this."
  },
  "orch-or": {
-  "overview": "Orchestrated Objective Reduction (Orch OR), proposed by Stuart Hameroff and Roger Penrose, hypothesizes that coherent quantum superpositions in neuronal microtubules undergo Diósi–Penrose gravitational reduction at ~25–40 ms intervals, each collapse corresponding to a discrete conscious moment.",
+  "overview": "Orchestrated Objective Reduction (Orch OR), proposed by Stuart Hameroff and Roger Penrose, hypothesizes that coherent quantum superpositions in neuronal microtubules undergo Diósi–Penrose gravitational reduction at \\(\\sim25\\text{–}40\\) ms intervals, each collapse corresponding to a discrete conscious moment.",
   "steps": [
    {
     "year": 1996,
@@ -1060,7 +1060,7 @@
   "outlook": "A demonstration that the radical-pair mechanism works as a compass in a living bird would settle the best candidate."
  },
  "microtubule-physics": {
-  "overview": "Microtubules are cylindrical polymers of α/β-tubulin dimers containing networks of aromatic amino acids (tryptophan, tyrosine, phenylalanine) capable of dipole–dipole excitonic coupling and collective optical emission.",
+  "overview": "Microtubules are cylindrical polymers of \\(\\alpha/\\beta\\)-tubulin dimers containing networks of aromatic amino acids (tryptophan, tyrosine, phenylalanine) capable of dipole–dipole excitonic coupling and collective optical emission.",
   "steps": [
    {
     "year": 1968,
@@ -1098,7 +1098,7 @@
   "outlook": "The optical effects need to be found without ultraviolet excitation, and a path from them to an ion channel or synapse has to be calculated."
  },
  "spin-mechanisms": {
-  "overview": "Matthew Fisher proposed that ³¹P nuclear spins (I = 1/2, electric quadrupole moment Q = 0) in Ca₉(PO₄)₆ Posner molecules could maintain quantum coherence for seconds or longer, with spin-singlet entanglement modulating chemical binding and neurotransmitter release.",
+  "overview": "Matthew Fisher proposed that \\({}^{31}\\mathrm{P}\\) nuclear spins (\\(I=1/2\\), electric quadrupole moment \\(Q = 0\\)) in \\(\\mathrm{Ca_9(PO_4)_6}\\) Posner molecules could maintain quantum coherence for seconds or longer, with spin-singlet entanglement modulating chemical binding and neurotransmitter release.",
   "steps": [
    {
     "year": 2015,
@@ -1180,7 +1180,7 @@
   "outlook": "An independent replication that excludes classical sources of the signal would be the first step."
  },
  "quantum-neuroscience-tests": {
-  "overview": "Precision tests of quantum brain hypotheses include xenon nuclear-spin anesthesia experiments (¹²⁹Xe, ¹³¹Xe vs. spin-0 isotopes), lithium isotope behavioral tests (⁶Li vs. ⁷Li), optical spectroscopy of anesthetized microtubules, and underground collapse-radiation detectors.",
+  "overview": "Precision tests of quantum brain hypotheses include xenon nuclear-spin anesthesia experiments (\\({}^{129}\\mathrm{Xe}, {}^{131}\\mathrm{Xe}\\) vs. spin-0 isotopes), lithium isotope behavioral tests (\\({}^6\\mathrm{Li}\\) vs. \\({}^7\\mathrm{Li}\\)), optical spectroscopy of anesthetized microtubules, and underground collapse-radiation detectors.",
   "steps": [
    {
     "year": 1986,
@@ -1218,7 +1218,7 @@
   "outlook": "A blinded replication of the xenon or lithium result in another laboratory would move this node more than any new theory."
  },
  "quantum-iit": {
-  "overview": "Quantum Integrated Information Theory (Zanardi, Tomka & Venuti; Kleiner & Tull; Albantakis et al.) generalizes IIT from classical Markov chains to quantum systems described by density operators ρ and CPTP dynamical maps E.",
+  "overview": "Quantum Integrated Information Theory (Zanardi, Tomka & Venuti; Kleiner & Tull; Albantakis et al.) generalizes IIT from classical Markov chains to quantum systems described by density operators \\(\\rho\\) and CPTP dynamical maps \\(E\\).",
   "steps": [
    {
     "year": 2004,
@@ -1256,7 +1256,7 @@
   "outlook": "The definitions differ from one another. Agreement on one of them, and a case where it predicts something the classical theory does not, would advance the node."
  },
  "entanglement-binding": {
-  "overview": "In classical physics, the microstate of a composite system is completely determined by the states of its individual components (x_1, …, x_N). In quantum mechanics, an entangled state |Ψ⟩ ≠ |ψ_1⟩ ⊗ |ψ_2⟩ possesses holistic properties that do not supervene on subsystem density matrices.",
+  "overview": "In classical physics, the microstate of a composite system is completely determined by the states of its individual components (\\(x_1\\), …, \\(x_N\\)). In quantum mechanics, an entangled state \\(|\\Psi\\rangle \\ne |\\psi_1\\rangle \\otimes |\\psi_2\\rangle\\) possesses holistic properties that do not supervene on subsystem density matrices.",
   "steps": [
    {
     "year": 1935,
@@ -1278,7 +1278,7 @@
   "outlook": "The idea needs entanglement in the brain, for which there is no accepted evidence, and an account of how it carries structure as well as unity."
  },
  "quantum-information": {
-  "overview": "General physical transformations of open quantum systems are described by Completely Positive Trace-Preserving (CPTP) maps E(ρ) = ∑_k K_k ρ K_k† (with ∑ K_k† K_k = I), providing a rigorous language for coarse-graining, filtering, and observer-system channels.",
+  "overview": "General physical transformations of open quantum systems are described by Completely Positive Trace-Preserving (CPTP) maps \\(E(\\rho) = \\sum_k K_k \\rho K_k^\\dagger\\) (with \\(\\sum_k K_k^\\dagger K_k=I\\)), providing a rigorous language for coarse-graining, filtering, and observer-system channels.",
   "steps": [
    {
     "year": 1971,
@@ -1300,7 +1300,7 @@
   "outlook": "The mathematics is settled. Its use as a model of perception still needs a rule that says which channel belongs to an observer."
  },
  "quantum-probability": {
-  "overview": "In Hilbert-space probability, events correspond to orthogonal projectors P_A, P_B, states to unit vectors |ψ⟩ or density operators ρ, and sequential probabilities to Tr(P_B P_A ρ P_A) via Lüders’ rule.",
+  "overview": "In Hilbert-space probability, events correspond to orthogonal projectors \\(P_A\\), \\(P_B\\), states to unit vectors \\(|\\psi\\rangle\\) or density operators \\(\\rho\\), and sequential probabilities to \\(\\operatorname{Tr}(P_B P_A \\rho P_A)\\) via Lüders’ rule.",
   "steps": [
    {
     "year": 1951,
@@ -1346,7 +1346,7 @@
   "outlook": "Tests of predictions made in advance, against classical models of equal complexity, would show how much the quantum structure explains."
  },
  "order-effects": {
-  "overview": "If two questions are represented by non-commuting projectors P_A and P_B, the joint probabilities depend on presentation order: P(A_yes, B_yes) ≠ P(B_yes, A_yes), while satisfying the parameter-free Quantum Question (QQ) equality.",
+  "overview": "If two questions are represented by non-commuting projectors \\(P_A\\) and \\(P_B\\), the joint probabilities depend on presentation order: \\(P(A_{\\mathrm{yes}}, B_{\\mathrm{yes}}) \\ne P(B_{\\mathrm{yes}}, A_{\\mathrm{yes}})\\), while satisfying the parameter-free Quantum Question (QQ) equality.",
   "steps": [
    {
     "year": 2013,

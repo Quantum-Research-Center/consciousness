@@ -617,7 +617,7 @@
    "year": 2000,
    "venue": "Phys. Rev. E 61, 4194 (2000) · arXiv:quant-ph/9907009",
    "url": "https://arxiv.org/abs/quant-ph/9907009",
-   "summary": "Estimates decoherence times between 10^-13 and 10^-20 seconds for firing neurons and for excitations of microtubules.",
+   "summary": "Estimates decoherence times between \\(10^{-13}\\) and \\(10^{-20}\\) seconds for firing neurons and for excitations of microtubules.",
    "short": "Decoherence in the brain"
   },
   {
@@ -627,7 +627,7 @@
    "year": 2002,
    "venue": "Phys. Rev. E 65, 061901 (2002) · arXiv:quant-ph/0005025",
    "url": "https://arxiv.org/abs/quant-ph/0005025",
-   "summary": "Recalculates Tegmark's estimate for the Orch OR model and obtains 10^-5 to 10^-4 seconds.",
+   "summary": "Recalculates Tegmark's estimate for the Orch OR model and obtains \\(10^{-5}\\) to \\(10^{-4}\\) seconds.",
    "short": "Reply on microtubules"
   },
   {
@@ -747,7 +747,7 @@
    "year": 2008,
    "venue": "Phys. Rev. D 78, 092006 (2008) · arXiv:0808.2673",
    "url": "https://arxiv.org/abs/0808.2673",
-   "summary": "Uses a torsion pendulum with about 10^23 polarized electrons to limit new interactions that couple to spin.",
+   "summary": "Uses a torsion pendulum with about \\(10^{23}\\) polarized electrons to limit new interactions that couple to spin.",
    "short": "Polarized torsion pendulum"
   },
   {
@@ -1012,7 +1012,7 @@
   },
   {
    "key": "player2018",
-   "title": "Posner qubits: spin dynamics of entangled Ca₉(PO₄)₆ molecules and their role in neural processing",
+   "title": "Posner qubits: spin dynamics of entangled \\(\\mathrm{Ca_9(PO_4)_6}\\) molecules and their role in neural processing",
    "authors": "T. C. Player, P. J. Hore",
    "year": 2018,
    "venue": "J. R. Soc. Interface 15, 20180494 (2018)",
@@ -1250,7 +1250,7 @@
    "summary": "The formal antinomy between continuous unitary evolution and discontinuous projective state reduction.",
    "status": "open",
    "category": "measurement",
-   "known": "When a system in superposition α|0⟩ + β|1⟩ interacts unitarily with an apparatus initialized in |A_0⟩, linearity produces the entangled state α|0⟩|A_0⟩ + β|1⟩|A_1⟩ rather than a proper classical mixture. Tracing out the environment yields a reduced density matrix diagonal in the pointer basis, which matches ensemble statistics but does not by itself select a single outcome.\n\nFormulating this precisely requires distinguishing improper mixtures (obtained by partial trace over an entangled pure state) from proper epistemic mixtures.",
+   "known": "When a system in superposition \\(\\alpha|0\\rangle + \\beta|1\\rangle\\) interacts unitarily with an apparatus initialized in \\(|A_0\\rangle\\), linearity produces the entangled state \\(\\alpha|0\\rangle|A_0\\rangle + \\beta|1\\rangle|A_1\\rangle\\) rather than a proper classical mixture. Tracing out the environment yields a reduced density matrix diagonal in the pointer basis, which matches ensemble statistics but does not by itself select a single outcome.\n\nFormulating this precisely requires distinguishing improper mixtures (obtained by partial trace over an entangled pure state) from proper epistemic mixtures.",
    "unknown": "How can a single definite outcome arise from linear Schrödinger dynamics without adding ad hoc rules? If the apparatus and observer are both quantum systems, where does the Born rule enter the derivation?",
    "papers": [
     "vonneumann1932",
@@ -1277,7 +1277,7 @@
    "summary": "Extending quantum entanglement from system to apparatus to observer, and the debate over whether the cut is movable bookkeeping or a fundamental “shifty split”.",
    "status": "established",
    "category": "measurement",
-   "known": "Von Neumann’s psycho-physical parallelism theorem demonstrates that shifting the cut between subsystem A and subsystem B leaves observable probabilities invariant for observables confined to one side. John Bell famously criticized this in ‘Against ‘Measurement’’ (1990) as an ill-defined ‘shifty split’, while Hugh Everett eliminated the cut altogether by keeping universal unitary evolution.\n\nRichard Feynman took an operational stance: the boundary is a pragmatic calculational convenience rather than a mystical wall, and any physical interaction leaving an irreversible record suppresses interference without needing a conscious mind.",
+   "known": "Von Neumann’s psycho-physical parallelism theorem demonstrates that shifting the cut between subsystem \\(A\\) and subsystem \\(B\\) leaves observable probabilities invariant for observables confined to one side. John Bell famously criticized this in ‘Against ‘Measurement’’ (1990) as an ill-defined ‘shifty split’, while Hugh Everett eliminated the cut altogether by keeping universal unitary evolution.\n\nRichard Feynman took an operational stance: the boundary is a pragmatic calculational convenience rather than a mystical wall, and any physical interaction leaving an irreversible record suppresses interference without needing a conscious mind.",
    "unknown": "Is the Heisenberg cut an arbitrary calculational boundary or a physical transition? What experimental signature would distinguish a genuine physical cut from effective decoherence?",
    "papers": [
     "vonneumann1932",
@@ -1369,7 +1369,7 @@
    "summary": "The hypothesis that conscious awareness terminates the von Neumann chain and triggers state reduction—and why Wigner later abandoned it.",
    "status": "claimed",
    "category": "positions",
-   "known": "In ‘Remarks on the Mind-Body Question’, Wigner argued that treating a conscious friend as a linear superposition leads to solipsistic tension, concluding that consciousness must enter quantum dynamics nonlinearly. However, Wigner later rejected this view, citing solipsism, the pre-biological universe, and environmental/gravitational decoherence (referencing Zeh’s 1970 work).\n\nMathematically, any modern revival of mind-induced collapse must specify a well-defined collapse criterion (e.g., Chalmers–McQueen’s Φ-collapse models) while obeying Gisin’s no-signaling constraint.",
+   "known": "In ‘Remarks on the Mind-Body Question’, Wigner argued that treating a conscious friend as a linear superposition leads to solipsistic tension, concluding that consciousness must enter quantum dynamics nonlinearly. However, Wigner later rejected this view, citing solipsism, the pre-biological universe, and environmental/gravitational decoherence (referencing Zeh’s 1970 work).\n\nMathematically, any modern revival of mind-induced collapse must specify a well-defined collapse criterion (e.g., Chalmers–McQueen’s \\(\\Phi\\)-collapse models) while obeying Gisin’s no-signaling constraint.",
    "unknown": "Can observer-triggered collapse be formulated consistently with no-signaling and multi-observer agreement? If consciousness triggers collapse, how did definite classical structures form in the early universe before conscious observers existed?",
    "papers": [
     "wigner1961",
@@ -1463,7 +1463,7 @@
    "summary": "Henry Stapp’s orthodox von Neumann formulation linking conscious attention to repeated Process 1 projections that hold neural templates via the quantum Zeno effect.",
    "status": "claimed",
    "category": "positions",
-   "known": "In standard quantum mechanics, projecting a state |ψ(t)⟩ onto a subspace P at intervals Δt yields survival probability p(Δt) = 1 − (ΔE · Δt / ℏ)² + O(Δt⁴); in the limit of frequent projections, transitions out of P are suppressed. Stapp argues this allows mental effort to bias brain dynamics without violating Born-rule statistics or energy conservation in Process 2.\n\nThe central physical challenge is timescale: for Zeno stabilization to operate on ion-channel or synaptic superpositions, the effective projection interval Δt must be shorter than the environmental decoherence time τ_D—a formidable barrier at 310 K.",
+   "known": "In standard quantum mechanics, projecting a state \\(|\\psi(t)\\rangle\\) onto a subspace \\(P\\) at intervals \\(\\Delta t\\) yields survival probability \\(p(\\Delta t) = 1 - (\\Delta E \\cdot \\Delta t / \\hbar)^2 + O(\\Delta t^4)\\); in the limit of frequent projections, transitions out of \\(P\\) are suppressed. Stapp argues this allows mental effort to bias brain dynamics without violating Born-rule statistics or energy conservation in Process 2.\n\nThe central physical challenge is timescale: for Zeno stabilization to operate on ion-channel or synaptic superpositions, the effective projection interval \\(\\Delta t\\) must be shorter than the environmental decoherence time \\(\\tau_D\\)—a formidable barrier at \\(310\\ \\mathrm K\\).",
    "unknown": "Can Zeno-stabilized neural states survive physiological decoherence rates without violating standard quantum mechanics? Does the quantum Zeno effect survive realistic environmental decoherence in synaptic calcium-ion channels?",
    "papers": [
     "misra1977",
@@ -1522,7 +1522,7 @@
    "summary": "Hugh Everett’s 1957 relative-state formulation eliminating the Heisenberg cut and collapse postulate by treating observers as unitary quantum subsystems.",
    "status": "partial",
    "category": "positions",
-   "known": "When an observer interacts with a superposed system, the joint state splits into orthogonal branches |k⟩|O_k⟩ in which each relative observer state |O_k⟩ has a definite memory record of outcome k. Combined with modern decoherence, branches rapidly become dynamically non-interacting.\n\nThe primary mathematical challenges are the preferred-basis problem (addressed via einselection) and deriving the Born-rule probability weight |c_k|² when every outcome occurs deterministically in some branch.",
+   "known": "When an observer interacts with a superposed system, the joint state splits into orthogonal branches \\(|k\\rangle|O_k\\rangle\\) in which each relative observer state \\(|O_k\\rangle\\) has a definite memory record of outcome \\(k\\). Combined with modern decoherence, branches rapidly become dynamically non-interacting.\n\nThe primary mathematical challenges are the preferred-basis problem (addressed via einselection) and deriving the Born-rule probability weight \\(|c_k|^2\\) when every outcome occurs deterministically in some branch.",
    "unknown": "How do definite conscious experiences and Born-rule probabilities emerge from a purely unitary universal wavefunction? Does decoherence plus decision theory non-circularly derive the Born rule for conscious observers in Everettian quantum mechanics?",
    "papers": [
     "everett1957",
@@ -1615,10 +1615,10 @@
    "title": "Consciousness depends on a non-computable reduction of the quantum state caused by gravity.",
    "label": "Penrose: Gödelian non-computability & gravitational OR",
    "short": "Penrose: Gödel and gravity",
-   "summary": "Roger Penrose’s synthesis linking Gödel’s incompleteness theorem to non-computable quantum-gravity state reduction at timescale τ ≈ ℏ / E_G.",
+   "summary": "Roger Penrose’s synthesis linking Gödel’s incompleteness theorem to non-computable quantum-gravity state reduction at timescale \\(\\tau \\approx \\hbar / E_G\\).",
    "status": "claimed",
    "category": "positions",
-   "known": "Penrose’s stance is uniquely falsifiable among physicists’ consciousness proposals because its physics core—Diósi–Penrose objective reduction at τ_OR ≈ ℏ / E_G—predicts spontaneous radiation and interference loss testable in underground and optomechanical laboratories.\n\nSeparating his logical thesis (Gödel–Penrose), his gravitational collapse mechanism (Diósi–Penrose), and its neural implementation (Orch OR) allows each link in the chain to be mathematically audited on its own merits.",
+   "known": "Penrose’s stance is uniquely falsifiable among physicists’ consciousness proposals because its physics core—Diósi–Penrose objective reduction at \\(\\tau_{\\mathrm{OR}} \\approx \\hbar / E_G\\)—predicts spontaneous radiation and interference loss testable in underground and optomechanical laboratories.\n\nSeparating his logical thesis (Gödel–Penrose), his gravitational collapse mechanism (Diósi–Penrose), and its neural implementation (Orch OR) allows each link in the chain to be mathematically audited on its own merits.",
    "unknown": "Do mathematical non-computability and gravitational self-energy collapse stand or fall independently? If the parameter-free Diósi–Penrose collapse scale is ruled out experimentally, what survives of Penrose’s broader non-computability thesis?",
    "papers": [
     "penrose1989",
@@ -1651,7 +1651,7 @@
    "summary": "David Bohm’s deterministic quantum-potential formulation and his later implicate-order framework treating mind and matter as projections of an undivided whole.",
    "status": "claimed",
    "category": "positions",
-   "known": "Writing ψ = R exp(iS/ℏ) in the Schrödinger equation yields a modified Hamilton–Jacobi equation where Q depends on the *form* (curvature) of R rather than its amplitude—meaning Q does not necessarily fall off with distance. Bohm and Basil Hiley termed this ‘active information’, suggesting it provides a physical prototype for how subtle mental information could guide physical energy without violating conservation laws.\n\nBecause standard Bohmian mechanics reproduces all quantum statistical predictions exactly when initialized in quantum equilibrium |ψ|², any empirical distinction from standard QM requires either quantum non-equilibrium or an explicit dynamical extension.",
+   "known": "Writing \\(\\psi = R \\exp(iS/\\hbar)\\) in the Schrödinger equation yields a modified Hamilton–Jacobi equation where \\(Q\\) depends on the *form* (curvature) of \\(R\\) rather than its amplitude—meaning \\(Q\\) does not necessarily fall off with distance. Bohm and Basil Hiley termed this ‘active information’, suggesting it provides a physical prototype for how subtle mental information could guide physical energy without violating conservation laws.\n\nBecause standard Bohmian mechanics reproduces all quantum statistical predictions exactly when initialized in quantum equilibrium \\(|\\psi|^2\\), any empirical distinction from standard QM requires either quantum non-equilibrium or an explicit dynamical extension.",
    "unknown": "Does Bohm’s quantum potential provide a rigorous mathematical bridge for ‘active information’ without modifying quantum statistics? Could quantum non-equilibrium states in Bohmian mechanics ever produce testable deviations from standard quantum statistics?",
    "papers": [
     "bohm1952",
@@ -1680,8 +1680,8 @@
    "summary": "The Pusey–Barrett–Rudolph theorem proving that under preparation independence, distinct quantum states cannot represent overlapping epistemic distributions over underlying ontic states.",
    "status": "established",
    "category": "nogo",
-   "known": "In ψ-epistemic models, the quantum state represents only an observer’s incomplete knowledge of an underlying classical reality, which would dissolve collapse into ordinary Bayesian updating. PBR constructs an entangled measurement on two copies prepared in {|0⟩, |+⟩} such that every outcome has zero probability for one of the four preparations, yielding a contradiction if their ontic distributions overlap.\n\nFor consciousness theories, PBR shows that treating |ψ⟩ purely as subjective mental information requires either abandoning preparation independence or adopting a neo-Copenhagen/QBist anti-realist framework.",
-   "unknown": "What ontic constraints does PBR impose on epistemic or observer-centered models of the wavefunction? What remains of epistemic or mind-centered interpretations of |ψ⟩ once the PBR constraint is imposed?",
+   "known": "In \\(\\psi\\)-epistemic models, the quantum state represents only an observer’s incomplete knowledge of an underlying classical reality, which would dissolve collapse into ordinary Bayesian updating. PBR constructs an entangled measurement on two copies prepared in \\({|0\\rangle\\), \\(|+\\rangle\\)} such that every outcome has zero probability for one of the four preparations, yielding a contradiction if their ontic distributions overlap.\n\nFor consciousness theories, PBR shows that treating \\(|\\psi\\rangle\\) purely as subjective mental information requires either abandoning preparation independence or adopting a neo-Copenhagen/QBist anti-realist framework.",
+   "unknown": "What ontic constraints does PBR impose on epistemic or observer-centered models of the wavefunction? What remains of epistemic or mind-centered interpretations of \\(|\\psi\\rangle\\) once the PBR constraint is imposed?",
    "papers": [
     "harrigan2010",
     "pbr2012",
@@ -1707,7 +1707,7 @@
    "summary": "EPR non-separability, Bell inequality violations, and Kochen–Specker contextuality ruling out local non-contextual hidden variables.",
    "status": "established",
    "category": "nogo",
-   "known": "The EPR paradox highlighted that entangled subsystems share a joint state without independent local states. Bell’s CHSH inequality turns this into an experimental test (|S| ≤ 2 classically, up to 2√2 quantumly), repeatedly violated in loophole-free experiments.\n\nBoth non-separability (often invoked for the unity of consciousness) and contextuality (invoked in quantum cognition) have strict mathematical witnesses that separate them from classical correlation.",
+   "known": "The EPR paradox highlighted that entangled subsystems share a joint state without independent local states. Bell’s CHSH inequality turns this into an experimental test (\\(|S| \\le 2\\) classically, up to \\(2\\sqrt{2}\\) quantumly), repeatedly violated in loophole-free experiments.\n\nBoth non-separability (often invoked for the unity of consciousness) and contextuality (invoked in quantum cognition) have strict mathematical witnesses that separate them from classical correlation.",
    "unknown": "Which operational witnesses separate genuine quantum nonlocality and contextuality from classical correlations? How can contextuality in behavioral or neural statistics be distinguished from classical signaling or disturbance?",
    "papers": [
     "epr1935",
@@ -1740,7 +1740,7 @@
    "summary": "Generalized measurements via Positive Operator-Valued Measures and Omnès / Gell-Mann–Hartle consistent histories for closed quantum systems.",
    "status": "partial",
    "category": "nogo",
-   "known": "A POVM is a set of positive semidefinite operators {E_m} summing to the identity, with outcome probabilities Tr(ρ E_m). By Naimark’s dilation theorem, every POVM arises from a projective measurement on a larger Hilbert space.\n\nDecoherent histories define a decoherence functional D(α, α′) = Tr(C_α ρ C_α′†). When off-diagonal elements vanish, histories obey classical probability sum rules without invoking an external observer—though multiple incompatible consistent frameworks can coexist.",
+   "known": "A POVM is a set of positive semidefinite operators \\(\\{E_m\\}\\) summing to the identity, with outcome probabilities \\(\\operatorname{Tr}(\\rho E_m)\\). By Naimark’s dilation theorem, every POVM arises from a projective measurement on a larger Hilbert space.\n\nDecoherent histories define a decoherence functional \\(D(\\alpha, \\alpha') = \\operatorname{Tr}(C_\\alpha \\rho C_\\alpha'^\\dagger)\\). When off-diagonal elements vanish, histories obey classical probability sum rules without invoking an external observer—though multiple incompatible consistent frameworks can coexist.",
    "unknown": "Do decoherence functionals and generalized measurements eliminate the need for an external observer? Does the existence of multiple incompatible consistent history sets reintroduce a role for the observer?",
    "papers": [
     "griffiths1984",
@@ -1767,7 +1767,7 @@
    "summary": "Proof that local operations or state reduction on one subsystem leave the reduced density matrix of a spacelike-separated subsystem invariant.",
    "status": "established",
    "category": "nogo",
-   "known": "Even if an observer at A collapses an entangled pair into a definite eigenstate, the ensemble statistics accessible at B are obtained by averaging over A’s outcomes, which reproduces the exact pre-measurement reduced state ρ_B.\n\nGisin’s theorem further proves that any deterministic nonlinear modification to the Schrödinger equation (as in naive consciousness-induced collapse models) generically enables superluminal signaling unless carefully balanced by stochastic noise.",
+   "known": "Even if an observer at A collapses an entangled pair into a definite eigenstate, the ensemble statistics accessible at \\(B\\) are obtained by averaging over A’s outcomes, which reproduces the exact pre-measurement reduced state \\(\\rho_B\\).\n\nGisin’s theorem further proves that any deterministic nonlinear modification to the Schrödinger equation (as in naive consciousness-induced collapse models) generically enables superluminal signaling unless carefully balanced by stochastic noise.",
    "unknown": "How does no-signaling restrict proposals for consciousness-induced collapse or nonlinear state updates? Can any observer-dependent collapse rule modify quantum probabilities without violating relativistic causality?",
    "papers": [
     "ghirardi1980",
@@ -1792,7 +1792,7 @@
    "summary": "Applying the Wootters–Zurek no-cloning theorem to localized quantum conscious states, prohibiting lossless copying while permitting destructive teleportation.",
    "status": "partial",
    "category": "nogo",
-   "known": "If an individual conscious state is encoded in a localized, unknown quantum state |ψ_mind⟩ rather than a purely classical bit-string, then No-Cloning mathematically prohibits creating an exact duplicate while preserving the original.\n\nQuantum teleportation transfers |ψ_mind⟩ to another substrate only by performing a Bell measurement that destroys the original state—making copying impossible and state transfer strictly destructive.",
+   "known": "If an individual conscious state is encoded in a localized, unknown quantum state \\(|\\psi_{\\mathrm{mind}}\\rangle\\) rather than a purely classical bit-string, then No-Cloning mathematically prohibits creating an exact duplicate while preserving the original.\n\nQuantum teleportation transfers \\(|\\psi_{\\mathrm{mind}}\\rangle\\) to another substrate only by performing a Bell measurement that destroys the original state—making copying impossible and state transfer strictly destructive.",
    "unknown": "If a conscious state is an unknown quantum state, what does linearity imply for mind uploading and privacy? Does quantum no-cloning provide a physical basis for the irreducible first-person privacy of conscious experience?",
    "papers": [
     "wootters1982",
@@ -1821,7 +1821,7 @@
    "summary": "Tracing out environmental modes via Lindblad and Caldeira–Leggett master equations to derive off-diagonal suppression of the reduced density matrix.",
    "status": "established",
    "category": "decoherence",
-   "known": "In a minimal spin-boson or collisional model, the off-diagonal element decays as ⟨E_i(t)|E_j(t)⟩ ~ exp(−t/τ_D). For a macroscopic dust grain in air or thermal radiation, τ_D is far shorter than any dynamical timescale.\n\nCrucially, decoherence alone produces an improper mixture rather than a single definite outcome; it explains the disappearance of local interference without resolving why one specific outcome is experienced.",
+   "known": "In a minimal spin-boson or collisional model, the off-diagonal element decays as \\(\\langle E_i(t)|E_j(t)\\rangle \\sim \\exp(-t/\\tau_D)\\). For a macroscopic dust grain in air or thermal radiation, \\(\\tau_D\\) is far shorter than any dynamical timescale.\n\nCrucially, decoherence alone produces an improper mixture rather than a single definite outcome; it explains the disappearance of local interference without resolving why one specific outcome is experienced.",
    "unknown": "What does decoherence solve regarding apparent collapse, and what part of the measurement problem remains? Why does diagonalization of the reduced density matrix not by itself explain the occurrence of a single definite event?",
    "papers": [
     "zeh1970",
@@ -1850,7 +1850,7 @@
    "summary": "Zurek’s environment-induced superselection of robust pointer states and redundant proliferation of classical information across environmental fragments.",
    "status": "partial",
    "category": "decoherence",
-   "known": "Zurek’s predictability sieve selects states whose von Neumann entropy grows slowest under environmental coupling. Because photons and air molecules scatter repeatedly off macroscopic objects, many disjoint fragments of the environment each carry nearly the full classical information H(S) about the pointer state.\n\nIndependent observers intercepting different photon fragments therefore obtain matching records without disturbing the object—explaining intersubjective classical objectivity within unitary quantum mechanics.",
+   "known": "Zurek’s predictability sieve selects states whose von Neumann entropy grows slowest under environmental coupling. Because photons and air molecules scatter repeatedly off macroscopic objects, many disjoint fragments of the environment each carry nearly the full classical information \\(H(S)\\) about the pointer state.\n\nIndependent observers intercepting different photon fragments therefore obtain matching records without disturbing the object—explaining intersubjective classical objectivity within unitary quantum mechanics.",
    "unknown": "How does redundant environmental encoding explain why independent observers agree on a single classical world? Does Quantum Darwinism presuppose a preferred tensor-product factorization into system and environment?",
    "papers": [
     "zurek1981",
@@ -1916,7 +1916,7 @@
     "tegmark2000",
     "hagan2002"
    ],
-   "evidence": "“We find that the decoherence timescales ~10⁻¹³–10⁻²⁰ seconds are typically much shorter than the relevant dynamical timescales (~0.001-0.1 seconds), both for regular neuron firing and for kink-like polarization excitations in microtubules.” (Tegmark, 2000, abstract)",
+   "evidence": "“We find that the decoherence timescales \\(\\sim10^{-13}\\text{–}10^{-20}\\) seconds are typically much shorter than the relevant dynamical timescales (\\(\\sim0.001\\)–\\(0.1\\) seconds), both for regular neuron firing and for kink-like polarization excitations in microtubules.” (Tegmark, 2000, abstract)",
    "related": [
     "spin-mechanisms",
     "microtubule-physics",
@@ -1938,7 +1938,7 @@
    "summary": "Symmetry-protected subspaces, zero-quadrupole nuclear spins, and dynamical decoupling mechanisms that resist collective environmental noise.",
    "status": "established",
    "category": "decoherence",
-   "known": "When environmental noise couples symmetrically to multiple qubits (collective dephasing), singlet and symmetric states form protected subspaces where relative phases are immune to noise. Similarly, spin-1/2 nuclei have zero electric quadrupole moment (Q = 0), decoupling them from fluctuating local electric field gradients.\n\nWhether biological molecules naturally realize approximate DFSs long enough to influence biochemical kinetics is a precise, calculable question in open-system physics.",
+   "known": "When environmental noise couples symmetrically to multiple qubits (collective dephasing), singlet and symmetric states form protected subspaces where relative phases are immune to noise. Similarly, spin-\\(1/2\\) nuclei have zero electric quadrupole moment (\\(Q = 0\\)), decoupling them from fluctuating local electric field gradients.\n\nWhether biological molecules naturally realize approximate DFSs long enough to influence biochemical kinetics is a precise, calculable question in open-system physics.",
    "unknown": "Can naturally occurring symmetries in biological molecules sustain protected quantum subspaces at physiological temperature? How sensitive are molecular decoherence-free subspaces to realistic thermal asymmetries and rotational diffusion?",
    "papers": [
     "zanardi1997",
@@ -1964,7 +1964,7 @@
    "summary": "Stochastic modifications of unitary evolution with collapse rate and localization length parameters, yielding falsifiable predictions for spontaneous radiation and heating.",
    "status": "claimed",
    "category": "collapse",
-   "known": "Because localization narrows wavepackets in position space, the uncertainty principle increases mean kinetic energy, causing tiny spontaneous heating and electromagnetic radiation from charged particles.\n\nUnderground germanium detectors (Majorana, Gran Sasso), cantilever force sensors, and cold-atom interferometers have ruled out large swaths of the (λ, r_C) plane, steadily tightening the remaining viable parameter window.",
+   "known": "Because localization narrows wavepackets in position space, the uncertainty principle increases mean kinetic energy, causing tiny spontaneous heating and electromagnetic radiation from charged particles.\n\nUnderground germanium detectors (Majorana, Gran Sasso), cantilever force sensors, and cold-atom interferometers have ruled out large swaths of the (\\(\\lambda, r_C\\)) plane, steadily tightening the remaining viable parameter window.",
    "unknown": "Which regions of GRW and CSL parameter space remain open under current underground and interferometric bounds? Can relativistic, energy-conserving (dissipative) extensions of CSL evade current spontaneous-radiation bounds?",
    "papers": [
     "ghirardi1986",
@@ -1992,7 +1992,7 @@
    "summary": "Canonical quantization of a hypothetical consciousness or collapse scalar field coupled to axial spin densities, bounded by Eöt-Wash fifth-force and astrophysical constraints.",
    "status": "open",
    "category": "collapse",
-   "known": "If a hypothetical field Φ_C couples dynamically to matter (for example via an axial-vector or Yukawa interaction L_int = g_C Φ_C ψ̄ iγ⁵ ψ), exchange of virtual Φ_C quanta mediates a long-range spin-dependent fifth force.\n\nPrecision torsion-pendulum experiments (such as Eöt-Wash) and astrophysical cooling bounds (red giants, SN 1987A) severely constrain the dimensionless coupling constant (e.g., g_C ≲ 10⁻²⁴ for ultralight scalars), allowing quantitative calculation of any induced spin phase shift inside a biological coherence window.",
+   "known": "If a hypothetical field \\(\\Phi_C\\) couples dynamically to matter (for example via an axial-vector or Yukawa interaction \\(L_{\\mathrm{int}}=g_C\\,\\Phi_C\\,\\bar\\psi\\,i\\gamma^5\\psi\\)), exchange of virtual \\(\\Phi_C\\) quanta mediates a long-range spin-dependent fifth force.\n\nPrecision torsion-pendulum experiments (such as Eöt-Wash) and astrophysical cooling bounds (red giants, SN 1987A) severely constrain the dimensionless coupling constant (e.g., \\(g_C\\lesssim10^{-24}\\) for ultralight scalars), allowing quantitative calculation of any induced spin phase shift inside a biological coherence window.",
    "unknown": "Can a gauge-consistent interaction Lagrangian couple a new field to neural spins without violating fifth-force bounds? At coupling strengths permitted by fifth-force and astrophysical bounds, can a new field produce any measurable phase shift in neural spins?",
    "papers": [
     "moody1984",
@@ -2000,7 +2000,7 @@
     "heckel2008",
     "terrano2015"
    ],
-   "evidence": "“We used a torsion pendulum containing ≈ 10²³ polarized electrons to search new interactions that couple to electron spin.” (Heckel, 2008, abstract)",
+   "evidence": "“We used a torsion pendulum containing \\(\\approx 10^{23}\\) polarized electrons to search new interactions that couple to electron spin.” (Heckel, 2008, abstract)",
    "related": [
     "collapse-theories"
    ],
@@ -2016,11 +2016,11 @@
    "title": "Gravity makes a superposition of different mass distributions collapse in a time set by its gravitational self-energy.",
    "label": "Diósi–Penrose gravitational objective reduction",
    "short": "Diósi–Penrose collapse",
-   "summary": "The hypothesis that superpositions of distinct mass distributions create ill-defined spacetime geometries that decay on timescale τ ≈ ℏ / E_G.",
+   "summary": "The hypothesis that superpositions of distinct mass distributions create ill-defined spacetime geometries that decay on timescale \\(\\tau \\approx \\hbar / E_G\\).",
    "status": "claimed",
    "category": "collapse",
-   "known": "Penrose motivated E_G from the impossibility of defining a single global timelike Killing vector across superposed curved spacetimes. Because E_G diverges for point masses, the model requires a spatial cutoff R_0 (often taken near the nuclear or atomic radius).\n\nIn 2021, the Gran Sasso underground germanium experiment ruled out the parameter-free Diósi–Penrose model with nuclear-scale cutoff R_0, pushing any surviving version to much larger cutoffs (R_0 ≳ 10⁻¹⁰ m) or non-Markovian/dissipative variants.",
-   "unknown": "How do gravitational self-energy estimates and underground X-ray emission limits constrain the Diósi–Penrose model? Does a consistent quantum-gravity derivation of E_G determine the cutoff scale R_0 from first principles?",
+   "known": "Penrose motivated \\(E_G\\) from the impossibility of defining a single global timelike Killing vector across superposed curved spacetimes. Because \\(E_G\\) diverges for point masses, the model requires a spatial cutoff \\(R_0\\) (often taken near the nuclear or atomic radius).\n\nIn 2021, the Gran Sasso underground germanium experiment ruled out the parameter-free Diósi–Penrose model with nuclear-scale cutoff \\(R_0\\), pushing any surviving version to much larger cutoffs (\\(R_0\\gtrsim10^{-10}\\ \\mathrm m\\)) or non-Markovian/dissipative variants.",
+   "unknown": "How do gravitational self-energy estimates and underground X-ray emission limits constrain the Diósi–Penrose model? Does a consistent quantum-gravity derivation of \\(E_G\\) determine the cutoff scale \\(R_0\\) from first principles?",
    "papers": [
     "diosi1987",
     "penrose1996",
@@ -2048,7 +2048,7 @@
    "summary": "The Penrose–Lucas argument that mathematical insight transcends Turing computation, alongside the Feferman–Putnam soundness critique.",
    "status": "partial",
    "category": "collapse",
-   "known": "Logicians—including Solomon Feferman, Hilary Putnam, and Stewart Shapiro—pointed out that recognizing G(F) as true requires first knowing that F itself is consistent (or sound). If the human mind’s underlying formal system F is extraordinarily complex, we may be unable to survey F or prove its consistency without stepping outside it.\n\nThe argument therefore reduces to a conditional theorem: if human mathematical belief is sound and we can know the exact formal specification of our own reasoning algorithm, then it cannot be captured by a single consistent formal system.",
+   "known": "Logicians—including Solomon Feferman, Hilary Putnam, and Stewart Shapiro—pointed out that recognizing \\(G(F)\\) as true requires first knowing that \\(F\\) itself is consistent (or sound). If the human mind’s underlying formal system \\(F\\) is extraordinarily complex, we may be unable to survey \\(F\\) or prove its consistency without stepping outside it.\n\nThe argument therefore reduces to a conditional theorem: if human mathematical belief is sound and we can know the exact formal specification of our own reasoning algorithm, then it cannot be captured by a single consistent formal system.",
    "unknown": "Does Gödel’s theorem establish non-computable physics in human understanding, or rely on an unprovable soundness assumption? Even if mathematical insight were non-algorithmic, why would gravitational objective reduction provide non-computable rather than merely stochastic dynamics?",
    "papers": [
     "godel1931",
@@ -2080,7 +2080,7 @@
    "summary": "The Penrose–Hameroff proposal coupling gravitational objective reduction to coherent quantum states in neuronal microtubules.",
    "status": "claimed",
    "category": "collapse",
-   "known": "Orch OR couples a specific quantum-gravity collapse mechanism (τ_OR ≈ ℏ / E_G ≈ 25 ms, requiring E_G ~ 10⁻¹³ eV across ~10⁹–10¹¹ tubulin dimers) to a biological substrate (microtubule dipolar or optical states) and an anesthetic binding site.\n\nThe proposal faces dual quantitative hurdles: sustaining coherence against 310 K thermal decoherence long enough to reach τ_OR, and surviving underground X-ray constraints on Diósi–Penrose collapse cutoffs.",
+   "known": "Orch OR couples a specific quantum-gravity collapse mechanism (\\(\\tau_{\\mathrm{OR}} \\approx \\hbar / E_G \\approx 25\\) ms, requiring \\(E_G \\sim 10^{-13}\\) eV across \\(\\sim10^9\\text{–}10^{11}\\) tubulin dimers) to a biological substrate (microtubule dipolar or optical states) and an anesthetic binding site.\n\nThe proposal faces dual quantitative hurdles: sustaining coherence against \\(310\\ \\mathrm K\\) thermal decoherence long enough to reach \\(\\tau_{\\mathrm{OR}}\\), and surviving underground X-ray constraints on Diósi–Penrose collapse cutoffs.",
    "unknown": "Can Orch OR produce quantitative, falsifiable predictions that survive both collapse-radiation and biophysical bounds? What experiment could simultaneously test both microtubule quantum coherence and gravitational state reduction rather than classical anesthetic binding?",
    "papers": [
     "hameroff1996",
@@ -2113,8 +2113,8 @@
    "summary": "Experimentally investigated quantum effects in biology—exciton transport, radical-pair spin chemistry, and tunneling—and why they do not automatically scale to consciousness.",
    "status": "partial",
    "category": "brain",
-   "known": "In radical-pair magnetoreception, singlet–triplet interconversion driven by hyperfine coupling and the Earth’s ~50 μT magnetic field alters chemical reaction yields on microsecond timescales. In photosynthesis, vibronic coupling assists picosecond energy transfer.\n\nThese systems demonstrate that warm, wet biology is not universally classical—but each operates over nanometer distances and short timescales, far removed from macroscopic brain-wide entanglement.",
-   "unknown": "What physical parameters allow nontrivial quantum effects to survive in specific biomolecular complexes? What physical features allow spin chemistry to survive microseconds at 310 K where charge superpositions decohere in femtoseconds?",
+   "known": "In radical-pair magnetoreception, singlet–triplet interconversion driven by hyperfine coupling and the Earth’s \\(\\sim50\\ \\mu\\mathrm T\\) magnetic field alters chemical reaction yields on microsecond timescales. In photosynthesis, vibronic coupling assists picosecond energy transfer.\n\nThese systems demonstrate that warm, wet biology is not universally classical—but each operates over nanometer distances and short timescales, far removed from macroscopic brain-wide entanglement.",
+   "unknown": "What physical parameters allow nontrivial quantum effects to survive in specific biomolecular complexes? What physical features allow spin chemistry to survive microseconds at \\(310\\ \\mathrm K\\) where charge superpositions decohere in femtoseconds?",
    "papers": [
     "ritz2000",
     "engel2007",
@@ -2170,11 +2170,11 @@
    "title": "Phosphorus nuclear spins in calcium phosphate clusters store quantum information in the brain.",
    "label": "Nuclear spin & Posner molecule proposals",
    "short": "Posner nuclear spins",
-   "summary": "Matthew Fisher’s proposal of long-lived ³¹P nuclear-spin qubits (I = 1/2, Q = 0) in calcium-phosphate Posner clusters and radical-pair spin models in neural chemistry.",
+   "summary": "Matthew Fisher’s proposal of long-lived \\({}^{31}\\mathrm{P}\\) nuclear-spin qubits (\\(I=1/2\\), \\(Q = 0\\)) in calcium-phosphate Posner clusters and radical-pair spin models in neural chemistry.",
    "status": "claimed",
    "category": "brain",
-   "known": "Because spin-1/2 nuclei have Q = 0, they do not couple to fluctuating electric field gradients in water, leaving only weak magnetic dipolar interactions. Fisher’s mechanism requires pyrophosphate hydrolysis to generate singlet-entangled ³¹P pairs that assemble into Posner clusters and remain protected during transport.\n\nSubsequent calculations revised the estimates downward: Player and Hore derived an upper bound of 37 minutes on the entanglement lifetime and argued that the true value is much shorter, and Agarwal et al. found decay within a second between separate Posner molecules. This is still far longer than charge decoherence, but it requires stringent tests of Posner stability and chemical spin-selectivity in vivo.",
-   "unknown": "What are the true relaxation times and chemical binding selectivities of nuclear spins in Posner clusters? Do Ca₉(PO₄)₆ Posner clusters form stably under physiological pH and ionic concentrations, and do their binding kinetics actually depend on nuclear spin state?",
+   "known": "Because spin-\\(1/2\\) nuclei have \\(Q = 0\\), they do not couple to fluctuating electric field gradients in water, leaving only weak magnetic dipolar interactions. Fisher’s mechanism requires pyrophosphate hydrolysis to generate singlet-entangled \\({}^{31}\\mathrm{P}\\) pairs that assemble into Posner clusters and remain protected during transport.\n\nSubsequent calculations revised the estimates downward: Player and Hore derived an upper bound of 37 minutes on the entanglement lifetime and argued that the true value is much shorter, and Agarwal et al. found decay within a second between separate Posner molecules. This is still far longer than charge decoherence, but it requires stringent tests of Posner stability and chemical spin-selectivity in vivo.",
+   "unknown": "What are the true relaxation times and chemical binding selectivities of nuclear spins in Posner clusters? Do \\(\\mathrm{Ca_9(PO_4)_6}\\) Posner clusters form stably under physiological pH and ionic concentrations, and do their binding kinetics actually depend on nuclear spin state?",
    "papers": [
     "fisher2015",
     "player2018",
@@ -2203,7 +2203,7 @@
    "summary": "The Ricciardi–Umezawa and Vitiello program applying spontaneous symmetry breaking, Nambu–Goldstone dipole modes, and dissipative QFT to cortical water and memory.",
    "status": "claimed",
    "category": "brain",
-   "known": "In Umezawa’s many-body QFT framework, long-term memory is encoded as unitarily inequivalent vacuum states labeled by a macroscopic order parameter, while Vitiello’s dissipative QFT doubles the degrees of freedom to model open-system thermodynamics and irreversible memory.\n\nPhysicists debate whether thermal fluctuations at 310 K destroy the dipolar order parameter and whether the formalism makes any prediction that differs from classical dielectric electrodynamics.",
+   "known": "In Umezawa’s many-body QFT framework, long-term memory is encoded as unitarily inequivalent vacuum states labeled by a macroscopic order parameter, while Vitiello’s dissipative QFT doubles the degrees of freedom to model open-system thermodynamics and irreversible memory.\n\nPhysicists debate whether thermal fluctuations at \\(310\\ \\mathrm K\\) destroy the dipolar order parameter and whether the formalism makes any prediction that differs from classical dielectric electrodynamics.",
    "unknown": "Do macroscopic dipole-wave condensates survive thermal fluctuations and yield distinct predictions beyond classical electrodynamics? Does Quantum Brain Dynamics yield a falsifiable physical signature that cannot be reproduced by classical Maxwell electrodynamics in polarizable media?",
    "papers": [
     "ricciardi1967",
@@ -2230,7 +2230,7 @@
    "summary": "Distinguishing genuine quantum coherence and non-separability from classical phase synchronization and electromagnetic correlations in neural tissue.",
    "status": "open",
    "category": "brain",
-   "known": "In quantum information theory, certifying entanglement requires measuring an entanglement witness W such that Tr(W ρ_sep) ≥ 0 for all separable states while Tr(W ρ) < 0, or violating a Bell or Leggett–Garg temporal inequality.\n\nRecent proposals use MRI spin-echo sequences to probe whether proton spins in brain water exhibit nonclassical correlations mediated by an unknown quantum subsystem—an approach requiring extreme care to exclude classical dipolar and hydrodynamic artifacts.",
+   "known": "In quantum information theory, certifying entanglement requires measuring an entanglement witness W such that \\(\\operatorname{Tr}(W \\rho_{\\mathrm{sep}}) \\ge 0\\) for all separable states while \\(\\operatorname{Tr}(W \\rho) < 0\\), or violating a Bell or Leggett–Garg temporal inequality.\n\nRecent proposals use MRI spin-echo sequences to probe whether proton spins in brain water exhibit nonclassical correlations mediated by an unknown quantum subsystem—an approach requiring extreme care to exclude classical dipolar and hydrodynamic artifacts.",
    "unknown": "What operational witness could certify quantum entanglement inside biological tissue without classical loopholes? What is the minimal experimental protocol that could certify genuine quantum entanglement in living neural tissue?",
    "papers": [
     "leggett1985",
@@ -2255,7 +2255,7 @@
    "summary": "Isotope-effect experiments (e.g., lithium and xenon nuclear spin tests), anesthetic perturbations of optical states, and underground collapse-radiation searches.",
    "status": "claimed",
    "category": "brain",
-   "known": "Isotope substitution is an exceptionally clean physical probe: isotopes share identical electronic structure and nearly identical chemistry, differing primarily in mass and nuclear spin (I = 0 vs. I = 1/2, 3/2). Reported differences in xenon anesthetic potency or lithium effects—if replicated with tight mass/kinetic controls—would directly implicate nuclear spin physics.\n\nParallel underground experiments constrain objective collapse models independently of biology.",
+   "known": "Isotope substitution is an exceptionally clean physical probe: isotopes share identical electronic structure and nearly identical chemistry, differing primarily in mass and nuclear spin (\\(I=0\\) vs. \\(I=1/2\\), \\(3/2\\)). Reported differences in xenon anesthetic potency or lithium effects—if replicated with tight mass/kinetic controls—would directly implicate nuclear spin physics.\n\nParallel underground experiments constrain objective collapse models independently of biology.",
    "unknown": "Which controlled physical interventions can decisively rule in or rule out specific quantum brain mechanisms? Which single precision experiment today offers the sharpest decisive test between classical biophysics and a specific quantum brain proposal?",
    "papers": [
     "sechzer1986",
@@ -2280,13 +2280,13 @@
   {
    "id": "quantum-iit",
    "title": "Integrated information can be defined for quantum systems.",
-   "label": "Quantum Integrated Information (Φ_Q)",
+   "label": "Quantum Integrated Information (\\(\\Phi_Q\\))",
    "short": "Quantum IIT",
    "summary": "Extending Integrated Information Theory to quantum systems via density operators, minimum information partitions, trace distance, and quantum discord.",
    "status": "claimed",
    "category": "models",
-   "known": "For a quantum system partitioned into A and B, integrated information Φ_Q measures the distance (e.g., trace distance, Bures distance, or relative entropy) between the actual quantum state or channel E(ρ) and its factorized product across the Minimum Information Partition (MIP).\n\nUnlike classical IIT, quantum IIT naturally incorporates basis-independent unitary invariants and entanglement, allowing one to test whether Φ_Q or quantum discord can rigorously define the boundary of an individuated conscious system.",
-   "unknown": "Does a quantum formulation of Φ resolve classical boundary individuation and basis-dependence problems? Does a basis-independent quantum formulation of Φ eliminate the arbitrariness of state-space coarse-graining in classical IIT?",
+   "known": "For a quantum system partitioned into \\(A\\) and \\(B\\), integrated information \\(\\Phi_Q\\) measures the distance (e.g., trace distance, Bures distance, or relative entropy) between the actual quantum state or channel \\(E(\\rho)\\) and its factorized product across the Minimum Information Partition (MIP).\n\nUnlike classical IIT, quantum IIT naturally incorporates basis-independent unitary invariants and entanglement, allowing one to test whether \\(\\Phi_Q\\) or quantum discord can rigorously define the boundary of an individuated conscious system.",
+   "unknown": "Does a quantum formulation of \\(\\Phi\\) resolve classical boundary individuation and basis-dependence problems? Does a basis-independent quantum formulation of \\(\\Phi\\) eliminate the arbitrariness of state-space coarse-graining in classical IIT?",
    "papers": [
     "tononi2004",
     "zanardi2018",
@@ -2322,7 +2322,7 @@
     "schrodinger1935",
     "coffman2000"
    ],
-   "evidence": "“We show that there is a trade-off between A's entanglement with B and its entanglement with C.” (Coffman, 2000, abstract)",
+   "evidence": "“We show that there is a trade-off between A's entanglement with \\(B\\) and its entanglement with \\(C\\).” (Coffman, 2000, abstract)",
    "related": [
     "quantum-iit",
     "quantum-information"
@@ -2342,7 +2342,7 @@
    "summary": "Modeling perception, coarse-graining, and observer-environment coupling using completely positive trace-preserving (CPTP) maps and Kraus operators.",
    "status": "established",
    "category": "models",
-   "known": "In both standard decoherence and filter-theory models of consciousness, a local observer does not access the full global Hilbert space, but rather a reduced or filtered state ρ_i = F_i(ρ_global) produced by a quantum channel.\n\nData-processing inequalities and Holevo’s bound strictly limit how much classical information can be extracted from a quantum state through any such channel.",
+   "known": "In both standard decoherence and filter-theory models of consciousness, a local observer does not access the full global Hilbert space, but rather a reduced or filtered state \\(\\rho_i = F_i(\\rho_{\\mathrm{global}})\\) produced by a quantum channel.\n\nData-processing inequalities and Holevo’s bound strictly limit how much classical information can be extracted from a quantum state through any such channel.",
    "unknown": "How do channel capacity and coarse-graining maps formalize the interface between physical states and local records? What mathematical constraints must a CPTP filter map satisfy to produce stable, classical-looking perceptual records?",
    "papers": [
     "kraus1971",
@@ -2368,7 +2368,7 @@
    "summary": "Replacing Kolmogorov Boolean event spaces with subspaces of a Hilbert space and the Born rule to model incompatible judgments.",
    "status": "partial",
    "category": "models",
-   "known": "When [P_A, P_B] ≠ 0, the quantum law of total probability acquires a cross-term 2 Re⟨ψ|P_A P_B (I−P_A)|ψ⟩ that violates classical additivity, offering a compact geometric account of conjunction and disjunction fallacies.\n\nBecause Hilbert-space models have continuous phase and rotation parameters, rigorous evaluation requires checking whether non-commutativity genuinely explains structure rather than merely adding free parameters.",
+   "known": "When \\([P_A, P_B] \\ne 0\\), the quantum law of total probability acquires a cross-term 2 \\(\\operatorname{Re}\\langle\\psi|P_A P_B (I-P_A)|\\psi\\rangle\\) that violates classical additivity, offering a compact geometric account of conjunction and disjunction fallacies.\n\nBecause Hilbert-space models have continuous phase and rotation parameters, rigorous evaluation requires checking whether non-commutativity genuinely explains structure rather than merely adding free parameters.",
    "unknown": "When does a non-commutative probability algebra outperform classical Bayesian models without overfitting? Which structural axioms of human judgment uniquely select a complex Hilbert space over a classical or generalized probabilistic theory?",
    "papers": [
     "luders1951",
@@ -2401,7 +2401,7 @@
    "summary": "Deriving parameter-free quantitative predictions—such as the Quantum Question (QQ) equality—from non-commuting projectors.",
    "status": "partial",
    "category": "models",
-   "known": "Wang and Busemeyer proved that for any pure or mixed state ρ and any pair of projectors P_A, P_B, the sum of order differences q = [P(A_y, B_n) + P(A_n, B_y)] − [P(B_y, A_n) + P(B_n, A_y)] is identically zero.\n\nBecause the QQ equality holds with zero free parameters, it provides a crisp mathematical falsification test for pure projective models—and its systematic violations motivate generalizing to POVMs or open-system cognitive dynamics.",
+   "known": "Wang and Busemeyer proved that for any pure or mixed state \\(\\rho\\) and any pair of projectors \\(P_A\\), \\(P_B\\), the sum of order differences \\(q = [P(A_y, B_n) + P(A_n, B_y)] - [P(B_y, A_n) + P(B_n, A_y)]\\) is identically zero.\n\nBecause the QQ equality holds with zero free parameters, it provides a crisp mathematical falsification test for pure projective models—and its systematic violations motivate generalizing to POVMs or open-system cognitive dynamics.",
    "unknown": "How reliably do parameter-free commutator identities hold across independent experimental datasets? When empirical data violate the exact QQ equality, do generalized POVM models retain stronger predictive constraints than classical Markov models?",
    "papers": [
     "wang2013",

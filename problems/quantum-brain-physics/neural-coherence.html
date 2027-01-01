@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -24,7 +25,7 @@
 <section id="problem"><h2>The problem</h2>
 <p class="lede">Distinguishing genuine quantum coherence and non-separability from classical phase synchronization and electromagnetic correlations in neural tissue.</p><p>Classical phase coherence (e.g., 40 Hz gamma synchrony) is fundamentally distinct from quantum coherence (off-diagonal density-matrix elements) and quantum entanglement (non-separability across subsystems).</p></section>
 <section id="known"><h2>What is known</h2>
-<p>In quantum information theory, certifying entanglement requires measuring an entanglement witness W such that Tr(W ρ_sep) ≥ 0 for all separable states while Tr(W ρ) &lt; 0, or violating a Bell or Leggett–Garg temporal inequality.</p>
+<p>In quantum information theory, certifying entanglement requires measuring an entanglement witness W such that \(\operatorname{Tr}(W \rho_{\mathrm{sep}}) \ge 0\) for all separable states while \(\operatorname{Tr}(W \rho) &lt; 0\), or violating a Bell or Leggett–Garg temporal inequality.</p>
 <p>Recent proposals use MRI spin-echo sequences to probe whether proton spins in brain water exhibit nonclassical correlations mediated by an unknown quantum subsystem—an approach requiring extreme care to exclude classical dipolar and hydrodynamic artifacts.</p>
 <blockquote>“there are doubts that today’s NMR signals can contain quantum correlations in general, and specifically in the brain environment.” (Kerskens, 2022, abstract)</blockquote>
 <h3>How it got here</h3>
@@ -63,7 +64,7 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Define the witnesses and inequalities</h3><span class=kind>Theory</span></div>
-<p>Define entanglement witnesses W, negativity N(ρ), and Leggett–Garg inequalities K_3 ≤ 1.</p>
+<p>Define entanglement witnesses W, negativity \(N(\rho)\), and Leggett–Garg inequalities \(K_3 \le 1\).</p>
 <div class="src">Start from: <a href="https://doi.org/10.1103/PhysRevLett.54.857" target="_blank" rel="noopener">Leggett–Garg inequality</a> (1985)</div>
 </li>
 <li>
@@ -73,7 +74,7 @@
 </li>
 <li>
 <div class="dhead"><h3>Contrast quantum coherence with phase locking</h3><span class=kind>Synthesis</span></div>
-<p>Contrast quantum coherence measures (l_1-norm, relative entropy of coherence) with classical phase-locking value.</p>
+<p>Contrast quantum coherence measures (\(\ell_1\)-norm, relative entropy of coherence) with classical phase-locking value.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1088/2399-6528/ac94be" target="_blank" rel="noopener">Non-classical brain signals</a> (2022)</div>
 </li>
 </ol>

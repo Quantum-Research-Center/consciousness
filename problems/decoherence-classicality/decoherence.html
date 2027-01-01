@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,9 +23,9 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">Tracing out environmental modes via Lindblad and Caldeira–Leggett master equations to derive off-diagonal suppression of the reduced density matrix.</p><p>Tracing out an environment entangled with a system suppresses the off-diagonal coherence terms ρ_ij (i ≠ j) exponentially on the decoherence timescale τ_D, often many orders of magnitude faster than thermal relaxation.</p></section>
+<p class="lede">Tracing out environmental modes via Lindblad and Caldeira–Leggett master equations to derive off-diagonal suppression of the reduced density matrix.</p><p>Tracing out an environment entangled with a system suppresses the off-diagonal coherence terms \(\rho_{ij}\) (\(i\ne j\)) exponentially on the decoherence timescale \(\tau_D\), often many orders of magnitude faster than thermal relaxation.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>In a minimal spin-boson or collisional model, the off-diagonal element decays as ⟨E_i(t)|E_j(t)⟩ ~ exp(−t/τ_D). For a macroscopic dust grain in air or thermal radiation, τ_D is far shorter than any dynamical timescale.</p>
+<p>In a minimal spin-boson or collisional model, the off-diagonal element decays as \(\langle E_i(t)|E_j(t)\rangle \sim \exp(-t/\tau_D)\). For a macroscopic dust grain in air or thermal radiation, \(\tau_D\) is far shorter than any dynamical timescale.</p>
 <p>Crucially, decoherence alone produces an improper mixture rather than a single definite outcome; it explains the disappearance of local interference without resolving why one specific outcome is experienced.</p>
 <h3>How it got here</h3>
 <p class="path"><span class="st st-claimed"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><rect x="-4.0" y="-4.0" width="8.0" height="8.0" transform="rotate(45)" style="fill:var(--bg);stroke:var(--accent)" stroke-width="1.6"/></svg> Claimed</span> <span class="arr">→</span> <span class="st st-established"><svg width="16" height="16" viewBox="-8 -8 16 16" aria-hidden="true"><circle r="5" style="fill:var(--ink)"/></svg> Established</span></p>
@@ -71,12 +72,12 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Derive the Lindblad master equation</h3><span class=kind>Theory</span></div>
-<p>Derive the Lindblad master equation dρ/dt = −(i/ℏ)[H, ρ] + ∑_k γ_k (L_k ρ L_k† − ½{L_k† L_k, ρ}).</p>
+<p>Derive the Lindblad master equation \(\frac{d\rho}{dt}=-\frac{i}{\hbar}[H,\rho]+\sum_k\gamma_k\left(L_k\rho L_k^\dagger-\tfrac12\{L_k^\dagger L_k,\rho\}\right)\).</p>
 <div class="src">Start from: <a href="https://doi.org/10.1007/BF01608499" target="_blank" rel="noopener">Generators of quantum semigroups</a> (1976)</div>
 </li>
 <li>
 <div class="dhead"><h3>Solve the pure-dephasing model</h3><span class=kind>Computation</span></div>
-<p>Solve the pure-dephasing spin-boson model and extract τ_D as a function of bath spectral density J(ω) and temperature T.</p>
+<p>Solve the pure-dephasing spin-boson model and extract \(\tau_D\) as a function of bath spectral density \(J(\omega)\) and temperature \(T\).</p>
 <div class="src">Start from: <a href="https://doi.org/10.1016/0378-4371(83)90013-4" target="_blank" rel="noopener">Quantum Brownian motion</a> (1983)</div>
 </li>
 <li>

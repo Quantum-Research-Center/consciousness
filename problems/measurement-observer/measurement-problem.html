@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="../style.css">
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/logo.css">
+<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script><script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>
 </head>
 <body>
 
@@ -22,9 +23,9 @@
 <nav class="toc" aria-label="On this page"><a href="#problem">The problem</a><a href="#known">What is known</a><a href="#open">What is open</a><a href="#directions">Research directions</a></nav>
 </header><main class="wrap page">
 <section id="problem"><h2>The problem</h2>
-<p class="lede">The formal antinomy between continuous unitary evolution and discontinuous projective state reduction.</p><p>The Dirac–von Neumann postulates specify two incompatible dynamics: continuous unitary evolution (iℏ ∂t|ψ⟩ = H|ψ⟩) for isolated systems, and discontinuous projective reduction (|ψ⟩ → P_k|ψ⟩ / ‖P_k|ψ⟩‖) with Born probabilities p_k = ⟨ψ|P_k|ψ⟩ upon measurement.</p></section>
+<p class="lede">The formal antinomy between continuous unitary evolution and discontinuous projective state reduction.</p><p>The Dirac–von Neumann postulates specify two incompatible dynamics: continuous unitary evolution (\(i\hbar\,\partial_t|\psi\rangle=H|\psi\rangle\)) for isolated systems, and discontinuous projective reduction (\(|\psi\rangle \to P_k|\psi\rangle / \|P_k|\psi\rangle\|\)) with Born probabilities \(p_k = \langle\psi|P_k|\psi\rangle\) upon measurement.</p></section>
 <section id="known"><h2>What is known</h2>
-<p>When a system in superposition α|0⟩ + β|1⟩ interacts unitarily with an apparatus initialized in |A_0⟩, linearity produces the entangled state α|0⟩|A_0⟩ + β|1⟩|A_1⟩ rather than a proper classical mixture. Tracing out the environment yields a reduced density matrix diagonal in the pointer basis, which matches ensemble statistics but does not by itself select a single outcome.</p>
+<p>When a system in superposition \(\alpha|0\rangle + \beta|1\rangle\) interacts unitarily with an apparatus initialized in \(|A_0\rangle\), linearity produces the entangled state \(\alpha|0\rangle|A_0\rangle + \beta|1\rangle|A_1\rangle\) rather than a proper classical mixture. Tracing out the environment yields a reduced density matrix diagonal in the pointer basis, which matches ensemble statistics but does not by itself select a single outcome.</p>
 <p>Formulating this precisely requires distinguishing improper mixtures (obtained by partial trace over an entangled pure state) from proper epistemic mixtures.</p>
 <h3>How it got here</h3>
 <ol class="traj">
@@ -62,7 +63,7 @@
 <ol class="dirs">
 <li>
 <div class="dhead"><h3>Derive the contradiction for a coupled apparatus</h3><span class=kind>Theory</span></div>
-<p>Derive the pre-measurement unitary U|k⟩|A_0⟩ = |k⟩|A_k⟩ and show why linearity forbids a unitary map to a single outcome.</p>
+<p>Derive the pre-measurement unitary \(U|k\rangle|A_0\rangle = |k\rangle|A_k\rangle\) and show why linearity forbids a unitary map to a single outcome.</p>
 <div class="src">Start from: <a href="https://doi.org/10.23943/princeton/9780691178561.001.0001" target="_blank" rel="noopener">Mathematical foundations</a> (1932)</div>
 </li>
 <li>
@@ -72,7 +73,7 @@
 </li>
 <li>
 <div class="dhead"><h3>Formalize Maudlin&#x27;s trilemma</h3><span class=kind>Theory</span></div>
-<p>Formalize Maudlin’s trilemma: completeness of |ψ⟩, strict linearity of evolution, and uniqueness of measurement outcomes.</p>
+<p>Formalize Maudlin’s trilemma: completeness of \(|\psi\rangle\), strict linearity of evolution, and uniqueness of measurement outcomes.</p>
 <div class="src">Start from: <a href="https://doi.org/10.1007/BF00763473" target="_blank" rel="noopener">Three measurement problems</a> (1995)</div>
 </li>
 </ol>

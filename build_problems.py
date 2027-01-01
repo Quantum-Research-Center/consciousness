@@ -6,10 +6,14 @@ trajectories.json, directions.json and fields.json, and refresh the data inside 
   problems/<branch>/<node-id>.html     problem, what is known, what is open, research directions
   research/...                         redirects from the addresses used before December 2026
 
+Maths in the JSON files is TeX between \\( and \\), set by MathJax on every page; plain() gives its text form for
+<title>. The build stops at maths outside TeX.
+
 Run from the repository root:  python3 build_problems.py
 """
 import html
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -66,8 +70,43 @@ STAGES = {
 }
 
 
+SIGNS = {"eta": "η", "pi": "π", "varepsilon": "ε", "psi": "ψ", "Psi": "Ψ", "phi": "φ", "Phi": "Φ", "rho": "ρ",
+         "sigma": "σ", "tau": "τ", "lambda": "λ", "mu": "μ", "kappa": "κ", "alpha": "α", "beta": "β", "hbar": "ℏ",
+         "ell": "ℓ", "le": "≤", "ge": "≥", "ne": "≠", "approx": "≈", "sim": "~", "times": "×", "cdot": "·", "pm": "±",
+         "otimes": "⊗", "to": "→", "langle": "⟨", "rangle": "⟩", "dagger": "†", "infty": "∞"}
+TEX = re.compile(r"\\\(.*?\\\)")
+# What must not stand outside TeX: mathematical symbols, Greek letters, raised and lowered digits, fractions, single-letter variables.
+BARE = re.compile(r"[√∑∏∫∇⊗⊕≤≥≠≈∈∞∂†±×°ℏħΑ-ω²³¹⁰-₟⟨⟩‖^]|[<>]=|->|\$|\b\d/\d|(?<![\w’'.-])[b-gj-ln-rt-z](?!\.?[\w’'-])")
+# The maths setting of quantumresearch.center.
+MATHJAX = ('<script defer src="https://quantumresearch.center/assets/mathjax-config.js"></script>'
+           '<script defer src="https://quantumresearch.center/assets/vendor/mathjax/tex-svg.js"></script>')
+
+
 def esc(s):
     return html.escape(str(s if s is not None else ""), quote=True)
+
+
+def plain(s):
+    """Text form of a string with TeX in it, where HTML cannot go: \\(1/\\sqrt2\\) -> 1/√2. index.html has the same function."""
+    def math(m):
+        t = re.sub(r"\\sqrt ?\{?(\w+)\}?", r"√\1", m[1])
+        t = re.sub(r"\\(?:mathrm|mathbb|mathcal|mathsf|operatorname) ?\{?([\w*]+)\}?", r"\1", t)
+        t = re.sub(r"\\([A-Za-z]+) ?", lambda n: SIGNS.get(n[1], n[1]), t).replace("^*", "*")
+        return re.sub(r"[\\{}_]", "", re.sub(r"\\[,;]", " ", t))
+    return re.sub(r"\\\((.*?)\\\)", math, str(s))
+
+
+def bare_maths(data, place=""):
+    """(where, the words around it) for each text with maths that MathJax would not set."""
+    if isinstance(data, str):
+        found = BARE.search(TEX.sub(lambda m: " " * len(m[0]), data))
+        if found:
+            yield place, data[max(0, found.start() - 25):found.end() + 25]
+    elif isinstance(data, (dict, list)):
+        for k, v in data.items() if isinstance(data, dict) else enumerate(data):
+            if k not in ("url", "venue", "authors", "key", "id", "paper"):
+                name = v.get("id") or v.get("key") or k if isinstance(v, dict) else k
+                yield from bare_maths(v, f"{place}/{name}")
 
 
 def mark(status, r=5):
@@ -120,6 +159,7 @@ HEAD = """<!doctype html>
 <link rel="stylesheet" href="{css}">
 <link rel="icon" href="{root}assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{root}assets/logo.css">
+""" + MATHJAX + """
 </head>
 <body>
 """
@@ -130,7 +170,7 @@ def node_page(c, traj, dirs, papers, by_id):
     d = dirs.get(c["id"]) or {}
     folder = FOLDERS[c["category"]]
     cat = CATS.get(c["category"], c["category"])
-    out = [HEAD.format(title=esc(c["label"]) + " · Consciousness and quantum mechanics", about=esc(c["summary"]), css="../style.css", root="../../")]
+    out = [HEAD.format(title=esc(plain(c["label"])) + " · Consciousness and quantum mechanics", about=esc(plain(c["summary"])), css="../style.css", root="../../")]
     out.append('<nav class="crumbs wrap">' + LOGO +
                f'<a href="../../index.html?node={esc(c["id"])}">← Show on the map</a>'
                '<a href="../index.html">All problems</a>'
@@ -299,7 +339,7 @@ def prose(x):
 
 def branch_page(field, by_id):
     count = sum(len(a["nodes"]) for a in field["areas"])
-    out = [HEAD.format(title=f"{esc(field['title'])} · Consciousness and quantum mechanics", about=esc(field["summary"]), css="../style.css", root="../../")]
+    out = [HEAD.format(title=f"{esc(field['title'])} · Consciousness and quantum mechanics", about=esc(plain(field["summary"])), css="../style.css", root="../../")]
     out.append('<nav class="crumbs wrap">' + LOGO + '<a href="../../index.html">← Back to the map</a>'
                '<a href="../index.html">All problems</a></nav>')
     out.append(f'<header class="mast wrap"><div class="eyebrow">Branch</div><h1>{esc(field["title"])}</h1>'
@@ -439,6 +479,8 @@ footer{padding-block:20px 36px;color:var(--muted);font-size:12px}
 .page section>ul:not([class]){margin:8px 0 0;padding-left:1.3em;max-width:72ch}
 .list+.lede{margin-top:18px}
 @media (max-width:600px){.traj li{grid-template-columns:44px 18px minmax(0,1fr)}.traj li::before{left:61px}}
+/* A formula wider than a narrow screen scrolls in its own line (the class is set by the site's MathJax configuration) */
+.wide-inline{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden}
 """
 
 
@@ -466,6 +508,7 @@ def check(d, traj, dirs, fields, papers, by_id):
     placed = sorted(n for f in fields.values() for a in f["areas"] for n in a["nodes"])
     if placed != sorted(by_id):
         bad.append(f"fields.json and claims.json list different nodes: {sorted(set(placed) ^ set(by_id))}")
+    bad += [f"{name}{where}: maths outside \\( \\): {text!r}" for name, data in (("claims", d), ("trajectories", traj), ("directions", dirs), ("fields", fields)) for where, text in bare_maths(data)]
     if bad:
         raise SystemExit("\n".join(bad))
 
