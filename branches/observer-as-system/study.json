@@ -1,0 +1,20 @@
+{
+ "title": "The observer as an ordinary quantum system",
+ "domain": "Measurement and the observer",
+ "question": "Can an observer be treated as an ordinary quantum system without contradicting definite observed outcomes?",
+ "why": "Unitary evolution applied to an observer who measures seems to leave no single outcome, as von Neumann's chain and Wigner's friend show. Whether the observer is just another system is the root question of this repository.",
+ "first": "Set out the assumptions used by the Wigner's-friend no-go theorems side by side, and mark which of them each theorem needs to reach its contradiction.",
+ "done": "Each stated set of assumptions about observers is shown consistent or inconsistent with quantum predictions.",
+ "fixes": "Observer, record and outcome, with unitary evolution for observers and each theorem's added assumptions stated separately.",
+ "stage": "question",
+ "opened": "2027-01-02",
+ "updated": "2027-01-02",
+ "results": [],
+ "open": [],
+ "log": [
+  {
+   "date": "2027-01-02",
+   "text": "The question was chosen and the branch opened."
+  }
+ ]
+}
